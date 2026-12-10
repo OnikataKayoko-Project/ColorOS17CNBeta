@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="pageTitle">Kayoko Project</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/x-icon" href="round.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            dark: {
+              950: '#07090f',
+              900: '#0d111c',
+              800: '#151c2c',
+              700: '#1e273d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body id="top" class="antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Top Scroll Progress Indicator -->
+  <div id="scroll-progress-wrap" aria-hidden="true"
+    class="fixed top-0 inset-x-0 z-50 h-1 bg-white/5 pointer-events-none">
+    <div id="scroll-progress-bar"
+      class="h-full w-full origin-left bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 shadow-[0_0_12px_rgba(139,92,246,0.75)]">
+    </div>
+  </div>
+
+  <!-- NAVBAR (Floating Pill) -->
+  <header id="navbar" class="fixed top-4 inset-x-0 z-50 px-3 sm:px-6 transition-all duration-300 pointer-events-none">
+    <div class="max-w-6xl mx-auto pointer-events-auto">
+      <div
+        class="pill-navbar rounded-full px-4 sm:px-5 py-2.5 sm:py-2 flex items-center justify-between gap-2.5 sm:gap-3">
+
+        <!-- Logo Pill (Agak dibesarkan di mobile) -->
+        <a href="#top" class="flex items-center gap-3 pr-2 group shrink-0">
+          <div
+            class="w-10 h-10 sm:w-9 sm:h-9 rounded-full bg-gradient-to-tr from-indigo-600 to-purple-500 overflow-hidden flex items-center justify-center shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition-transform">
+            <img src="PIC.jpg" alt="Logo KayokoProject" onerror="this.onerror=null;this.src='round.png';"
+              class="w-full h-full object-cover" />
+          </div>
+          <span class="text-lg sm:text-lg font-extrabold tracking-tight text-white">
+            Kayoko<span class="text-indigo-400">Project</span>
+          </span>
+        </a>
+
+        <!-- Desktop Pill Menu -->
+        <nav aria-label="Primary"
+          class="hidden md:flex items-center gap-1 p-1 rounded-full bg-white/[0.04] border border-white/10 text-xs lg:text-sm font-medium text-slate-300">
+          <a href="#services" data-i18n="navServices"
+            class="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition-all">Halo</a>
+          <a href="#process" data-i18n="navProcess"
+            class="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition-all">Cara Install</a>
+          <a href="#screenshots" data-i18n="navScreenshots"
+            class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-300 hover:text-white hover:bg-white/10 transition-all">
+            Screenshot
+          </a>
+          <a href="#work" data-i18n="navWork"
+            class="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition-all">Kernel</a>
+          <a href="#credits" data-i18n="navCredits"
+            class="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition-all">Special Thanks</a>
+          <a href="#faq" data-i18n="navFaq"
+            class="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/10 transition-all">Upload</a>
+        </nav>
+
+        <!-- Language Switcher, CTA & Mobile Toggle -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="lang-toggle" type="button" aria-label="Switch language"
+            class="h-10 sm:h-auto px-4 sm:px-3.5 py-2 rounded-full bg-white/[0.07] hover:bg-white/[0.14] border border-white/10 text-xs sm:text-xs font-bold text-indigo-300 transition-all cursor-pointer flex items-center justify-center">
+            <span id="lang-label">EN</span>
+          </button>
+
+          <a href="#downloads" data-i18n="navCta"
+            class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-semibold shadow-lg shadow-indigo-600/30 transition-all">
+            <span>Download</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false"
+            class="md:hidden w-10 h-10 rounded-full bg-white/[0.07] hover:bg-white/[0.14] border border-white/10 flex items-center justify-center text-slate-200 transition-all cursor-pointer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Mobile Floating Pill Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden mt-2.5 rounded-3xl pill-navbar p-4 space-y-2 text-sm">
+        <a href="#services" data-i18n="navServices"
+          class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Catatan</a>
+        <a href="#process" data-i18n="navProcess"
+          class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Gambar
+          Preview</a>
+        <a href="#screenshots" data-i18n="navScreenshots"
+          class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Screenshot</a>
+        <a href="#work" data-i18n="navWork"
+          class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Kernel</a>
+        <a href="#credits" data-i18n="navCredits"
+          class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Special
+          Thanks</a>
+        <a href="#faq" data-i18n="navFaq"
+          class="mobile-nav-link block px-4 py-2.5 rounded-2xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">Upload</a>
+        <a href="#downloads" data-i18n="navCta"
+          class="mobile-nav-link block text-center py-3 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold shadow-lg shadow-indigo-600/25 transition-all">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative pt-32 pb-20 lg:pt-32 lg:pb-24 overflow-hidden hero-glow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 text-xs font-semibold text-indigo-300 mb-4 fade-up">
+      </div>
+      <h1 class="text-4xl sm:text-7xl font-extrabold tracking-tight mb-5 leading-[1.12]">
+        <span data-i18n="heroTitleTop">Selamat Datang di</span> <br>
+        <span
+          class="kayoko-gradient-shift kayoko-bold-text font-black bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
+          Kayoko Project
+        </span>
+      </h1>
+
+
+      <p data-i18n="heroSubtitle"
+        class="mt-4 text-xs sm:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed fade-up">
+        Merasakan pengalaman antarmuka kelas flagship kini hadir di Infinix Hot 50 Pro+ Anda! Port ROM ini dirancang
+        khusus untuk menghadirkan kestabilan tingkat tinggi, dipadukan dengan berbagai fitur eksklusif dari ColorOS 17.
+      </p>
+
+      <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-4 fade-up">
+        <a href="#downloads" data-i18n="ctaPrimary"
+          class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold shadow-xl shadow-indigo-600/30 transition-all">
+          Download Port ROM
+        </a>
+        <a href="#work" data-i18n="ctaSecondary"
+          class="w-full sm:w-auto px-8 py-3.5 rounded-full glass-card hover:bg-white/10 text-slate-200 font-semibold transition-all">
+          Download Kernel
+        </a>
+      </div>
+      <!-- Hero Video Showcase -->
+      <div id="video-showcase-wrap" class="mt-9 max-w-5xl mx-auto fade-up">
+        <div id="video-perspective-stage" class="video-perspective-stage">
+          <div class="text-left space-y-5 sm:space-y-6">
+            <div class="relative">
+              <!-- Ambient Glow Layer (diperketat agar tidak melebar) -->
+              <div id="ambient-glow-wrap" aria-hidden="true"
+                class="ambient-glow-layer pointer-events-none absolute -inset-2 sm:-inset-3 z-0 rounded-xl opacity-0 transition-opacity duration-500">
+                <canvas id="ambient-glow-canvas" class="w-full h-full rounded-xl blur-xl scale-100"></canvas>
+                <div id="ambient-glow-fallback"
+                  class="ambient-glow-fallback absolute inset-0 rounded-xl blur-xl scale-100"></div>
+              </div>
+
+              <!-- Video Player Utama (Tetap Rounded, Tanpa Garis Tepi) -->
+              <div class="group relative z-10 rounded-xl overflow-hidden aspect-video">
+                <video id="hero-video" class="relative z-10 w-full h-full object-cover rounded-xl" autoplay muted loop
+                  playsinline preload="auto">
+                  <source src="coloros.mp4" type="video/mp4" />
+                </video>
+
+                <!-- Top Bar Overlay -->
+                <div
+                  class="video-overlay-top absolute top-3 left-3 right-3 z-20 flex items-center justify-between gap-2 pointer-events-none">
+                  <span
+                    class="px-3 py-1 rounded-full bg-dark-950/70 backdrop-blur-md text-[11px] sm:text-xs font-mono text-indigo-300 truncate max-w-full">
+                    ColorOS 17 (17.0.0.100 CN01)
+                  </span>
+                  <span data-i18n="videoBadge"
+                    class="hidden sm:inline-flex px-3 py-1 rounded-full bg-emerald-500/15 backdrop-blur-md text-emerald-300 text-xs font-semibold">
+                    Infinix HOT 50 Pro Plus | X6880
+                  </span>
+                </div>
+              </div>
+            </div>
+            <!-- Bottom Controls Overlay -->
+            <div
+              class="video-controls-bar absolute bottom-3 left-3 right-3 z-20 flex items-center justify-end sm:justify-between gap-2 sm:gap-3 pointer-events-none sm:pointer-events-auto">
+              <div class="flex items-center gap-2 pointer-events-auto">
+                <button id="video-play-btn" type="button" aria-label="Pause or play video" title="Pause / Play"
+                  class="video-pill-btn h-8 px-3 rounded-full bg-indigo-600/80 hover:bg-indigo-500/95 text-white text-[11px] sm:text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer inline-flex items-center justify-center gap-1.5 border border-white/15 shadow-lg shadow-black/30">
+                  <svg id="video-play-icon" class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24"
+                    aria-hidden="true">
+                    <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
+                  </svg>
+                  <span id="video-play-label">Pause</span>
+                </button>
+
+                <button id="video-mute-btn" type="button" aria-label="Mute or unmute video" title="Mute / Unmute"
+                  class="video-pill-btn h-8 px-3 rounded-full bg-slate-950/65 hover:bg-slate-900/85 text-slate-200 text-[11px] sm:text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer inline-flex items-center justify-center gap-1.5 border border-white/15 shadow-lg shadow-black/30">
+                  <svg id="video-mute-icon" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor"
+                    stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M23 9l-6 6m0-6l6 6" />
+                  </svg>
+                  <span id="video-mute-label">Unmute</span>
+                </button>
+              </div>
+
+              <span data-i18n="videoCaption"
+                class="video-caption-pill hidden sm:inline-flex px-3.5 py-1.5 rounded-full bg-slate-950/60 text-xs text-slate-200 border border-white/15 shadow-lg shadow-black/25">
+                Cuplikan preview ColorOS 17 CN pada Infinix X6880
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <!-- Stats Grid Terpisah (Tidak ikut efek tilt video; muncul dari bawah + blur saat scroll) -->
+    <div id="stats-reveal-section" class="stats-reveal mt-6 sm:mt-8 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-left">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-6">
+        <!-- 1. Total Contributors -->
+        <div class="p-3.5 sm:p-4 rounded-xl bg-dark-800/70 border border-white/5 flex flex-col justify-between min-w-0">
+          <p data-i18n="statContribLabel" class="text-[11px] sm:text-xs text-slate-400 truncate">Total
+            Contributors</p>
+          <p class="text-xl sm:text-3xl font-extrabold text-white mt-1">
+            <span id="stat-contrib-count" class="counter" data-target="14">0</span>+
+          </p>
+          <p data-i18n="statContribSub" class="text-[11px] sm:text-xs text-emerald-400 mt-1 leading-snug">↑ Aktif
+            di project Infinix X6880</p>
+        </div>
+
+        <!-- 2. Stabilitas Build (%) -->
+        <div class="p-3.5 sm:p-4 rounded-xl bg-dark-800/70 border border-white/5 flex flex-col justify-between min-w-0">
+          <p data-i18n="statBuildLabel" class="text-[11px] sm:text-xs text-slate-400 truncate">Stabilitas Build
+          </p>
+          <p class="text-xl sm:text-3xl font-extrabold text-white mt-1">
+            <span class="counter" data-target="85">0</span>%
+          </p>
+          <p data-i18n="statBuildSub" class="text-[11px] sm:text-xs text-indigo-400 mt-1 leading-snug">17.0.0.100
+            CN01 • Daily Ready</p>
+        </div>
+
+        <!-- 3. Aktivitas Live -->
+        <div
+          class="col-span-2 sm:col-span-1 p-3.5 sm:p-4 rounded-xl bg-dark-800/70 border border-white/5 flex flex-col justify-between min-w-0">
+          <div class="flex items-center justify-between gap-2">
+            <p data-i18n="statActivityLabel" class="text-[11px] sm:text-xs text-slate-400">Status Aktivitas</p>
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-400">
+              <span id="stat-signal-dot" class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span id="stat-signal-text">Online</span>
+            </span>
+          </div>
+
+          <p
+            class="text-xl sm:text-3xl font-extrabold font-mono text-white mt-1 tracking-tight flex items-baseline gap-1">
+            <span id="stat-live-hm">00:00</span>
+            <span id="stat-live-sec" class="text-xs sm:text-sm font-semibold text-indigo-400">00</span>
+          </p>
+
+          <div class="mt-1.5 flex items-center justify-between gap-2 text-xs font-mono">
+            <span id="stat-battery-wrap"
+              class="battery-pill inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-white/[0.03] border border-white/5 text-slate-300 relative overflow-hidden">
+              <svg id="stat-battery-icon" class="w-4 h-4 text-emerald-400 shrink-0 relative z-10" fill="none"
+                stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="2" y="7" width="18" height="10" rx="2" ry="2" />
+                <line x1="22" y1="11" x2="22" y2="13" />
+                <rect id="stat-battery-fill" x="4.5" y="9.5" width="13" height="5" rx="1" fill="currentColor"
+                  stroke="none" />
+              </svg>
+              <span id="stat-battery-text" class="relative z-10">100%</span>
+            </span>
+
+            <span id="stat-signal-bars" class="inline-flex items-end gap-1 h-4 shrink-0" aria-label="Signal strength"
+              title="Signal strength">
+              <span class="signal-bar block rounded-xs"
+                style="width: 4px; height: 5px; background-color: #818cf8;"></span>
+              <span class="signal-bar block rounded-xs"
+                style="width: 4px; height: 8px; background-color: #818cf8;"></span>
+              <span class="signal-bar block rounded-xs"
+                style="width: 4px; height: 11px; background-color: #818cf8;"></span>
+              <span class="signal-bar block rounded-xs"
+                style="width: 4px; height: 14px; background-color: #818cf8;"></span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BRANDS -->
+  <section class="py-10 border-y border-white/5 bg-dark-900/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p data-i18n="trustedBy" class="text-xs uppercase tracking-widest text-slate-500 font-semibold mb-6">Apresiasi
+        Spesial untuk Para Fixer & Developer</p>
+      <div id="trusted-logos-list"
+        class="flex flex-wrap justify-center items-center gap-5 sm:gap-14 opacity-65 text-slate-300 font-bold text-sm sm:text-lg tracking-wider">
+        <span class="trusted-brand-item">@OnikataKayoko</span>
+        <span class="trusted-brand-item">@newbiehosx6880</span>
+        <span class="trusted-brand-item">@DIANfiit2</span>
+        <span class="trusted-brand-item">@cukibampuky</span>
+        <span class="trusted-brand-item">@rianixia</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / FEATURES SECTION -->
+<section id="services" class="py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14 fade-up">
+      <span data-i18n="servicesTag" class="text-indigo-400 text-sm font-bold uppercase tracking-wider">Sorotan
+        Rilis</span>
+      <h2 data-i18n="servicesTitle" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Ekosistem Lengkap
+        untuk Port ROM & Kernel</h2>
+      <p data-i18n="servicesDesc" class="text-slate-400 mt-3 text-sm sm:text-base">Setiap paket disiapkan terpisah
+        agar kamu mudah memilih build ROM maupun kernel sesuai kebutuhan.</p>
+    </div>
+
+    <div class="max-w-xl mx-auto fade-up">
+      <!-- Wadah Tumpukan Kartu -->
+      <div id="services-card-stack" class="hyper-stack-stage relative h-[270px] sm:h-[250px] select-none touch-pan-y">
+
+        <div data-stack-index="0"
+          class="hyper-stack-card glass-card p-6 sm:p-7 rounded-2xl border border-white/10 hover:border-indigo-500/40">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 data-i18n="srv1Title" class="text-xl font-bold text-white mb-2">ColorOS 17 UI & Overlay</h3>
+          <p data-i18n="srv1Desc" class="text-slate-400 text-sm leading-relaxed">Penyesuaian tampilan antarmuka, animasi
+            transisi, dan overlay sistem untuk layar X6880.</p>
+        </div>
+
+        <div data-stack-index="1"
+          class="hyper-stack-card glass-card p-6 sm:p-7 rounded-2xl border border-white/10 hover:border-purple-500/40">
+          <div class="w-12 h-12 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+            </svg>
+          </div>
+          <h3 data-i18n="srv2Title" class="text-xl font-bold text-white mb-2">Custom Kernel Tuning</h3>
+          <p data-i18n="srv2Desc" class="text-slate-400 text-sm leading-relaxed">Penjadwalan CPU/GPU, manajemen thermal,
+            dan responsivitas harian yang bisa disesuaikan per profil.</p>
+        </div>
+
+        <div data-stack-index="2"
+          class="hyper-stack-card glass-card p-6 sm:p-7 rounded-2xl border border-white/10 hover:border-pink-500/40">
+          <div class="w-12 h-12 rounded-xl bg-pink-500/15 text-pink-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+          <h3 data-i18n="srv3Title" class="text-xl font-bold text-white mb-2">Audio, Display & Cutout</h3>
+          <p data-i18n="srv3Desc" class="text-slate-400 text-sm leading-relaxed">Perbaikan skala kecerahan, keselarasan
+            status bar & cutout kamera, serta konfigurasi audio.</p>
+        </div>
+
+        <div data-stack-index="3"
+          class="hyper-stack-card glass-card p-6 sm:p-7 rounded-2xl border border-white/10 hover:border-emerald-500/40">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4" />
+            </svg>
+          </div>
+          <h3 data-i18n="srv4Title" class="text-xl font-bold text-white mb-2">Modul & Ekstensi</h3>
+          <p data-i18n="srv4Desc" class="text-slate-400 text-sm leading-relaxed">Dukungan paket tambahan untuk tweak
+            sistem, manajemen root, dan kustomisasi lanjutan.</p>
+        </div>
+
+        <div data-stack-index="4"
+          class="hyper-stack-card glass-card p-6 sm:p-7 rounded-2xl border border-white/10 hover:border-amber-500/40">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+            </svg>
+          </div>
+          <h3 data-i18n="srv5Title" class="text-xl font-bold text-white mb-2">Aset & Visual Konsisten</h3>
+          <p data-i18n="srv5Desc" class="text-slate-400 text-sm leading-relaxed">Ikon, aksen warna, dan elemen antarmuka
+            yang diselaraskan agar nyaman dipandang.</p>
+        </div>
+
+        <div data-stack-index="5"
+          class="hyper-stack-card glass-card p-6 sm:p-7 rounded-2xl border border-white/10 hover:border-cyan-500/40">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+            </svg>
+          </div>
+          <h3 data-i18n="srv6Title" class="text-xl font-bold text-white mb-2">Catatan & Log Rilis</h3>
+          <p data-i18n="srv6Desc" class="text-slate-400 text-sm leading-relaxed">Informasi versi, ukuran file, dan
+            ringkasan perubahan tiap build untuk memudahkan pemilihan file.</p>
+        </div>
+
+      </div>
+
+      <!-- Kontrol Navigasi Tumpukan -->
+      <div class="mt-6 flex items-center justify-between gap-4 px-1">
+        <div id="services-stack-dots" class="flex items-center gap-1.5"></div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="services-prev-btn" aria-label="Previous card"
+            class="px-3.5 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold text-slate-200 transition-colors cursor-pointer">
+            Prev
+          </button>
+          <button type="button" id="services-next-btn" aria-label="Next card"
+            class="px-4 py-2 rounded-full bg-indigo-500/20 hover:bg-indigo-500/30 border border-indigo-400/30 text-xs font-semibold text-indigo-200 transition-colors cursor-pointer">
+            Next
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- WORK PROCESS / INSTALLATION -->
+  <section id="process" class="py-24 bg-dark-900/50 border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16 fade-up">
+        <span id="process-mode-tag" data-i18n="processTag"
+          class="text-indigo-400 text-sm font-bold uppercase tracking-wider">How To Flash</span>
+        <h2 id="process-mode-title" data-i18n="processTitle"
+          class="text-3xl sm:text-4xl font-extrabold text-white mt-2">How To Flash — ColorOS 17 X6880</h2>
+      </div>
+
+      <!-- MOBILE ONLY (< lg): 2 Tombol Saja -->
+      <div id="process-mobile-controls" class="lg:hidden grid grid-cols-2 gap-3 max-w-md mx-auto">
+        <button type="button" id="mobile-open-flash-btn"
+          class="py-3.5 px-4 rounded-2xl glass-card border border-indigo-400/35 hover:border-indigo-300/70 text-white font-extrabold text-sm text-center transition-all cursor-pointer">
+          How To Flash
+        </button>
+
+        <button type="button" id="mobile-open-fix-btn"
+          class="py-3.5 px-4 rounded-2xl glass-card border border-amber-400/35 hover:border-amber-300/70 text-amber-200 font-extrabold text-sm text-center transition-all cursor-pointer">
+          How To Fix
+        </button>
+      </div>
+
+      <!-- DESKTOP VIEW 1 (>= lg): Langkah Normal + 1 Kotak Khusus Atasi OrangeFox -->
+      <div id="process-normal-view" class="hidden lg:grid lg:grid-cols-4 gap-8 pb-6 pr-5">
+        <!-- 01 -->
+        <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-indigo text-4xl font-black text-indigo-400/40">01</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-400/20 text-[10px] font-mono text-indigo-300">STEP
+              01</span>
+          </div>
+          <h3 data-i18n="flashStep1Title" class="text-lg font-bold text-white mt-4">Ekstrak File .ZIP</h3>
+          <p data-i18n="flashStep1Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Ekstrak file .ZIP-nya
+            terlebih dahulu.</p>
+        </div>
+
+        <!-- 02 -->
+        <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-purple text-4xl font-black text-purple-400/40">02</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] font-mono text-purple-300">STEP
+              02</span>
+          </div>
+          <h3 data-i18n="flashStep2Title" class="text-lg font-bold text-white mt-4">Flash system.img</h3>
+          <p data-i18n="flashStep2Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk ke OrangeFox, lalu
+            flash file system.img.</p>
+        </div>
+
+        <!-- 03 -->
+        <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-pink text-4xl font-black text-pink-400/40">03</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-pink-500/10 border border-pink-400/20 text-[10px] font-mono text-pink-300">STEP
+              03</span>
+          </div>
+          <h3 data-i18n="flashStep3Title" class="text-lg font-bold text-white mt-4">Kernel Permissive KSU</h3>
+          <p data-i18n="flashStep3Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Flash Kernel Permissive KSU
+            (tersedia di Extension Module).</p>
+        </div>
+
+        <!-- 04 -->
+        <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-emerald text-4xl font-black text-emerald-400/40">04</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-400/20 text-[10px] font-mono text-emerald-300">STEP
+              04</span>
+          </div>
+          <h3 data-i18n="flashStep4Title" class="text-lg font-bold text-white mt-4">Wipe Data</h3>
+          <p data-i18n="flashStep4Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Lakukan Wipe Data (centang
+            Dalvik, Cache, Data, lalu swipe).</p>
+        </div>
+
+        <!-- 05 -->
+        <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-amber text-4xl font-black text-amber-400/40">05</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/20 text-[10px] font-mono text-amber-300">STEP
+              05</span>
+          </div>
+          <h3 data-i18n="flashStep5Title" class="text-lg font-bold text-white mt-4">Format Data</h3>
+          <p data-i18n="flashStep5Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Lalu lakukan Format Data
+            (ketik yes).</p>
+        </div>
+
+        <!-- 06 -->
+        <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-cyan text-4xl font-black text-cyan-400/40">06</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[10px] font-mono text-cyan-300">STEP
+              06</span>
+          </div>
+          <h3 data-i18n="flashStep6Title" class="text-lg font-bold text-white mt-4">Reboot System</h3>
+          <p data-i18n="flashStep6Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Reboot system.</p>
+        </div>
+
+        <!-- 07 -->
+        <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-rose text-4xl font-black text-rose-400/40">07</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-rose-500/10 border border-rose-400/20 text-[10px] font-mono text-rose-300">STEP
+              07</span>
+          </div>
+          <h3 data-i18n="flashStep7Title" class="text-lg font-bold text-white mt-4">Wipe Internal Storage</h3>
+          <p data-i18n="flashStep7Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk lagi ke OrangeFox, dan
+            lakukan Wipe Data (centang Internal Storage, lalu swipe).</p>
+        </div>
+
+        <!-- KOTAK TAMBAHAN: ATASI ORANGEFOX FAILED TO DECRYPT 0 -->
+        <button type="button" id="open-orangefox-fix-card"
+          class="stacked-step-card p-6 rounded-2xl glass-card border border-amber-400/30 hover:border-amber-300/70 text-left transition-all cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-amber text-3xl font-black text-amber-400/50">FIX</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-[10px] font-mono text-amber-300">ORANGEFOX</span>
+          </div>
+          <p data-i18n="foxFixCardText" class="text-base font-bold text-white mt-4 leading-snug">
+            Atasi OrangeFOX (failed to decrypt 0) dan internal storage tidak terbaca :
+          </p>
+          <span data-i18n="foxFixTapHint" class="inline-block text-xs font-mono text-amber-300/90 mt-3">
+            Klik untuk buka tutorial →
+          </span>
+        </button>
+      </div>
+
+      <!-- DESKTOP VIEW 2 (>= lg): Tutorial Atasi OrangeFOX (failed to decrypt 0) -->
+      <div id="process-orangefox-view" class="hidden lg:grid-cols-3 gap-8 pb-6 pr-5 items-stretch">
+        <div class="stacked-step-card p-6 rounded-2xl glass-card">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-amber text-4xl font-black text-amber-400/40">01</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/20 text-[10px] font-mono text-amber-300">FIX
+              01</span>
+          </div>
+          <p data-i18n="foxStep1" class="text-slate-200 text-sm mt-4 leading-relaxed">
+            Matikan PIN/kata sandi di perangkatmu terlebih dahulu.
+          </p>
+        </div>
+
+        <div class="stacked-step-card p-6 rounded-2xl glass-card">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-indigo text-4xl font-black text-indigo-400/40">02</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-400/20 text-[10px] font-mono text-indigo-300">FIX
+              02</span>
+          </div>
+          <p data-i18n="foxStep2" class="text-slate-200 text-sm mt-4 leading-relaxed">
+            Masuk ke OrangeFox, lalu ketuk tombol Home.
+          </p>
+        </div>
+
+        <div class="stacked-step-card p-6 rounded-2xl glass-card">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-purple text-4xl font-black text-purple-400/40">03</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] font-mono text-purple-300">FIX
+              03</span>
+          </div>
+          <p data-i18n="foxStep3" class="text-slate-200 text-sm mt-4 leading-relaxed">
+            Buka menu, lalu pilih Terminal.
+          </p>
+        </div>
+
+        <div class="stacked-step-card p-6 rounded-2xl glass-card">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-pink text-4xl font-black text-pink-400/40">04</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-pink-500/10 border border-pink-400/20 text-[10px] font-mono text-pink-300">FIX
+              04</span>
+          </div>
+          <p data-i18n="foxStep4Prefix" class="text-slate-200 text-sm mt-4 leading-relaxed">
+            Masukkan perintah berikut agar internal storage terbaca:
+          </p>
+          <code
+            class="block mt-2.5 px-3 py-2 rounded-lg bg-dark-950/90 border border-white/10 text-xs font-mono text-emerald-300 select-all">
+            mount --bind /data/media/0 /sdcard
+          </code>
+        </div>
+
+        <div class="stacked-step-card p-6 rounded-2xl glass-card">
+          <div class="flex items-center justify-between">
+            <span class="step-lamp-num step-lamp-emerald text-4xl font-black text-emerald-400/40">05</span>
+            <span
+              class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-400/20 text-[10px] font-mono text-emerald-300">FIX
+              05</span>
+          </div>
+          <p data-i18n="foxStep5" class="text-slate-200 text-sm mt-4 leading-relaxed">
+            Keluar dari terminal, lalu cek kembali pada tab Files.
+          </p>
+        </div>
+
+        <button type="button" id="process-back-btn"
+          class="stacked-step-card relative z-10 lg:col-start-3 lg:row-start-2 p-6 rounded-2xl glass-card border border-indigo-400/35 hover:border-indigo-300/70 flex flex-col items-center justify-center gap-2.5 text-center transition-all cursor-pointer">
+          <span
+            class="w-10 h-10 rounded-full bg-indigo-500/15 border border-indigo-400/30 text-indigo-300 flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+          </span>
+          <span data-i18n="backToNormalBtn" class="text-sm font-extrabold text-white">Kembali</span>
+          <span data-i18n="backToFlashStepsSub" class="text-[11px] font-mono text-indigo-300/80">How To Flash</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- POP-UP SIMPEL MOBILE: HOW TO FLASH & HOW TO FIX -->
+  <div id="mobile-process-modal"
+    class="app-modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4 bg-dark-950/80 backdrop-blur-md lg:hidden"
+    role="dialog" aria-modal="true" aria-labelledby="mobile-process-modal-title">
+    <div id="mobile-process-modal-panel"
+      class="app-modal-panel w-full max-w-md rounded-2xl bg-dark-900 border border-white/10 shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-white/10 flex items-center justify-between gap-3">
+        <div>
+          <span id="mobile-process-modal-tag" class="text-[11px] font-mono text-indigo-400">ColorOS 17 • X6880</span>
+          <h3 id="mobile-process-modal-title" class="text-base font-extrabold text-white mt-0.5">How To Flash</h3>
+        </div>
+        <button type="button" id="close-mobile-process-btn" aria-label="Tutup pop-up"
+          class="w-8 h-8 rounded-full glass-card hover:bg-white/10 text-slate-300 hover:text-white flex items-center justify-center transition-all cursor-pointer shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-process-modal-body" class="p-4 space-y-2 text-xs sm:text-sm max-h-[75vh] overflow-y-auto"></div>
+
+      <div class="px-5 py-3.5 border-t border-white/10 flex justify-end">
+        <button type="button" id="dismiss-mobile-process-btn"
+          class="px-5 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-all cursor-pointer">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- SCREENSHOT SHOWCASE SECTION -->
+  <section id="screenshots" class="py-24 border-t border-white/5 bg-dark-950/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 fade-up">
+        <span data-i18n="ssTag" class="text-indigo-400 text-sm font-bold uppercase tracking-wider">UI & System
+          Capture</span>
+        <h2 data-i18n="ssTitle" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Screenshot ColorOS 17 X6880
+        </h2>
+        <p data-i18n="ssDesc" class="text-slate-400 mt-3 text-sm sm:text-base">
+          Tangkapan layar langsung tampilan Lockscreen, Control Center, Pengaturan Sistem, dan fitur harian pada Infinix
+          HOT 50 Pro Plus (X6880).
+        </p>
+      </div>
+
+      <!-- Desktop: 5 gambar portrait sejajar | Mobile: 1 kartu portrait terpusat -->
+      <div id="screenshot-grid"
+        class="grid grid-cols-1 lg:grid-cols-5 gap-4 sm:gap-5 max-w-[235px] sm:max-w-[250px] lg:max-w-5xl mx-auto">
+        <!-- 1 -->
+        <button type="button" data-ss-index="0" data-ss-src="SS1.jpg" data-ss-title="01 • Home Screen & Widget"
+          data-ss-tag="Launcher • ColorOS 17"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="0.jpg" alt="Home Screen ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">01
+              • Home</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Home Screen & Widget</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Aquamorphic UI • X6880</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 2 -->
+        <button type="button" data-ss-index="1" data-ss-src="SS2.jpg" data-ss-title="02 • Control Center"
+          data-ss-tag="SystemUI • Blur"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="1.jpg" alt="Control Center ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">02
+              • Quick Settings</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Control Center</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Live Blur & Media Pill</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 3 -->
+        <button type="button" data-ss-index="2" data-ss-src="SS3.jpg" data-ss-title="03 • Tentang Perangkat"
+          data-ss-tag="17.0.0.100 CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="2.jpg" alt="About Device ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">03
+              • About Phone</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Tentang Perangkat</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">ColorOS 17.0.0.100 CN01</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 4 -->
+        <button type="button" data-ss-index="3" data-ss-src="SS4.jpg" data-ss-title="04 • Lockscreen Flux"
+          data-ss-tag="Flux Themes • AOD"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="3.jpg" alt="Lockscreen ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">04
+              • Lockscreen</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Lockscreen Flux</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Custom Clock & Depth</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 5 -->
+        <button type="button" data-ss-index="4" data-ss-src="SS5.jpg" data-ss-title="05 • Pengaturan Sistem"
+          data-ss-tag="Settings • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="4.jpg" alt="Settings ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">05
+              • Settings</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">System Settings</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Display & Sound Tweaks</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 6 -->
+        <button type="button" data-ss-index="5" data-ss-src="SS6.jpg" data-ss-title="06 • Always-On Display"
+          data-ss-tag="AOD • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="5.jpg" alt="AOD ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">06
+              • AOD</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Always-On Display</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Ambient Canvas</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 7 -->
+        <button type="button" data-ss-index="6" data-ss-src="SS7.jpg" data-ss-title="07 • Recent Apps & Multitasking"
+          data-ss-tag="Recents • Smooth UI"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="6.jpg" alt="Recents ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">07
+              • Recents</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Recent Apps</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Floating Window Ready</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 8 -->
+        <button type="button" data-ss-index="7" data-ss-src="SS8.jpg" data-ss-title="08 • Volume & Sound Panel"
+          data-ss-tag="Audio • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="7.jpg" alt="Volume Panel ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">08
+              • Sound</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Volume Slider</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Haptic & Media Mix</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 9 -->
+        <button type="button" data-ss-index="8" data-ss-src="SS9.jpg" data-ss-title="09 • Battery & Performance"
+          data-ss-tag="Battery • CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="8.jpg" alt="Battery ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">09
+              • Battery</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">Battery Stats</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Idle & Screen-On Time</p>
+            </div>
+          </div>
+        </button>
+
+        <!-- 10 -->
+        <button type="button" data-ss-index="9" data-ss-src="SS10.jpg" data-ss-title="10 • Root & Module Status"
+          data-ss-tag="KSU / Module • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="9.jpg" alt="Module ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <span
+              class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-[10px] font-mono text-indigo-300">10
+              • System</span>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug">System & Modules</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">ColorOS 17.0.0.100 CN01</p>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Kontrol Kiri-Kanan PC (geser jendela 5 gambar ke kanan/kiri) -->
+      <div class="mt-6 hidden lg:flex items-center justify-center gap-3 max-w-5xl mx-auto">
+        <button type="button" id="ss-desktop-prev" data-i18n="prevBtn"
+          class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-indigo-400/40 transition-all cursor-pointer">
+          Prev
+        </button>
+        <span id="ss-desktop-counter" class="px-4 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
+          1 - 5 / 10
+        </span>
+        <button type="button" id="ss-desktop-next" data-i18n="nextBtn"
+          class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-indigo-400/40 transition-all cursor-pointer">
+          Next
+        </button>
+      </div>
+
+      <!-- Paginasi Mobile Screenshot (1 / 10) -->
+      <div id="screenshots-mobile-pagination"
+        class="mt-6 flex lg:hidden items-center justify-between gap-3 max-w-[250px] mx-auto">
+        <span id="screenshots-mobile-counter"
+          class="px-3.5 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
+          1 / 10
+        </span>
+
+        <div class="flex items-center gap-2">
+          <button type="button" id="screenshots-prev" data-i18n="prevBtn"
+            class="px-3 py-1.5 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">
+            Prev
+          </button>
+          <button type="button" id="screenshots-next" data-i18n="nextBtn"
+            class="px-3 py-1.5 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">
+            Next
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KERNEL DOWNLOAD SECTION -->
+  <section id="work" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 fade-up">
+        <div>
+          <span data-i18n="workTag" class="text-indigo-400 text-sm font-bold uppercase tracking-wider">Kernel
+            Downloader</span>
+          <h2 data-i18n="workTitle" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Daftar Rilis Kernel
+            X6880</h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="open-kernel-guide-btn"
+            class="px-4 py-2.5 rounded-full text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/25 transition-all cursor-pointer inline-flex items-center gap-2">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M13 16h-1v-4h-1m1-4h.01M12 3a9 9 0 100 18 9 9 0 000-18z" />
+            </svg>
+            <span data-i18n="kernelGuideBtn">Cara Instalasi Kernel</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="portfolio-grid">
+        <!-- Kernel 1 -->
+        <div
+          class="kernel-slide portfolio-item glass-card rounded-2xl overflow-hidden group fade-up flex flex-col justify-between"
+          data-kernel-slide="0">
+          <div>
+            <div
+              class="relative h-48 bg-gradient-to-br from-indigo-600/40 via-purple-600/30 to-dark-800 p-6 flex flex-col justify-between overflow-hidden">
+              <img src="KSU.jpg" alt="KayokoKernel X6880 Core" onerror="this.onerror=null;this.src='round.png';"
+                class="absolute inset-0 w-full h-full object-cover opacity-25 group-hover:scale-105 transition-transform duration-500" />
+              <span
+                class="relative z-10 self-start px-3 py-1 rounded-full bg-dark-950/75 border border-white/10 text-indigo-300 text-xs font-semibold">DIANfiit2</span>
+              <div
+                class="relative z-10 text-2xl font-extrabold text-white group-hover:translate-x-1 transition-transform">
+                Permissive KSU</div>
+            </div>
+            <div class="p-6">
+              <p data-i18n-html="case1Desc" class="text-sm text-slate-400">
+                Build kernel harian untuk <strong class="text-white">Infinix HOT 50 Pro Plus (X6880)</strong> pada
+                ColorOS 17 (<strong class="text-white">17.0.0.100 CN01</strong>) dengan keseimbangan suhu dan
+                kestabilan.
+              </p>
+              <div
+                class="mt-4 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-slate-400 font-mono">
+                <span data-i18n="kernel1Support">Mendukung KernelSU Next saja</span>
+                <span data-i18n="kernel1Tag" class="text-indigo-400 font-semibold">Utama</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a href="https://www.mediafire.com/file/0ve3sfwr05kcy0w/KernelSU_Next_v3.1.0-13-ge1d5e1d3-spoofed_33037-release.apk/file"
+              target="_blank" rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span>KernelSU Next APK</span>
+            </a>
+            <a href="https://www.mediafire.com/file/uxbedupas9s6v6l/kernel-permissive-ksunext.zip/file" target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl glass-card hover:bg-white/10 text-white text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+              <span>Permissive KSUNext</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kernel 2 -->
+        <div
+          class="kernel-slide portfolio-item glass-card rounded-2xl overflow-hidden group fade-up flex flex-col justify-between"
+          data-kernel-slide="1">
+          <div>
+            <div
+              class="relative h-48 bg-gradient-to-br from-emerald-600/40 via-teal-600/30 to-dark-800 p-6 flex flex-col justify-between overflow-hidden">
+              <img src="MAMBO.jpg" alt="Kernel Turbo X6880" onerror="this.onerror=null;this.src='round.png';"
+                class="absolute inset-0 w-full h-full object-cover opacity-25 group-hover:scale-105 transition-transform duration-500" />
+              <span
+                class="relative z-10 self-start px-3 py-1 rounded-full bg-dark-950/75 border border-white/10 text-emerald-300 text-xs font-semibold">goupstream</span>
+              <div
+                class="relative z-10 text-2xl font-extrabold text-white group-hover:translate-x-1 transition-transform">
+                GKI KSU</div>
+            </div>
+            <div class="p-6">
+              <p data-i18n-html="case2Desc" class="text-sm text-slate-400">
+                Build kernel harian untuk <strong class="text-white">Infinix HOT 50 Pro Plus (X6880)</strong> pada
+                ColorOS 17 (<strong class="text-white">17.0.0.100 CN01</strong>) dengan keseimbangan suhu dan
+                kestabilan.
+              </p>
+              <div
+                class="mt-4 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-slate-400 font-mono">
+                <span data-i18n="kernel2Support">Mendukung KernelSU & MamboSU</span>
+                <span data-i18n="kernel2Tag" class="text-emerald-400 font-semibold">Beta</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a href="https://www.mediafire.com/file/se8c8qxd7o2xpv3/MamboSU_v3.3.0-17-geacec300_32653-release.apk/file"
+              target="_blank" rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span>Download MamboSU APK</span>
+            </a>
+            <a href="https://www.mediafire.com/file/fhdi9mgsedo9lv9/GKI-5.10-5.10.269-KSU-20261020.zip/file"
+              target="_blank" rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl glass-card hover:bg-white/10 text-white text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+              <span>GKIKSU by @goupstream</span>
+            </a>
+            <a href="https://www.mediafire.com/file/6sfw0qy0qhgbtbf/Permissiver_GKI2.zip/file" target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl glass-card hover:bg-white/10 text-white text-xs font-semibold transition-all">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+              <span>PermissiveGKI2 by @xiastuff</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kontrol Pagination Mobile (1 / 2) -->
+      <div id="kernel-mobile-nav" class="mt-6 flex md:hidden items-center justify-between gap-3">
+        <button id="kernel-prev-btn" type="button" data-i18n="prevBtn"
+          class="px-4 py-2.5 rounded-xl glass-card hover:bg-white/10 text-white text-xs font-semibold transition-all cursor-pointer disabled:opacity-40 disabled:pointer-events-none">
+          Prev
+        </button>
+
+        <span id="kernel-page-counter" class="text-xs font-mono font-semibold text-slate-300">
+          1 / 2
+        </span>
+
+        <button id="kernel-next-btn" type="button" data-i18n="nextBtn"
+          class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-all cursor-pointer disabled:opacity-40 disabled:pointer-events-none">
+          Next
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- POP-UP MODAL: CARA INSTALASI KERNEL -->
+  <div id="kernel-guide-modal"
+    class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-dark-950/80 backdrop-blur-md"
+    role="dialog" aria-modal="true" aria-labelledby="kernel-guide-title">
+    <div id="kernel-guide-panel"
+      class="w-full sm:max-w-lg max-h-[88vh] flex flex-col rounded-t-3xl sm:rounded-2xl bg-dark-900 border border-white/10 shadow-2xl overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-white/10 flex items-center justify-between gap-3 shrink-0">
+        <div>
+          <span class="text-[11px] font-mono uppercase tracking-wider text-indigo-400">Infinix X6880 • ColorOS 17</span>
+          <h3 id="kernel-guide-title" data-i18n="kernelGuideTitle"
+            class="text-base sm:text-lg font-extrabold text-white mt-0.5">Cara Instalasi Kernel</h3>
+        </div>
+        <button type="button" id="close-kernel-guide-btn" aria-label="Tutup pop-up"
+          class="w-9 h-9 rounded-full glass-card hover:bg-white/10 text-slate-300 hover:text-white flex items-center justify-center transition-all cursor-pointer shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 overflow-y-auto custom-modal-scroll space-y-3.5 text-xs sm:text-sm text-slate-300">
+        <div class="p-3.5 rounded-xl bg-dark-950/75 border border-white/5 flex gap-3">
+          <span
+            class="w-6 h-6 rounded-full bg-indigo-600/30 border border-indigo-400/40 text-indigo-300 font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
+          <div>
+            <p data-i18n="guideStep1Title" class="font-semibold text-white">Cara Instalasi Kernel GKI KSU</p>
+            <p data-i18n="guideStep1Desc" class="text-slate-400 mt-0.5 leading-relaxed">Lakukan flash ROM terlebih
+              dahulu sesuai dengan langkah-langkah standar pada panduan utama.</p>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-dark-950/75 border border-white/5 flex gap-3">
+          <span
+            class="w-6 h-6 rounded-full bg-indigo-600/30 border border-indigo-400/40 text-indigo-300 font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
+          <div>
+            <p data-i18n="guideStep2Title" class="font-semibold text-white">PermissiveGKI2 by @xiastuff</p>
+            <p data-i18n="guideStep2Desc" class="text-slate-400 mt-0.5 leading-relaxed">Setelah flash ROM, pasang kernel
+              ini sebagai kernel utama agar device kalian bisa booting dengan normal.</p>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-dark-950/75 border border-white/5 flex gap-3">
+          <span
+            class="w-6 h-6 rounded-full bg-indigo-600/30 border border-indigo-400/40 text-indigo-300 font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
+          <div>
+            <p data-i18n="guideStep3Title" class="font-semibold text-white">GKIKSU by @goupstream (Terakhir)</p>
+            <p data-i18n="guideStep3Desc" class="text-slate-400 mt-0.5 leading-relaxed">Lakukan flash kernel ini di
+              urutan terakhir ketika device kalian sudah booting secara normal.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-5 sm:px-6 py-4 border-t border-white/10 bg-dark-950/50 shrink-0">
+        <button type="button" id="dismiss-kernel-guide-btn" data-i18n="guideCloseBtn"
+          class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-semibold transition-all cursor-pointer">
+          Mengerti
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORT ROM DOWNLOAD SECTION -->
+  <section id="downloads" class="py-24 bg-dark-900/50 border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 fade-up">
+        <span data-i18n="downloadsTag" class="text-indigo-400 text-sm font-bold uppercase tracking-wider">Port ROM
+          Downloader</span>
+        <h2 data-i18n="downloadsTitle" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Unduh Port ROM untuk
+          Infinix X6880</h2>
+        <p data-i18n="downloadsDesc" class="text-slate-400 mt-3 text-sm sm:text-base">
+          Pilih paket Port ROM ColorOS 17 untuk Infinix HOT 50 Pro Plus (X6880) sesuai build atau kebutuhan patch yang
+          kamu inginkan.
+        </p>
+      </div>
+
+      <div id="downloads-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <!-- ROM 1 -->
+        <div data-rom-page="1"
+          class="rom-slide-card group kernel-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between fade-up">
+          <div>
+            <div class="relative h-44 bg-dark-950 overflow-hidden border-b border-white/10">
+              <img src="COS1.jpg" alt="ColorOS 17 CN Beta Port X6880" onerror="this.onerror=null;this.src='round.png';"
+                class="w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/30 to-transparent"></div>
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                <span
+                  class="px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-slate-200">Beta
+                  Build</span>
+                <span
+                  class="px-2.5 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-indigo-300">17.0.0.100
+                  CN01 V1</span>
+              </div>
+            </div>
+
+            <div class="p-8">
+              <h3 data-i18n="dl1Title"
+                class="text-xl font-bold text-white group-hover:text-indigo-200 transition-colors">ColorOS 17 CN Beta
+                Port</h3>
+              <p data-i18n="dl1Desc" class="text-slate-400 text-sm mt-1">Paket uji coba fitur dan penyesuaian sistem
+                untuk Infinix HOT 50 Pro Plus (X6880).</p>
+
+              <div class="my-6 p-4 rounded-xl bg-dark-950/70 border border-white/5 space-y-2 text-xs font-mono">
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Device</span>
+                  <span class="text-slate-200">Infinix HOT 50 Pro+</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Build</span>
+                  <span class="text-slate-200">17.0.0.100 CN01 V1</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">SHA-256</span>
+                  <span class="text-indigo-300">9f84c2...a71e</span>
+                </div>
+              </div>
+
+              <ul class="space-y-2.5 text-sm text-slate-300 mb-6">
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl1Feat1">Basis ColorOS 17 CN X6880</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span data-i18n="dl1Feat2">Uji
+                    Coba Fitur & Tweaks Terbaru</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl1Feat3">Cocok untuk Pengujian Komunitas</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-8 pb-8 space-y-2.5">
+            <button type="button" data-rom-note="rom1"
+              class="rom-note-btn w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 text-indigo-300 hover:text-white text-xs font-semibold transition-all cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span data-i18n="romNoteBtn">Catatan</span>
+            </button>
+            <a href="https://sfl.gl/uReE1" target="_blank" rel="noopener noreferrer" data-i18n="dl1Btn"
+              class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl glass-card hover:bg-white/10 text-white font-semibold text-sm transition-all">
+              Mediafire
+            </a>
+            <a href="#" data-link-disabled="true" data-i18n="dl2MirrorBtn"
+              class="block text-center py-2 px-4 rounded-xl glass-card hover:bg-white/10 text-slate-300 hover:text-white font-medium text-xs transition-all">
+              Mirror Server (Offline)
+            </a>
+          </div>
+        </div>
+
+        <!-- ROM 2 -->
+        <div data-rom-page="2"
+          class="rom-slide-card group kernel-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between fade-up">
+          <div>
+            <div class="relative h-44 bg-dark-950 overflow-hidden border-b border-white/10">
+              <img src="COS2.jpg" alt="ColorOS 17.0.0.100 CN01 Port X6880"
+                onerror="this.onerror=null;this.src='round.png';"
+                class="w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/30 to-transparent"></div>
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                <span
+                  class="px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-slate-200">Main
+                  Build</span>
+                <span
+                  class="px-2.5 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-indigo-300">17.0.0.100
+                  CN01 V2</span>
+              </div>
+            </div>
+
+            <div class="p-8">
+              <h3 data-i18n="dl2Title"
+                class="text-xl font-bold text-white group-hover:text-indigo-200 transition-colors">ColorOS 17 Release Port
+              </h3>
+              <p data-i18n="dl2Desc" class="text-slate-400 text-sm mt-1">Build Port ROM utama ColorOS 17 (17.0.0.100
+                CN01) untuk Infinix HOT 50 Pro Plus.</p>
+
+              <div class="my-6 p-4 rounded-xl bg-dark-950/70 border border-white/5 space-y-2 text-xs font-mono">
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Codename</span>
+                  <span class="text-slate-200">Infinix HOT 50 Pro+</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Build</span>
+                  <span class="text-slate-200">17.0.0.100 CN01 V2</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">SHA-256</span>
+                  <span class="text-indigo-300">4c19b8...e03d</span>
+                </div>
+              </div>
+
+              <ul class="space-y-2.5 text-sm text-slate-300 mb-6">
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl2Feat1">Port Utama ColorOS 17.0.0.100 CN01</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl2Feat2">Penyesuaian Display, Cutout & Sistem</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl2Feat3">Dukungan Modul & Root</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl2Feat4">Tersedia di Server Utama & Mirror</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-8 pb-8 space-y-2.5">
+            <button type="button" data-rom-note="rom2"
+              class="rom-note-btn w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 text-indigo-300 hover:text-white text-xs font-semibold transition-all cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span data-i18n="romNoteBtn">Catatan</span>
+            </button>
+            <a href="https://sfl.gl/QvEydub" target="_blank" rel="noopener noreferrer" data-i18n="dl1Btn"
+              class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl glass-card hover:bg-white/10 text-white font-semibold text-sm transition-all">
+              MediaFire
+            </a>
+            <a href="https://sfl.gl/iqgM7q3B" target="_blank" rel="noopener noreferrer" data-i18n="dl1Btn"
+              class="block text-center py-2 px-4 rounded-xl glass-card hover:bg-white/10 text-slate-300 hover:text-white font-medium text-xs transition-all">
+              Pixeldrain (Mirror)
+            </a>
+          </div>
+        </div>
+
+        <!-- ROM 3 -->
+        <div data-rom-page="3"
+          class="rom-slide-card group kernel-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between fade-up">
+          <div>
+            <div class="relative h-44 bg-dark-950 overflow-hidden border-b border-white/10">
+              <img src="PIC.jpg" alt="ColorOS 17 Port Lite & Patch X6880"
+                onerror="this.onerror=null;this.src='round.png';"
+                class="w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/30 to-transparent"></div>
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                <span
+                  class="px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-slate-200">ROM
+                  Patch</span>
+                <span
+                  class="px-2.5 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-indigo-300">X6880</span>
+              </div>
+            </div>
+
+            <div class="p-8">
+              <h3 data-i18n="dl3Title"
+                class="text-xl font-bold text-white group-hover:text-indigo-200 transition-colors">Coming Soon</h3>
+              <p data-i18n="dl3Desc" class="text-slate-400 text-sm mt-1">Rom Belum Tersedia</p>
+
+              <div class="my-6 p-4 rounded-xl bg-dark-950/70 border border-white/5 space-y-2 text-xs font-mono">
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Target</span>
+                  <span class="text-slate-200">Infinix Hot 50 Pro+</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">Build</span>
+                  <span class="text-slate-200">-</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500">SHA-256</span>
+                  <span class="text-indigo-300">7a20f1...9b4c</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-8 pb-8 space-y-2.5">
+            <button type="button" data-rom-note="rom3"
+              class="rom-note-btn w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 text-indigo-300 hover:text-white text-xs font-semibold transition-all cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span data-i18n="romNoteBtn">Catatan</span>
+            </button>
+            <a href="#" data-link-disabled="true" data-i18n="dl3Btn"
+              class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl glass-card hover:bg-white/10 text-white font-semibold text-sm transition-all">
+              Server Offline
+            </a>
+            <a href="#" data-link-disabled="true" data-i18n="dl3MirrorBtn"
+              class="block text-center py-2 px-4 rounded-xl glass-card hover:bg-white/10 text-slate-300 hover:text-white font-medium text-xs transition-all">
+              Mirror Server (Offline)
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paginasi Mobile ROM -->
+      <div id="downloads-mobile-pagination" class="mt-8 flex lg:hidden items-center justify-between gap-3">
+        <span id="downloads-mobile-counter"
+          class="px-4 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
+          1 / 3
+        </span>
+
+        <div class="flex items-center gap-2">
+          <button type="button" id="downloads-prev" data-i18n="prevBtn"
+            class="px-3.5 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all cursor-pointer">
+            Prev
+          </button>
+          <div id="downloads-page-numbers" class="flex items-center gap-1.5">
+            <button type="button" data-rom-page="1"
+              class="rom-page-btn w-8 h-8 rounded-full text-xs font-semibold bg-indigo-600 text-white transition-all cursor-pointer">1</button>
+            <button type="button" data-rom-page="2"
+              class="rom-page-btn w-8 h-8 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">2</button>
+            <button type="button" data-rom-page="3"
+              class="rom-page-btn w-8 h-8 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">3</button>
+          </div>
+          <button type="button" id="downloads-next" data-i18n="nextBtn"
+            class="px-3.5 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all cursor-pointer">
+            Next
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POP-UP MODAL: CATATAN RILIS ROM -->
+  <div id="rom-notes-modal"
+    class="app-modal-backdrop fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-dark-950/80 backdrop-blur-md"
+    role="dialog" aria-modal="true" aria-labelledby="rom-notes-title">
+    <div id="rom-notes-panel"
+      class="app-modal-panel w-full sm:max-w-lg max-h-[88vh] flex flex-col rounded-t-3xl sm:rounded-2xl bg-dark-900 border border-white/10 shadow-2xl overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-white/10 flex items-center justify-between gap-3 shrink-0">
+        <div>
+          <span id="rom-notes-badge" class="text-[11px] font-mono uppercase tracking-wider text-indigo-400">Infinix
+            X6880 • ColorOS 17</span>
+          <h3 id="rom-notes-title" class="text-base sm:text-lg font-extrabold text-white mt-0.5">Catatan Rilis</h3>
+        </div>
+        <button type="button" id="close-rom-notes-btn" aria-label="Tutup catatan"
+          class="w-9 h-9 rounded-full glass-card hover:bg-white/10 text-slate-300 hover:text-white flex items-center justify-center transition-all cursor-pointer shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="rom-notes-body"
+        class="p-5 sm:p-6 overflow-y-auto custom-modal-scroll space-y-3 text-xs sm:text-sm text-slate-300"></div>
+
+      <div class="px-5 sm:px-6 py-4 border-t border-white/10 bg-dark-950/50 shrink-0">
+        <button type="button" id="dismiss-rom-notes-btn" data-i18n="guideCloseBtn"
+          class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-semibold transition-all cursor-pointer">
+          Mengerti
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- POP-UP MODAL: LINK NONAKTIF / ERROR -->
+  <div id="link-error-modal"
+    class="app-modal-backdrop fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-dark-950/80 backdrop-blur-md"
+    role="dialog" aria-modal="true" aria-labelledby="link-error-title">
+    <div id="link-error-panel"
+      class="app-modal-panel w-full sm:max-w-md flex flex-col rounded-t-3xl sm:rounded-2xl bg-dark-900 border border-rose-500/30 shadow-2xl overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-white/10 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span
+            class="w-9 h-9 rounded-xl bg-rose-500/15 border border-rose-400/30 text-rose-400 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 9v2m0 4h.01M10.29 3.86l-8.48 14.7A1.5 1.5 0 003.11 20.8h17.78a1.5 1.5 0 001.3-2.24l-8.48-14.7a1.5 1.5 0 00-2.6 0z" />
+            </svg>
+          </span>
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-rose-400">Link Unavailable</span>
+            <h3 id="link-error-title" data-i18n="linkErrorTitle" class="text-base font-extrabold text-white mt-0.5">
+              Tautan Sedang Dinonaktifkan</h3>
+          </div>
+        </div>
+        <button type="button" id="close-link-error-btn" aria-label="Tutup pesan error"
+          class="w-9 h-9 rounded-full glass-card hover:bg-white/10 text-slate-300 hover:text-white flex items-center justify-center transition-all cursor-pointer shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 space-y-3 text-xs sm:text-sm text-slate-300">
+        <p id="link-error-desc" data-i18n="linkErrorDesc" class="text-slate-300 leading-relaxed">
+          Link unduhan ini sedang dimatikan atau belum tersedia untuk sementara. Coba cek mirror lain atau pantau update
+          berikutnya.
+        </p>
+        <div class="p-3 rounded-xl bg-dark-950/80 border border-white/5 font-mono text-[11px] text-rose-300 break-all">
+          <span id="link-error-label">-</span>
+        </div>
+      </div>
+
+      <div class="px-5 sm:px-6 py-4 border-t border-white/10 bg-dark-950/50">
+        <button type="button" id="dismiss-link-error-btn" data-i18n="guideCloseBtn"
+          class="w-full py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-semibold transition-all cursor-pointer">
+          Mengerti
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPECIAL THANKS / CREDITS SECTION -->
+  <section id="credits" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 fade-up">
+        <div>
+          <span data-i18n="creditsTag" class="text-indigo-400 text-sm font-bold uppercase tracking-wider">Special
+            Thanks</span>
+          <h2 data-i18n="creditsTitle" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Kontributor &
+            Dukungan Komunitas</h2>
+          <p data-i18n="creditsDesc" class="text-slate-400 mt-3 text-sm sm:text-base max-w-2xl">
+            Terima kasih kepada seluruh pengembang, porter, dan tester yang membantu mewujudkan proyek ColorOS 17 dan
+            kernel untuk X6880.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="flex flex-wrap gap-2" id="credits-filters" role="group" aria-label="Filter kontributor">
+            <button type="button" data-filter="all" data-i18n="filterAll"
+              class="c-filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-indigo-600 text-white transition-all cursor-pointer">Semua</button>
+            <button type="button" data-filter="bugfix" data-i18n="filterBugfix"
+              class="c-filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">Bug
+              Fixer</button>
+            <button type="button" data-filter="sharing" data-i18n="filterSharing"
+              class="c-filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">Sharing</button>
+            <button type="button" data-filter="module" data-i18n="filterModule"
+              class="c-filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">Module</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="credits-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <div id="credits-pagination" class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span id="credits-counter" class="px-4 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
+          1 / 2
+        </span>
+
+        <div class="flex flex-wrap items-center gap-2" id="credits-page-controls">
+          <button type="button" id="credits-prev" data-i18n="prevBtn"
+            class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all cursor-pointer">
+            Prev
+          </button>
+          <div id="credits-page-numbers" class="flex flex-wrap gap-2"></div>
+          <button type="button" id="credits-next" data-i18n="nextBtn"
+            class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all cursor-pointer">
+            Next
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINK HUB SECTION (Menggantikan FAQ) -->
+  <section id="faq" class="pt-24 pb-16 relative overflow-hidden">
+    <div class="seamless-bg-fade pointer-events-none" aria-hidden="true"></div>
+    <div class="seamless-glow-orb pointer-events-none" aria-hidden="true"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div id="kayoko-portal-card" class="seamless-portal-wrap fade-up relative py-8 sm:py-14 text-center">
+        <div
+          class="w-20 h-20 sm:w-24 sm:h-24 mx-auto rounded-3xl bg-gradient-to-tr from-indigo-600 via-purple-500 to-pink-500 p-[2px] shadow-2xl shadow-indigo-500/25 mb-6 portal-float">
+          <img src="WEB.jpg" alt="KayokoProject" onerror="this.onerror=null;this.src='round.png';"
+            class="w-full h-full object-cover rounded-[22px]" />
+        </div>
+
+        <h2 data-i18n-html="portalTitle"
+          class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]">
+          Kunjungi <span
+            class="kayoko-gradient-shift kayoko-bold-text font-black bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">KayokoProject</span>
+        </h2>
+
+        <p data-i18n="portalDesc" class="text-slate-300 text-base sm:text-lg mt-4 max-w-2xl mx-auto leading-relaxed">
+          Punya APK mod, module, tweak, atau rilis keren buatanmu sendiri? Yuk unggah dan bagikan karyamu ke komunitas
+          di portal utama KayokoProject!
+        </p>
+
+        <div
+          class="mt-8 max-w-2xl mx-auto flex items-center justify-between gap-3 px-5 py-3.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md">
+          <a href="https://kayokoproject-68d2a.web.app/" target="_blank" rel="noopener noreferrer"
+            class="text-xs sm:text-base font-mono text-indigo-300 hover:text-white truncate transition-colors">
+            https://kayokoproject-68d2a.web.app/
+          </a>
+          <button id="copy-portal-url-btn" type="button"
+            class="px-3.5 py-1.5 rounded-full bg-white/[0.07] hover:bg-white/[0.14] text-xs sm:text-sm font-semibold text-slate-200 transition-all cursor-pointer shrink-0">
+            <span id="copy-url-label" data-i18n="copyLinkBtn">Salin</span>
+          </button>
+        </div>
+
+        <div class="mt-8 flex items-center justify-center">
+          <a href="https://kayokoproject-68d2a.web.app/" target="_blank" rel="noopener noreferrer"
+            class="portal-cta-btn inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:brightness-110 text-white font-bold text-sm sm:text-base shadow-lg shadow-indigo-600/30 transition-all">
+            <span data-i18n="portalCtaBtn">Upload APK Mod / Module Sekarang</span>
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300" fill="none" stroke="currentColor"
+              stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-dark-950/90 py-5 relative z-20">
+    <div
+      class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <a href="#top" class="font-bold text-white tracking-tight hover:text-indigo-300 transition-colors">
+        Kayoko<span class="text-indigo-400">Project</span>
+      </a>
+
+      <p data-i18n="footerCopy" class="text-center text-slate-400">
+        © 2026 KayokoProject • ColorOS 17 (X6880). Semua hak cipta dilindungi.
+      </p>
+
+      <div class="flex items-center justify-center gap-3.5">
+        <a href="https://t.me/kayokoprojectall/1" target="_blank" rel="noopener noreferrer" aria-label="Telegram"
+          title="Telegram"
+          class="w-9 h-9 rounded-full bg-white/[0.04] hover:bg-indigo-500/20 border border-white/10 hover:border-indigo-400/40 text-slate-300 hover:text-white flex items-center justify-center transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M21.944 4.507a1.5 1.5 0 0 0-1.61-.247L3.11 11.106a1.5 1.5 0 0 0 .12 2.836l4.02 1.34 1.54 4.843a1.5 1.5 0 0 0 2.57.526l2.37-2.617 4.35 3.192a1.5 1.5 0 0 0 2.365-.91l2.73-14.2a1.5 1.5 0 0 0-.471-1.61zm-3.71 3.74-7.66 6.96a.75.75 0 0 0-.227.42l-.38 2.32-.93-2.92 9.17-6.78z" />
+          </svg>
+        </a>
+
+        <a href="https://www.tiktok.com/@systhetic.cn" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+          title="TikTok"
+          class="w-9 h-9 rounded-full bg-white/[0.04] hover:bg-pink-500/20 border border-white/10 hover:border-pink-400/40 text-slate-300 hover:text-white flex items-center justify-center transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+          </svg>
+        </a>
+
+        <a href="https://www.youtube.com/@nightcoremusiclyricsid" target="_blank" rel="noopener noreferrer"
+          aria-label="YouTube" title="YouTube"
+          class="w-9 h-9 rounded-full bg-white/[0.04] hover:bg-rose-500/20 border border-white/10 hover:border-rose-400/40 text-slate-300 hover:text-white flex items-center justify-center transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="system.js"></script>
+</body>
+
+</html>
