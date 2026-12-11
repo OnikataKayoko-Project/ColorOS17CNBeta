@@ -46,7 +46,7 @@ const translations = {
     srv6Desc:
       'Informasi versi, ukuran file, dan ringkasan perubahan tiap build untuk memudahkan pemilihan file.',
     processTag: 'Alur Instalasi',
-    processTitle: '4 Langkah Sebelum & Saat Flashing',
+
     step1Title: 'Backup Data',
     step1Desc:
       'Cadangkan data penting serta partisi penting sebelum melakukan proses flashing ROM atau kernel.',
@@ -65,22 +65,22 @@ const translations = {
       'Pilih paket Port ROM ColorOS 17 untuk Infinix HOT 50 Pro Plus (X6880) sesuai build atau kebutuhan patch yang kamu inginkan.',
     dl1Title: 'ColorOS 17 CN Beta Port',
     dl1Desc:
-      'Paket uji coba fitur dan penyesuaian sistem untuk Infinix HOT 50 Pro Plus (X6880).',
+      'Build Port ROM Beta ColorOS 17 (17.0.0.100 CN) untuk Infinix HOT 50 Pro Plus.',
     dl1Feat1: 'Hype ColorOS 17 CN di X6880',
     dl1Feat2: 'Coba Fitur Baru & Tweaks Duluan',
     dl1Feat3: 'Sensasi UI Flagship Paling Dicari',
     dl2Desc:
-      'Build Port ROM utama ColorOS 17 (17.0.0.100 CN01) untuk Infinix HOT 50 Pro Plus.',
+      'Build Port ROM utama ColorOS 17 (17.0.0.100 CN) untuk Infinix HOT 50 Pro Plus.',
     dl2Feat1: 'ColorOS 17.0.0.100 CN01 Main Build',
     dl2Feat2: 'Fix Brightness, Face Unlock & AI',
     dl2Feat3: 'Dukungan Modul, OTG & SD Card',
     dl2Feat4: 'Tersedia di Server Utama & Mirror',
     dl2Btn: 'Download Port ROM (Primary)',
     dl2MirrorBtn: 'Mirror Server (Offline)',
-    dl3Title: 'Coming Soon',
-    dl3Desc: 'Rom Belum Tersedia',
-    dl3Btn: 'Offline',
-    dl3MirrorBtn: 'Server Offline',
+    dl3Title: 'ColorOS 17 CN Final Port',
+    dl3Desc: 'Build Port ROM Terakhir ColorOS 17 (17.0.0.100 CN) untuk Infinix HOT 50 Pro Plus.',
+    dl3Btn: 'MediaFire',
+    dl3MirrorBtn: 'Pixeldrain (Mirror)',
     workTag: 'Kernel Downloader',
     workTitle: 'Daftar Rilis Kernel X6880',
     kernelGuideBtn: 'Cara Instalasi Kernel',
@@ -117,8 +117,10 @@ const translations = {
     copyLinkBtn: 'Salin',
     portalCtaBtn: 'Upload APK Mod / Module Sekarang',
     footerCopy: '© 2026 KayokoProject • ColorOS 17 (X6880). Semua hak cipta dilindungi.',
-   
-
+    dl3Feat1: 'Menambahkan beberapa tampilan dari PUI Theme',
+    dl3Feat2: 'Menambahkan Dolby Atmos',
+    dl3Feat3: 'Menambahkan Animasi Fingerprint baru',
+    dl3Feat4: 'Menghapus beberapa AI agar ringan',
     backToFlashStepsSub: 'How To Flash',
     mobileFlashBtn: 'How To Flash',
     mobileFixBtn: 'How To Fix',
@@ -126,6 +128,55 @@ const translations = {
     romNoteBtn: 'Catatan',
     linkErrorTitle: 'Tautan Sedang Dinonaktifkan',
     linkErrorDesc: 'Link unduhan ini sedang dimatikan atau belum tersedia untuk sementara. Coba cek mirror lain atau pantau update berikutnya.',
+    creditsTag: "Special Thanks",
+    creditsTitle: "Kontributor & Dukungan Komunitas",
+    creditsDesc: "Terima kasih kepada seluruh pengembang, porter, dan tester yang membantu mewujudkan proyek ColorOS 17 dan kernel untuk X6880.",
+    filterAll: "Semua",
+    filterBugfix: "Bug Fixer",
+    filterSharing: "Sharing",
+    filterModule: "Module",
+    ssTag: "UI & System Capture",
+    ssTitle: "Screenshot & Video Clip ColorOS 17 X6880",
+    ssDesc: "Tangkapan layar dan klip video tampilan Lockscreen, Control Center, Pengaturan Sistem, serta fitur harian pada Infinix HOT 50 Pro Plus (X6880).",
+  mobileStackHint: "Ketuk kartu terdepan untuk memindah ke belakang",
+    flashStep1Title: "Ekstrak File .ZIP",
+    flashStep1Desc: "Ekstrak file .ZIP-nya terlebih dahulu.",
+    flashStep2Title: "Flash super.img",
+    flashStep2Desc: "Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super).",
+    flashStep3Title: "Flash Kernel Permissive KSU",
+    flashStep3Desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel).",
+    flashStep4Title: "Wipe Data",
+    flashStep4Desc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe).",
+    flashStep5Title: "Format Data",
+    flashStep5Desc: "Lalu lakukan Format Data (ketik yes).",
+    flashStep6Title: "Reboot System",
+    flashStep6Desc: "Reboot system.",
+    flashStep7Title: "Wipe Internal Storage",
+    flashStep7Desc: "Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe).",
+    flashStep8Title: "Tutorial YouTube",
+    flashStep8Desc: "Tonton panduan lengkap instalasi di YouTube (Cyro).",
+    foxStep1: "Matikan PIN/kata sandi di perangkatmu terlebih dahulu.",
+    foxStep2: "Masuk ke OrangeFox, lalu ketuk tombol Home.",
+    foxStep3: "Buka menu, lalu pilih Terminal.",
+    foxStep4Prefix: "Masukkan perintah berikut agar internal storage terbaca:",
+    foxStep5: "Keluar dari terminal, lalu cek kembali pada tab Files.",
+    downNoteBadge: "Catatan",
+    downNoteTitle: "Fix OrangeFOX (Failed to Decrypt 0)",
+    downNoteDesc: "Apabila internal storage tidak terbaca, pakai cara panduan berikut.",
+    downStep1Title: "Ekstrak File .ZIP",
+    downStep1Desc: "Ekstrak file .ZIP-nya terlebih dahulu.",
+    downStep2Title: "Flash super.img",
+    downStep2Desc: "Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super).",
+    downStep3Title: "Flash Kernel Permissive KSU",
+    downStep3Desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel).",
+    downStep4Title: "Format Data",
+    downStep4Desc: "Lalu lakukan Format Data (ketik yes).",
+    downPanicBadge: "PANIK",
+    downPanicTitle: "Reboot Recovery",
+    downPanicDesc: "Kalau format data & wipe gagal, bisa di atasi dengan REBOOT RECOVERY, lalu lakukan hal serupa seperti sebelumnya.",
+    bugfreeStep1Title: "Pindah ke ColorOS 16.0.7 CN",
+    bugfreeStep1Desc: "Download dan pindah ROM ke ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS)."
+  
   },
   en: {
     pageTitle: 'Kayoko Project',
@@ -174,7 +225,7 @@ const translations = {
     srv6Desc:
       'Structured feedback tracking to catch regressions and improve each release.',
     processTag: 'Workflow',
-    processTitle: '4 Steps to a Clean Setup',
+
     step1Title: 'Check Build & SHA-256',
     step1Desc:
       'Verify your device codename (X6880), ColorOS 17 build (17.0.0.100 CN01), and file checksums.',
@@ -205,10 +256,14 @@ const translations = {
     dl2Feat4: 'Available on Primary & Mirror Servers',
     dl2Btn: 'Download Port ROM (Primary)',
     dl2MirrorBtn: 'Mirror Server (Offline)',
-    dl3Title: 'Coming Soon',
-    dl3Desc: 'ROM Not Yet Available',
-    dl3Btn: 'Offline',
-    dl3MirrorBtn: 'Server Offline',
+    dl3Title: 'ColorOS 17 CN Final Port',
+    dl3Desc: 'Final release of the ColorOS 17 China Port series.',
+    dl3Btn: 'MediaFire',
+    dl3MirrorBtn: 'Pixeldrain (Mirror)',
+    dl3Feat1: 'Added Several PUI Theme Visuals',
+    dl3Feat2: 'Added Dolby Atmos',
+    dl3Feat3: 'Added New Fingerprint Animations',
+    dl3Feat4: 'Removed Some AI Features for Performance',
     workTag: 'Kernel Downloader',
     workTitle: 'X6880 Kernel Releases',
     kernelGuideBtn: 'Kernel Install Guide',
@@ -251,6 +306,55 @@ const translations = {
     romNoteBtn: 'Notes',
     linkErrorTitle: 'Link Currently Disabled',
     linkErrorDesc: 'This download link is disabled or temporarily unavailable. Try a mirror or check back for the next update.',
+    creditsTag: "Special Thanks",
+    creditsTitle: "Contributors & Community Support",
+    creditsDesc: "Thanks to all developers, porters, and testers who helped bring the ColorOS 17 and kernel project for X6880 to life.",
+    filterAll: "All",
+    filterBugfix: "Bug Fixer",
+    filterSharing: "Sharing",
+    filterModule: "Module",
+    ssTag: "UI & System Capture",
+    ssTitle: "ColorOS 17 X6880 Screenshots & Video Clips",
+    ssDesc: "Screenshots and video clips showcasing the Lockscreen, Control Center, System Settings, and daily features on Infinix HOT 50 Pro Plus (X6880).",
+    mobileStackHint: "Tap the front card to send it to the back",
+    flashStep1Title: "Extract .ZIP File",
+    flashStep1Desc: "Extract the .ZIP file first.",
+    flashStep2Title: "Flash super.img",
+    flashStep2Desc: "Boot into OrangeFox, then flash the super.img file | (check the super partition).",
+    flashStep3Title: "Flash Permissive KSU Kernel",
+    flashStep3Desc: "Flash the Permissive KSU Kernel (available in the Kernel Tab).",
+    flashStep4Title: "Wipe Data",
+    flashStep4Desc: "Perform Wipe Data (check Dalvik, Cache, Data, then swipe).",
+    flashStep5Title: "Format Data",
+    flashStep5Desc: "Then perform Format Data (type yes).",
+    flashStep6Title: "Reboot System",
+    flashStep6Desc: "Reboot system.",
+    flashStep7Title: "Wipe Internal Storage",
+    flashStep7Desc: "Boot back into OrangeFox, and perform Wipe Data (check Internal Storage, then swipe).",
+    flashStep8Title: "YouTube Tutorial",
+    flashStep8Desc: "Watch the full installation guide on YouTube (Cyro).",
+    foxStep1: "Turn off your device PIN/password first.",
+    foxStep2: "Go into OrangeFox, then tap the Home button.",
+    foxStep3: "Open the menu, then select Terminal.",
+    foxStep4Prefix: "Enter the following command so internal storage is detected:",
+    foxStep5: "Exit the terminal, then check the Files tab again.",
+    downNoteBadge: "Note",
+    downNoteTitle: "Fix OrangeFOX (Failed to Decrypt 0)",
+    downNoteDesc: "If internal storage is not detected, use the guide steps below.",
+    downStep1Title: "Extract .ZIP File",
+    downStep1Desc: "Extract the .ZIP file first.",
+    downStep2Title: "Flash super.img",
+    downStep2Desc: "Boot into OrangeFox, then flash the super.img file | (check the super partition).",
+    downStep3Title: "Flash Permissive KSU Kernel",
+    downStep3Desc: "Flash the Permissive KSU Kernel (available in the Kernel Tab).",
+    downStep4Title: "Format Data",
+    downStep4Desc: "Then perform Format Data (type yes).",
+    downPanicBadge: "PANIC",
+    downPanicTitle: "Reboot Recovery",
+    downPanicDesc: "If format data & wipe fail, fix it with REBOOT RECOVERY, then repeat the steps as before.",
+    bugfreeStep1Title: "Switch to ColorOS 16.0.7 CN",
+    bugfreeStep1Desc: "Download and switch ROM to ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS)."
+
   },
 };
 
@@ -260,6 +364,11 @@ function updateVideoButtonLabels() {
   const playIcon = document.getElementById('video-play-icon');
   const muteLabel = document.getElementById('video-mute-label');
   const muteIcon = document.getElementById('video-mute-icon');
+
+  updateVideoButtonLabels();
+  if (typeof window.syncTutorialLanguage === 'function') {
+    window.syncTutorialLanguage();
+  }
 
   if (heroVideo && playLabel) {
     playLabel.textContent = heroVideo.paused ? dict.videoPlay : dict.videoPause;
@@ -1520,23 +1629,37 @@ if (document.readyState === "loading") {
     rom3: {
       badge: "ROM Patch • X6880",
       title: {
-        id: "Catatan Rilis — Patch & Addon",
-        en: "Release Notes — Patch & Addon"
+        id: "Catatan Rilis — ColorOS 17 CN Last Port",
+        en: "Release Notes — ColorOS 17 CN Last Port"
       },
       features: {
         id: [
-          "NULL"
+          "Menambahkan beberapa tema dari PUI Theme, dari mulai efek buram, ikon dan lainnya",
+          "Menambahkan animasi sidik jari bertema Genshin Impact & CocaCola",
+          "Merubah beberapa suara sistem seperti suara charging, suara ketukan, suara mengunci layar, dan lainnya",
+          "Menambahkan Dolby Atmos untuk pengalaman audio yang lebih baik",
+          "Merubah Keyboard menjadi GboardWu agar bisa menggunakan tema efek buram",
+          "Merubah tampilan penginstalan aplikasi menjadi lebih menarik dengan efek buram",
+          "Menambahkan browser sementara",
+          "Menghapus beberapa AI bawaan ColorOS 17"
         ],
         en: [
-          "NULL"
+          "Adding several themes from PUI Theme, including blur effects, icons, and more",
+          "Adding Genshin Impact & CocaCola themed fingerprint animations",
+          "Changing some system sounds such as charging sound, tap sound, lock screen sound, and more",
+          "Adding Dolby Atmos for a better audio experience",
+          "Changing the keyboard to GboardWu to use blur effect themes",
+          "Changing the app installation interface to be more attractive with blur effects",
+          "Adding a temporary browser",
+          "Removing some built-in ColorOS 17 AI features"
         ]
       },
       knownBugs: {
         id: [
-          "NULL"
+          "Bug Random cahaya layar turun saat menghidupkan dan mematikan layar terus menerus",
         ],
         en: [
-          "NULL",
+          "Random screen brightness issues when turning the screen on and off continuously",
         ]
       }
     }
@@ -2763,24 +2886,131 @@ if (document.readyState === "loading") {
   const openFixBtn = document.getElementById("mobile-open-fix-btn");
   if (!modalBody) return;
 
-  const flashCards = [
-    { num: "01", badge: "STEP 01", titleKey: "flashStep1Title", descKey: "flashStep1Desc", fallbackTitle: "Ekstrak File .ZIP", fallbackDesc: "Ekstrak file .ZIP-nya terlebih dahulu." },
-    { num: "02", badge: "STEP 02", titleKey: "flashStep2Title", descKey: "flashStep2Desc", fallbackTitle: "Flash system.img", fallbackDesc: "Masuk ke OrangeFox, lalu flash file system.img." },
-    { num: "03", badge: "STEP 03", titleKey: "flashStep3Title", descKey: "flashStep3Desc", fallbackTitle: "Kernel Permissive KSU", fallbackDesc: "Flash Kernel Permissive KSU (tersedia di Extension Module)." },
-    { num: "04", badge: "STEP 04", titleKey: "flashStep4Title", descKey: "flashStep4Desc", fallbackTitle: "Wipe Data", fallbackDesc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe)." },
-    { num: "05", badge: "STEP 05", titleKey: "flashStep5Title", descKey: "flashStep5Desc", fallbackTitle: "Format Data", fallbackDesc: "Lalu lakukan Format Data (ketik yes)." },
-    { num: "06", badge: "STEP 06", titleKey: "flashStep6Title", descKey: "flashStep6Desc", fallbackTitle: "Reboot System", fallbackDesc: "Reboot system." },
-    { num: "07", badge: "STEP 07", titleKey: "flashStep7Title", descKey: "flashStep7Desc", fallbackTitle: "Wipe Internal Storage", fallbackDesc: "Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe)." }
-  ];
+const flashCards = [
+  {
+    num: "01",
+    badge: "STEP 01",
+    titleKey: "flashStep1Title",
+    descKey: "flashStep1Desc",
+    fallbackTitle: "Ekstrak File .ZIP",
+    fallbackDesc: "Ekstrak file .ZIP-nya terlebih dahulu.",
+    enTitle: "Extract .ZIP File",
+    enDesc: "Extract the .ZIP file first."
+  },
+  {
+    num: "02",
+    badge: "STEP 02",
+    titleKey: "flashStep2Title",
+    descKey: "flashStep2Desc",
+    fallbackTitle: "Flash system.img",
+    fallbackDesc: "Masuk ke OrangeFox, lalu flash file system.img.",
+    enTitle: "Flash system.img",
+    enDesc: "Boot into OrangeFox, then flash the system.img file."
+  },
+  {
+    num: "03",
+    badge: "STEP 03",
+    titleKey: "flashStep3Title",
+    descKey: "flashStep3Desc",
+    fallbackTitle: "Kernel Permissive KSU",
+    fallbackDesc: "Flash Kernel Permissive KSU (tersedia di Extension Module).",
+    enTitle: "Permissive KSU Kernel",
+    enDesc: "Flash the Permissive KSU Kernel (available in Extension Module)."
+  },
+  {
+    num: "04",
+    badge: "STEP 04",
+    titleKey: "flashStep4Title",
+    descKey: "flashStep4Desc",
+    fallbackTitle: "Wipe Data",
+    fallbackDesc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe).",
+    enTitle: "Wipe Data",
+    enDesc: "Perform Wipe Data (check Dalvik, Cache, Data, then swipe)."
+  },
+  {
+    num: "05",
+    badge: "STEP 05",
+    titleKey: "flashStep5Title",
+    descKey: "flashStep5Desc",
+    fallbackTitle: "Format Data",
+    fallbackDesc: "Lalu lakukan Format Data (ketik yes).",
+    enTitle: "Format Data",
+    enDesc: "Then perform Format Data (type yes)."
+  },
+  {
+    num: "06",
+    badge: "STEP 06",
+    titleKey: "flashStep6Title",
+    descKey: "flashStep6Desc",
+    fallbackTitle: "Reboot System",
+    fallbackDesc: "Reboot system.",
+    enTitle: "Reboot System",
+    enDesc: "Reboot system."
+  },
+  {
+    num: "07",
+    badge: "STEP 07",
+    titleKey: "flashStep7Title",
+    descKey: "flashStep7Desc",
+    fallbackTitle: "Wipe Internal Storage",
+    fallbackDesc: "Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe).",
+    enTitle: "Wipe Internal Storage",
+    enDesc: "Boot back into OrangeFox, and perform Wipe Data (check Internal Storage, then swipe)."
+  }
+];
 
-  const fixCards = [
-    { num: "01", badge: "FIX 01", titleKey: "foxStep1", fallbackDesc: "Matikan PIN/kata sandi di perangkatmu terlebih dahulu." },
-    { num: "02", badge: "FIX 02", titleKey: "foxStep2", fallbackDesc: "Masuk ke OrangeFox, lalu ketuk tombol Home." },
-    { num: "03", badge: "FIX 03", titleKey: "foxStep3", fallbackDesc: "Buka menu, lalu pilih Terminal." },
-    { num: "04", badge: "FIX 04", titleKey: "foxStep4Prefix", fallbackDesc: "Masukkan perintah berikut agar internal storage terbaca:", code: "mount --bind /data/media/0 /sdcard" },
-    { num: "05", badge: "FIX 05", titleKey: "foxStep5", fallbackDesc: "Keluar dari terminal, lalu cek kembali pada tab Files." }
-  ];
+const fixCards = [
+  {
+    num: "01",
+    badge: "FIX 01",
+    titleKey: "foxStep1",
+    fallbackDesc: "Matikan PIN/kata sandi di perangkatmu terlebih dahulu.",
+    enDesc: "Turn off your device PIN/password first."
+  },
+  {
+    num: "02",
+    badge: "FIX 02",
+    titleKey: "foxStep2",
+    fallbackDesc: "Masuk ke OrangeFox, lalu ketuk tombol Home.",
+    enDesc: "Go into OrangeFox, then tap the Home button."
+  },
+  {
+    num: "03",
+    badge: "FIX 03",
+    titleKey: "foxStep3",
+    fallbackDesc: "Buka menu, lalu pilih Terminal.",
+    enDesc: "Open the menu, then select Terminal."
+  },
+  {
+    num: "04",
+    badge: "FIX 04",
+    titleKey: "foxStep4Prefix",
+    fallbackDesc: "Masukkan perintah berikut agar internal storage terbaca:",
+    enDesc: "Enter the following command so internal storage is detected:",
+    code: "mount --bind /data/media/0 /sdcard"
+  },
+  {
+    num: "05",
+    badge: "FIX 05",
+    titleKey: "foxStep5",
+    fallbackDesc: "Keluar dari terminal, lalu cek kembali pada tab Files.",
+    enDesc: "Exit the terminal, then check the Files tab again."
+  }
+];
 
+function getCardLocaleText(card, lang = "id", dict = {}) {
+  const isEn = lang === "en";
+
+  const title = isEn
+    ? (dict[card.titleKey] ?? card.enTitle ?? card.fallbackTitle ?? "")
+    : (dict[card.titleKey] ?? card.idTitle ?? card.fallbackTitle ?? "");
+
+  const desc = isEn
+    ? (dict[card.descKey] ?? card.enDesc ?? card.fallbackDesc ?? "")
+    : (dict[card.descKey] ?? card.idDesc ?? card.fallbackDesc ?? "");
+
+  return { title, desc };
+}
   function getI18nText(key, fallback) {
     const ref = document.querySelector(`[data-i18n="${key}"]`);
     return ref && ref.textContent.trim() ? ref.textContent.trim() : fallback;
@@ -2895,89 +3125,297 @@ if (document.readyState === "loading") {
   const tutorials = [
     {
       tag: "Guides",
+      enTag: "Guides",
       title: "How To Flash",
+      enTitle: "How To Flash",
       short: "How To Flash",
+      enShort: "How To Flash",
       steps: [
-        { accent: "indigo", badge: "STEP 01", title: "Ekstrak File .ZIP", desc: "Ekstrak file .ZIP-nya terlebih dahulu." },
-        { accent: "purple", badge: "STEP 02", title: "Flash super.img", desc: "Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super)." },
-        { accent: "pink", badge: "STEP 03", title: "Flash Kernel Permissive KSU", desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel)." },
-        { accent: "emerald", badge: "STEP 04", title: "Wipe Data", desc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe)." },
-        { accent: "amber", badge: "STEP 05", title: "Format Data", desc: "Lalu lakukan Format Data (ketik yes)." },
-        { accent: "cyan", badge: "STEP 06", title: "Reboot System", desc: "Reboot system." },
-        { accent: "rose", badge: "STEP 07", title: "Wipe Internal Storage", desc: "Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe)." },
+        {
+          accent: "indigo",
+          badge: "STEP 01",
+          title: "Ekstrak File .ZIP",
+          enTitle: "Extract .ZIP File",
+          desc: "Ekstrak file .ZIP-nya terlebih dahulu.",
+          enDesc: "Extract the .ZIP file first."
+        },
+        {
+          accent: "purple",
+          badge: "STEP 02",
+          title: "Flash super.img",
+          enTitle: "Flash super.img",
+          desc: "Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super).",
+          enDesc: "Boot into OrangeFox, then flash the super.img file | (check the super partition)."
+        },
+        {
+          accent: "pink",
+          badge: "STEP 03",
+          title: "Flash Kernel Permissive KSU",
+          enTitle: "Flash Permissive KSU Kernel",
+          desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel).",
+          enDesc: "Flash the Permissive KSU Kernel (available in the Kernel Tab)."
+        },
+        {
+          accent: "emerald",
+          badge: "STEP 04",
+          title: "Wipe Data",
+          enTitle: "Wipe Data",
+          desc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe).",
+          enDesc: "Perform Wipe Data (check Dalvik, Cache, Data, then swipe)."
+        },
+        {
+          accent: "amber",
+          badge: "STEP 05",
+          title: "Format Data",
+          enTitle: "Format Data",
+          desc: "Lalu lakukan Format Data (ketik yes).",
+          enDesc: "Then perform Format Data (type yes)."
+        },
+        {
+          accent: "cyan",
+          badge: "STEP 06",
+          title: "Reboot System",
+          enTitle: "Reboot System",
+          desc: "Reboot system.",
+          enDesc: "Reboot system."
+        },
+        {
+          accent: "rose",
+          badge: "STEP 07",
+          title: "Wipe Internal Storage",
+          enTitle: "Wipe Internal Storage",
+          desc: "Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe).",
+          enDesc: "Boot back into OrangeFox, and perform Wipe Data (check Internal Storage, then swipe)."
+        },
         {
           accent: "red",
           badge: "YOUTUBE",
           title: "Tutorial YouTube",
+          enTitle: "YouTube Tutorial",
           desc: `Tonton panduan lengkap instalasi di <a href="http://www.youtube.com/watch?v=Ept2a1LPzTY" target="_blank" rel="noopener noreferrer" class="mobile-step-link" style="color:#f87171;">YouTube (Cyro)</a>.`,
+          enDesc: `Watch the full installation guide on <a href="http://www.youtube.com/watch?v=Ept2a1LPzTY" target="_blank" rel="noopener noreferrer" class="mobile-step-link" style="color:#f87171;">YouTube (Cyro)</a>.`,
           url: "http://www.youtube.com/watch?v=Ept2a1LPzTY"
         }
       ]
     },
     {
       tag: "Guides",
+      enTag: "Guides",
       title: "Fix OrangeFOX (Failed to Decrypt 0)",
+      enTitle: "Fix OrangeFOX (Failed to Decrypt 0)",
       short: "Fix OrangeFOX & Internal Storage",
+      enShort: "Fix OrangeFOX & Internal Storage",
       steps: [
-        { accent: "amber", badge: "FIX 01", title: "Matikan PIN / Sandi", desc: "Matikan PIN/kata sandi di perangkatmu terlebih dahulu." },
-        { accent: "indigo", badge: "FIX 02", title: "Buka Home OrangeFox", desc: "Masuk ke OrangeFox, lalu ketuk tombol Home." },
-        { accent: "purple", badge: "FIX 03", title: "Buka Terminal", desc: "Buka menu, lalu pilih Terminal." },
-        { accent: "pink", badge: "FIX 04", title: "Bind /sdcard", desc: "Masukkan perintah berikut agar internal storage terbaca: mount --bind /data/media/0 /sdcard" },
-        { accent: "emerald", badge: "FIX 05", title: "Cek Tab Files", desc: "Keluar dari terminal, lalu cek kembali pada tab Files." }
+        {
+          accent: "amber",
+          badge: "FIX 01",
+          title: "Matikan PIN / Sandi",
+          enTitle: "Turn Off PIN / Password",
+          desc: "Matikan PIN/kata sandi di perangkatmu terlebih dahulu.",
+          enDesc: "Turn off your device PIN/password first."
+        },
+        {
+          accent: "indigo",
+          badge: "FIX 02",
+          title: "Buka Home OrangeFox",
+          enTitle: "Open OrangeFox Home",
+          desc: "Masuk ke OrangeFox, lalu ketuk tombol Home.",
+          enDesc: "Go into OrangeFox, then tap the Home button."
+        },
+        {
+          accent: "purple",
+          badge: "FIX 03",
+          title: "Buka Terminal",
+          enTitle: "Open Terminal",
+          desc: "Buka menu, lalu pilih Terminal.",
+          enDesc: "Open the menu, then select Terminal."
+        },
+        {
+          accent: "pink",
+          badge: "FIX 04",
+          title: "Bind /sdcard",
+          enTitle: "Bind /sdcard",
+          desc: "Masukkan perintah berikut agar internal storage terbaca: mount --bind /data/media/0 /sdcard",
+          enDesc: "Enter the following command so internal storage is detected: mount --bind /data/media/0 /sdcard"
+        },
+        {
+          accent: "emerald",
+          badge: "FIX 05",
+          title: "Cek Tab Files",
+          enTitle: "Check Files Tab",
+          desc: "Keluar dari terminal, lalu cek kembali pada tab Files.",
+          enDesc: "Exit the terminal, then check the Files tab again."
+        }
       ]
     },
     {
       tag: "Guides",
+      enTag: "Guides",
       title: "Downgrade ColorOS 17 ke ColorOS 16",
+      enTitle: "Downgrade ColorOS 17 to ColorOS 16",
       short: "Downgrade ColorOS 17 → 16",
+      enShort: "Downgrade ColorOS 17 → 16",
       steps: [
-        { accent: "cyan", badge: "Catatan", title: "Fix OrangeFOX (Failed to Decrypt 0)", desc: "Apabila internal storage tidak terbaca, pakai cara panduan berikut." },
-        { accent: "indigo", badge: "STEP 01", title: "Ekstrak File .ZIP", desc: "Ekstrak file .ZIP-nya terlebih dahulu." },
-        { accent: "amber", badge: "STEP 02", title: "Flash super.img", desc: "Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super)." },
-        { accent: "emerald", badge: "STEP 03", title: "Flash Kernel Permissive KSU", desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel)." },
-        { accent: "red", badge: "STEP 04", title: "Format Data", desc: "Lalu lakukan Format Data (ketik yes)." },
-        { accent: "purple", badge: "PANIK", title: "Reboot Recovery", desc: "Kalau format data & wipe gagal, bisa di atasi dengan REBOOT RECOVERY, lalu lakukan hal serupa seperti sebelumnya." }
+        {
+          accent: "cyan",
+          badge: "Catatan",
+          enBadge: "Note",
+          title: "Fix OrangeFOX (Failed to Decrypt 0)",
+          enTitle: "Fix OrangeFOX (Failed to Decrypt 0)",
+          desc: "Apabila internal storage tidak terbaca, pakai cara panduan berikut.",
+          enDesc: "If internal storage is not detected, use the guide steps below."
+        },
+        {
+          accent: "indigo",
+          badge: "STEP 01",
+          title: "Ekstrak File .ZIP",
+          enTitle: "Extract .ZIP File",
+          desc: "Ekstrak file .ZIP-nya terlebih dahulu.",
+          enDesc: "Extract the .ZIP file first."
+        },
+        {
+          accent: "amber",
+          badge: "STEP 02",
+          title: "Flash super.img",
+          enTitle: "Flash super.img",
+          desc: "Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super).",
+          enDesc: "Boot into OrangeFox, then flash the super.img file | (check the super partition)."
+        },
+        {
+          accent: "emerald",
+          badge: "STEP 03",
+          title: "Flash Kernel Permissive KSU",
+          enTitle: "Flash Permissive KSU Kernel",
+          desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel).",
+          enDesc: "Flash the Permissive KSU Kernel (available in the Kernel Tab)."
+        },
+        {
+          accent: "red",
+          badge: "STEP 04",
+          title: "Format Data",
+          enTitle: "Format Data",
+          desc: "Lalu lakukan Format Data (ketik yes).",
+          enDesc: "Then perform Format Data (type yes)."
+        },
+        {
+          accent: "purple",
+          badge: "PANIK",
+          enBadge: "PANIC",
+          title: "Reboot Recovery",
+          enTitle: "Reboot Recovery",
+          desc: "Kalau format data & wipe gagal, bisa di atasi dengan REBOOT RECOVERY, lalu lakukan hal serupa seperti sebelumnya.",
+          enDesc: "If format data & wipe fail, fix it with REBOOT RECOVERY, then repeat the steps as before."
+        }
       ]
     },
     {
       tag: "Guides",
+      enTag: "Guides",
       title: "Instalasi Tanpa Mengalami Bug",
+      enTitle: "Bug-Free Installation Guide",
       short: "Cara Instalasi Bebas Bug",
+      enShort: "Bug-Free Installation",
       steps: [
         {
           accent: "emerald",
           badge: "Download",
           title: "Pindah ke ColorOS 16.0.7 CN",
+          enTitle: "Switch to ColorOS 16.0.7 CN",
           desc: `Download dan pindah ROM ke ColorOS 16.0.7 CN by DIANfiit: <a href="https://pixeldrain.com/u/CTyfYfzS" target="_blank" rel="noopener noreferrer" class="mobile-step-link" style="color:#34d399;">pixeldrain.com/u/CTyfYfzS</a>.`,
+          enDesc: `Download and switch ROM to ColorOS 16.0.7 CN by DIANfiit: <a href="https://pixeldrain.com/u/CTyfYfzS" target="_blank" rel="noopener noreferrer" class="mobile-step-link" style="color:#34d399;">pixeldrain.com/u/CTyfYfzS</a>.`,
           url: "https://pixeldrain.com/u/CTyfYfzS"
         },
         {
           accent: "indigo",
           badge: "STEP 02",
           title: "Instal ROM ColorOS 16.0.7",
+          enTitle: "Install ColorOS 16.0.7 ROM",
           desc: "Lakukan instalasi ROM ColorOS 16.0.7 pakai cara ini (Downgrade ColorOS 17 ke ColorOS 16).",
+          enDesc: "Install the ColorOS 16.0.7 ROM using this method (Downgrade ColorOS 17 to ColorOS 16).",
           jumpTo: 2
         },
-        { accent: "purple", badge: "STEP 03", title: "Ekstrak File .ZIP", desc: "Ekstrak file .ZIP ColorOS 17 terlebih dahulu." },
-        { accent: "amber", badge: "STEP 04", title: "Flash super.img", desc: "Masuk ke OrangeFox, lalu flash file super.img (centang bagian super)." },
-        { accent: "cyan", badge: "STEP 05", title: "Flash Kernel Permissive KSU", desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel)." },
-        { accent: "rose", badge: "STEP 06", title: "Wipe & Format Data", desc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe), kemudian Format Data (ketik yes)." },
-        { accent: "indigo", badge: "STEP 07", title: "Reboot System", desc: "Reboot system." },
-        { accent: "purple", badge: "OPTIONAL", title: "Wipe Internal Storage", desc: "Opsional: Masuk Recovery, lakukan Wipe Data (centang Internal Storage, lalu Swipe)." }
+        {
+          accent: "purple",
+          badge: "STEP 03",
+          title: "Ekstrak File .ZIP",
+          enTitle: "Extract .ZIP File",
+          desc: "Ekstrak file .ZIP ColorOS 17 terlebih dahulu.",
+          enDesc: "Extract the ColorOS 17 .ZIP file first."
+        },
+        {
+          accent: "amber",
+          badge: "STEP 04",
+          title: "Flash super.img",
+          enTitle: "Flash super.img",
+          desc: "Masuk ke OrangeFox, lalu flash file super.img (centang bagian super).",
+          enDesc: "Boot into OrangeFox, then flash the super.img file (check the super partition)."
+        },
+        {
+          accent: "cyan",
+          badge: "STEP 05",
+          title: "Flash Kernel Permissive KSU",
+          enTitle: "Flash Permissive KSU Kernel",
+          desc: "Flash Kernel Permissive KSU (tersedia di Tab Kernel).",
+          enDesc: "Flash the Permissive KSU Kernel (available in the Kernel Tab)."
+        },
+        {
+          accent: "rose",
+          badge: "STEP 06",
+          title: "Wipe & Format Data",
+          enTitle: "Wipe & Format Data",
+          desc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe), kemudian Format Data (ketik yes).",
+          enDesc: "Perform Wipe Data (check Dalvik, Cache, Data, then swipe), then Format Data (type yes)."
+        },
+        {
+          accent: "indigo",
+          badge: "STEP 07",
+          title: "Reboot System",
+          enTitle: "Reboot System",
+          desc: "Reboot system.",
+          enDesc: "Reboot system."
+        },
+        {
+          accent: "purple",
+          badge: "OPTIONAL",
+          title: "Wipe Internal Storage",
+          enTitle: "Wipe Internal Storage",
+          desc: "Opsional: Masuk Recovery, lakukan Wipe Data (centang Internal Storage, lalu Swipe).",
+          enDesc: "Optional: Boot into Recovery, perform Wipe Data (check Internal Storage, then Swipe)."
+        }
       ]
     }
   ];
 
   const mobileColorStyles = {
-    indigo:  { bg: "linear-gradient(145deg, rgba(99, 102, 241, 0.24), rgba(15, 23, 42, 0.94))",  border: "rgba(129, 140, 248, 0.75)", glow: "0 12px 28px -6px rgba(99, 102, 241, 0.35)",  badgeBg: "rgba(99, 102, 241, 0.28)",  badgeBorder: "rgba(129, 140, 248, 0.60)", badgeText: "#c7d2fe" },
-    purple:  { bg: "linear-gradient(145deg, rgba(168, 85, 247, 0.24), rgba(15, 23, 42, 0.94))",  border: "rgba(192, 132, 252, 0.75)", glow: "0 12px 28px -6px rgba(168, 85, 247, 0.35)",  badgeBg: "rgba(168, 85, 247, 0.28)",  badgeBorder: "rgba(192, 132, 252, 0.60)", badgeText: "#e9d5ff" },
-    pink:    { bg: "linear-gradient(145deg, rgba(236, 72, 153, 0.24), rgba(15, 23, 42, 0.94))",  border: "rgba(244, 114, 182, 0.75)", glow: "0 12px 28px -6px rgba(236, 72, 153, 0.35)",  badgeBg: "rgba(236, 72, 153, 0.28)",  badgeBorder: "rgba(244, 114, 182, 0.60)", badgeText: "#fbcfe8" },
-    emerald: { bg: "linear-gradient(145deg, rgba(16, 185, 129, 0.26), rgba(15, 23, 42, 0.94))",  border: "rgba(52, 211, 153, 0.80)",  glow: "0 12px 28px -6px rgba(16, 185, 129, 0.38)",  badgeBg: "rgba(16, 185, 129, 0.30)",  badgeBorder: "rgba(52, 211, 153, 0.65)",  badgeText: "#a7f3d0" },
-    amber:   { bg: "linear-gradient(145deg, rgba(245, 158, 11, 0.24), rgba(15, 23, 42, 0.94))",  border: "rgba(251, 191, 36, 0.75)",  glow: "0 12px 28px -6px rgba(245, 158, 11, 0.35)",  badgeBg: "rgba(245, 158, 11, 0.28)",  badgeBorder: "rgba(251, 191, 36, 0.60)",  badgeText: "#fde68a" },
-    cyan:    { bg: "linear-gradient(145deg, rgba(6, 182, 212, 0.24), rgba(15, 23, 42, 0.94))",   border: "rgba(34, 211, 238, 0.75)",  glow: "0 12px 28px -6px rgba(6, 182, 212, 0.35)",   badgeBg: "rgba(6, 182, 212, 0.28)",   badgeBorder: "rgba(34, 211, 238, 0.60)",  badgeText: "#a5f3fc" },
-    rose:    { bg: "linear-gradient(145deg, rgba(244, 63, 94, 0.24), rgba(15, 23, 42, 0.94))",   border: "rgba(251, 113, 133, 0.75)", glow: "0 12px 28px -6px rgba(244, 63, 94, 0.35)",   badgeBg: "rgba(244, 63, 94, 0.28)",   badgeBorder: "rgba(251, 113, 133, 0.60)", badgeText: "#fecdd3" },
-    red:     { bg: "linear-gradient(145deg, rgba(239, 68, 68, 0.26), rgba(15, 23, 42, 0.94))",   border: "rgba(248, 113, 113, 0.82)", glow: "0 12px 28px -6px rgba(239, 68, 68, 0.40)",   badgeBg: "rgba(239, 68, 68, 0.30)",   badgeBorder: "rgba(248, 113, 113, 0.65)", badgeText: "#fecaca" }
+    indigo: { bg: "linear-gradient(145deg, rgba(99, 102, 241, 0.24), rgba(15, 23, 42, 0.94))", border: "rgba(129, 140, 248, 0.75)", glow: "0 12px 28px -6px rgba(99, 102, 241, 0.35)", badgeBg: "rgba(99, 102, 241, 0.28)", badgeBorder: "rgba(129, 140, 248, 0.60)", badgeText: "#c7d2fe" },
+    purple: { bg: "linear-gradient(145deg, rgba(168, 85, 247, 0.24), rgba(15, 23, 42, 0.94))", border: "rgba(192, 132, 252, 0.75)", glow: "0 12px 28px -6px rgba(168, 85, 247, 0.35)", badgeBg: "rgba(168, 85, 247, 0.28)", badgeBorder: "rgba(192, 132, 252, 0.60)", badgeText: "#e9d5ff" },
+    pink: { bg: "linear-gradient(145deg, rgba(236, 72, 153, 0.24), rgba(15, 23, 42, 0.94))", border: "rgba(244, 114, 182, 0.75)", glow: "0 12px 28px -6px rgba(236, 72, 153, 0.35)", badgeBg: "rgba(236, 72, 153, 0.28)", badgeBorder: "rgba(244, 114, 182, 0.60)", badgeText: "#fbcfe8" },
+    emerald: { bg: "linear-gradient(145deg, rgba(16, 185, 129, 0.26), rgba(15, 23, 42, 0.94))", border: "rgba(52, 211, 153, 0.80)", glow: "0 12px 28px -6px rgba(16, 185, 129, 0.38)", badgeBg: "rgba(16, 185, 129, 0.30)", badgeBorder: "rgba(52, 211, 153, 0.65)", badgeText: "#a7f3d0" },
+    amber: { bg: "linear-gradient(145deg, rgba(245, 158, 11, 0.24), rgba(15, 23, 42, 0.94))", border: "rgba(251, 191, 36, 0.75)", glow: "0 12px 28px -6px rgba(245, 158, 11, 0.35)", badgeBg: "rgba(245, 158, 11, 0.28)", badgeBorder: "rgba(251, 191, 36, 0.60)", badgeText: "#fde68a" },
+    cyan: { bg: "linear-gradient(145deg, rgba(6, 182, 212, 0.24), rgba(15, 23, 42, 0.94))", border: "rgba(34, 211, 238, 0.75)", glow: "0 12px 28px -6px rgba(6, 182, 212, 0.35)", badgeBg: "rgba(6, 182, 212, 0.28)", badgeBorder: "rgba(34, 211, 238, 0.60)", badgeText: "#a5f3fc" },
+    rose: { bg: "linear-gradient(145deg, rgba(244, 63, 94, 0.24), rgba(15, 23, 42, 0.94))", border: "rgba(251, 113, 133, 0.75)", glow: "0 12px 28px -6px rgba(244, 63, 94, 0.35)", badgeBg: "rgba(244, 63, 94, 0.28)", badgeBorder: "rgba(251, 113, 133, 0.60)", badgeText: "#fecdd3" },
+    red: { bg: "linear-gradient(145deg, rgba(239, 68, 68, 0.26), rgba(15, 23, 42, 0.94))", border: "rgba(248, 113, 113, 0.82)", glow: "0 12px 28px -6px rgba(239, 68, 68, 0.40)", badgeBg: "rgba(239, 68, 68, 0.30)", badgeBorder: "rgba(248, 113, 113, 0.65)", badgeText: "#fecaca" }
   };
+
+  function getLang() {
+    return (document.documentElement.getAttribute("lang") || "id").toLowerCase().startsWith("en") ? "en" : "id";
+  }
+
+  function localizeTutorial(item, lang) {
+    if (lang !== "en") return item;
+    return {
+      ...item,
+      tag: item.enTag || item.tag,
+      title: item.enTitle || item.title,
+      short: item.enShort || item.short,
+      steps: item.steps.map((s) => ({
+        ...s,
+        badge: s.enBadge || s.badge,
+        title: s.enTitle || s.title,
+        desc: s.enDesc || s.desc
+      }))
+    };
+  }
 
   function applyMobileCardTheme(cardEl, badgeEl, step) {
     const c = mobileColorStyles[step.accent] || mobileColorStyles.indigo;
@@ -2994,99 +3432,6 @@ if (document.readyState === "loading") {
       badgeEl.style.setProperty("color", c.badgeText, "important");
     }
   }
-
-  function layoutStackCards(stageEl) {
-    const cards = Array.from(stageEl.querySelectorAll(".hyper-stack-card"));
-    cards.forEach((card, i) => {
-      const translateY = i * 10;
-      const scale = Math.max(0.88, 1 - i * 0.04);
-      const opacity = Math.max(0.35, 1 - i * 0.18);
-      card.style.position = "absolute";
-      card.style.inset = "0 0 auto 0";
-      card.style.zIndex = String(cards.length - i);
-      card.style.transform = `translateY(${translateY}px) scale(${scale})`;
-      card.style.opacity = String(opacity);
-    });
-  }
-
-  function renderMobileStack(tutorialIndex = 0) {
-    const stageEl = document.getElementById("process-mobile-stack");
-    const group = tutorials[tutorialIndex] || tutorials[0];
-    if (!stageEl || !group) return;
-
-    stageEl.innerHTML = "";
-    group.steps.forEach((step, idx) => {
-      const card = document.createElement("div");
-      card.className = "hyper-stack-card p-5 rounded-2xl border backdrop-blur-md";
-      card.dataset.stackIndex = String(idx);
-
-      card.innerHTML = `
-        <div class="flex items-center justify-between gap-2">
-          <span data-mobile-badge class="inline-block px-2.5 py-0.5 rounded-full border text-[10px] font-mono">${step.badge}</span>
-          <span class="text-[11px] font-mono text-slate-400">${String(idx + 1).padStart(2, "0")} / ${String(group.steps.length).padStart(2, "0")}</span>
-        </div>
-        <h4 class="text-base font-bold text-white mt-3">${step.title}</h4>
-        <p class="text-slate-300 text-xs mt-1.5 leading-relaxed">${step.desc}</p>
-      `;
-
-      const badge = card.querySelector("[data-mobile-badge]");
-      applyMobileCardTheme(card, badge, step);
-
-      card.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", (ev) => ev.stopPropagation());
-      });
-
-      if (step.jumpTo !== undefined) {
-        card.style.cursor = "pointer";
-        card.addEventListener("click", (ev) => {
-          ev.stopPropagation();
-          const targetIdx = String(step.jumpTo);
-          const tabBtn = document.querySelector(
-            `[data-process-tab="${targetIdx}"], [data-process-target="${targetIdx}"], [data-panel-index="${targetIdx}"]`
-          );
-          if (tabBtn) tabBtn.click();
-          renderMobileStack(step.jumpTo);
-        });
-      } else {
-        card.addEventListener("click", () => {
-          if (card.dataset.stackIndex === "0") {
-            stageEl.appendChild(card);
-            Array.from(stageEl.querySelectorAll(".hyper-stack-card")).forEach((el, i) => {
-              el.dataset.stackIndex = String(i);
-            });
-            layoutStackCards(stageEl);
-          }
-        });
-      }
-
-      stageEl.appendChild(card);
-    });
-
-    layoutStackCards(stageEl);
-  }
-
-  function initMobileStack() {
-    renderMobileStack(0);
-    document.querySelectorAll("[data-process-tab], [data-process-target], [data-panel-index]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const idxAttr =
-          btn.getAttribute("data-process-tab") ??
-          btn.getAttribute("data-process-target") ??
-          btn.getAttribute("data-panel-index");
-        const parsed = Number(idxAttr);
-        if (!Number.isNaN(parsed) && tutorials[parsed]) {
-          renderMobileStack(parsed);
-        }
-      });
-    });
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initMobileStack);
-  } else {
-    initMobileStack();
-  }
-
 
   let currentTutIdx = 0;
   let cards = [];
@@ -3117,7 +3462,6 @@ if (document.readyState === "loading") {
     const frontCard = cards.shift();
     cards.push(frontCard);
 
-    // Geser kartu di belakang naik bersamaan, sementara kartu lama tetap di posisi keluar dulu
     frontCard.classList.add("is-sending-back");
     cards.forEach((c, idx) => {
       c.dataset.depth = String(idx);
@@ -3147,7 +3491,7 @@ if (document.readyState === "loading") {
 
   function buildStack(tutIdx) {
     if (!stackEl) return;
-    const tut = tutorials[tutIdx];
+    const tut = localizeTutorial(tutorials[tutIdx] || tutorials[0], getLang());
     stackEl.innerHTML = "";
     cards = [];
     isAnimating = false;
@@ -3163,7 +3507,7 @@ if (document.readyState === "loading") {
         <div>
           <div class="flex items-center justify-between gap-2 mb-3">
             <span class="text-2xl font-black text-indigo-400 font-mono">${String(idx + 1).padStart(2, "0")}</span>
-            <span class="px-2.5 py-0.5 rounded-full bg-indigo-500/15 border border-indigo-400/30 text-[10px] font-mono text-indigo-300">${step.badge}</span>
+            <span data-mobile-badge class="px-2.5 py-0.5 rounded-full border text-[10px] font-mono">${step.badge}</span>
           </div>
           <h4 class="text-base sm:text-lg font-extrabold text-white mb-1.5">${step.title}</h4>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed select-all">${step.desc}</p>
@@ -3174,7 +3518,22 @@ if (document.readyState === "loading") {
         </div>
       `;
 
-      card.addEventListener("click", () => cycleFrontCard(card));
+      applyMobileCardTheme(card, card.querySelector("[data-mobile-badge]"), step);
+
+      card.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", (ev) => ev.stopPropagation());
+      });
+
+      if (step.jumpTo !== undefined) {
+        card.style.cursor = "pointer";
+        card.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          renderTutorial(step.jumpTo);
+        });
+      } else {
+        card.addEventListener("click", () => cycleFrontCard(card));
+      }
+
       stackEl.appendChild(card);
       cards.push(card);
     });
@@ -3183,8 +3542,8 @@ if (document.readyState === "loading") {
   }
 
   function renderTutorial(index) {
-    currentTutIdx = (index + tutorials.length) % tutorials.length;
-    const item = tutorials[currentTutIdx];
+    currentTutIdx = ((index % tutorials.length) + tutorials.length) % tutorials.length;
+    const item = localizeTutorial(tutorials[currentTutIdx], getLang());
 
     if (tagEl) tagEl.textContent = item.tag;
     if (titleEl) titleEl.textContent = item.title;
@@ -3204,6 +3563,8 @@ if (document.readyState === "loading") {
     buildStack(currentTutIdx);
   }
 
+  window.syncTutorialLanguage = () => renderTutorial(currentTutIdx);
+
   function initProcess() {
     document.getElementById("process-prev-btn")?.addEventListener("click", () => {
       renderTutorial(currentTutIdx - 1);
@@ -3220,4 +3581,3 @@ if (document.readyState === "loading") {
     initProcess();
   }
 })();
-

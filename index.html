@@ -433,19 +433,23 @@
     </div>
   </section>
 
-  <!-- WORK PROCESS / INSTALLATION -->
+ <!-- WORK PROCESS / INSTALLATION -->
   <section id="process" class="py-24 bg-dark-900/50 border-y border-white/5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Header + Navigasi 1/4 -->
       <div class="text-center max-w-2xl mx-auto mb-10 lg:mb-14 fade-up">
         <span id="process-mode-tag" data-i18n="processTag"
+          data-id="Tutorial 01" data-en="Tutorial 01"
           class="text-indigo-400 text-sm font-bold uppercase tracking-wider">Tutorial 01</span>
         <h2 id="process-mode-title" data-i18n="processTitle"
+          data-id="How To Flash" data-en="How To Flash"
           class="text-3xl sm:text-4xl font-extrabold text-white mt-2">How To Flash</h2>
 
         <!-- Kontrol Navigasi Prev / 1/4 / Next (Desktop & Mobile) -->
         <div class="mt-6 inline-flex items-center gap-3 p-1.5 rounded-full glass-card border border-white/10">
-          <button type="button" id="process-prev-btn" aria-label="Tutorial sebelumnya"
+          <button type="button" id="process-prev-btn"
+            data-id="Tutorial sebelumnya" data-en="Previous tutorial"
+            aria-label="Tutorial sebelumnya"
             class="w-9 h-9 rounded-full bg-white/5 hover:bg-indigo-500/20 border border-white/10 hover:border-indigo-400/40 text-slate-200 hover:text-white flex items-center justify-center transition-all cursor-pointer">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
@@ -457,7 +461,9 @@
             <p id="process-subtitle" class="text-[11px] text-slate-400 truncate max-w-[180px]">How To Flash</p>
           </div>
 
-          <button type="button" id="process-next-btn" aria-label="Tutorial berikutnya"
+          <button type="button" id="process-next-btn"
+            data-id="Tutorial berikutnya" data-en="Next tutorial"
+            aria-label="Tutorial berikutnya"
             class="w-9 h-9 rounded-full bg-indigo-600/80 hover:bg-indigo-500 border border-indigo-400/40 text-white flex items-center justify-center transition-all cursor-pointer">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -469,15 +475,19 @@
       <!-- MOBILE ONLY (< lg): Tumpukan Kartu Hyper-Stack -->
       <div class="lg:hidden mt-8 max-w-xl mx-auto">
         <div id="process-mobile-stack" class="hyper-stack-stage relative h-[270px] sm:h-[250px] select-none touch-pan-y"
-          role="region" aria-label="Tumpukan langkah tutorial">
+          role="region" data-id="Tumpukan langkah tutorial" data-en="Tutorial steps stack"
+          aria-label="Tumpukan langkah tutorial">
         </div>
-        <p class="text-center text-[11px] font-mono text-slate-400 mt-6">
+        <p data-i18n="mobileStackHint"
+          data-id="Ketuk kartu terdepan untuk memindah ke belakang"
+          data-en="Tap the front card to send it to the back"
+          class="text-center text-[11px] font-mono text-slate-400 mt-6">
           Ketuk kartu terdepan untuk memindah ke belakang
         </p>
       </div>
 
       <!-- DESKTOP PANEL 1 (1/4): How To Flash -->
-<div data-process-panel="0" class="process-panel hidden lg:grid lg:grid-cols-4 gap-8 pb-6 pr-5">
+      <div data-process-panel="0" class="process-panel hidden lg:grid lg:grid-cols-4 gap-8 pb-6 pr-5">
         <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
           <div class="flex items-center justify-between">
             <span class="step-lamp-num step-lamp-indigo text-4xl font-black text-indigo-400/40">01</span>
@@ -485,9 +495,12 @@
               class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-400/20 text-[10px] font-mono text-indigo-300">STEP
               01</span>
           </div>
-          <h3 data-i18n="flashStep1Title" class="text-lg font-bold text-white mt-4">Ekstrak File .ZIP</h3>
-          <p data-i18n="flashStep1Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Ekstrak file .ZIP-nya
-            terlebih dahulu.</p>
+          <h3 data-i18n="flashStep1Title" data-id="Ekstrak File .ZIP" data-en="Extract .ZIP File"
+            class="text-lg font-bold text-white mt-4">Ekstrak File .ZIP</h3>
+          <p data-i18n="flashStep1Desc"
+            data-id="Ekstrak file .ZIP-nya terlebih dahulu."
+            data-en="Extract the .ZIP file first."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Ekstrak file .ZIP-nya terlebih dahulu.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
@@ -497,9 +510,12 @@
               class="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] font-mono text-purple-300">STEP
               02</span>
           </div>
-          <h3 data-i18n="flashStep2Title" class="text-lg font-bold text-white mt-4">Flash super.img</h3>
-          <p data-i18n="flashStep2Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk ke OrangeFox, lalu
-            flash file super.img | (centang bagian super).</p>
+          <h3 data-i18n="flashStep2Title" data-id="Flash super.img" data-en="Flash super.img"
+            class="text-lg font-bold text-white mt-4">Flash super.img</h3>
+          <p data-i18n="flashStep2Desc"
+            data-id="Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super)."
+            data-en="Boot into OrangeFox, then flash the super.img file | (check the super partition)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
@@ -509,9 +525,12 @@
               class="px-2.5 py-0.5 rounded-full bg-pink-500/10 border border-pink-400/20 text-[10px] font-mono text-pink-300">STEP
               03</span>
           </div>
-          <h3 data-i18n="flashStep3Title" class="text-lg font-bold text-white mt-4">Flash Kernel Permissive KSU</h3>
-          <p data-i18n="flashStep3Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Flash Kernel Permissive KSU
-            (tersedia di Tab Kernel).</p>
+          <h3 data-i18n="flashStep3Title" data-id="Flash Kernel Permissive KSU" data-en="Flash Permissive KSU Kernel"
+            class="text-lg font-bold text-white mt-4">Flash Kernel Permissive KSU</h3>
+          <p data-i18n="flashStep3Desc"
+            data-id="Flash Kernel Permissive KSU (tersedia di Tab Kernel)."
+            data-en="Flash the Permissive KSU Kernel (available in the Kernel Tab)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Flash Kernel Permissive KSU (tersedia di Tab Kernel).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
@@ -521,9 +540,12 @@
               class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-400/20 text-[10px] font-mono text-emerald-300">STEP
               04</span>
           </div>
-          <h3 data-i18n="flashStep4Title" class="text-lg font-bold text-white mt-4">Wipe Data</h3>
-          <p data-i18n="flashStep4Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Lakukan Wipe Data (centang
-            Dalvik, Cache, Data, lalu swipe).</p>
+          <h3 data-i18n="flashStep4Title" data-id="Wipe Data" data-en="Wipe Data"
+            class="text-lg font-bold text-white mt-4">Wipe Data</h3>
+          <p data-i18n="flashStep4Desc"
+            data-id="Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe)."
+            data-en="Perform Wipe Data (check Dalvik, Cache, Data, then swipe)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
@@ -533,9 +555,12 @@
               class="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/20 text-[10px] font-mono text-amber-300">STEP
               05</span>
           </div>
-          <h3 data-i18n="flashStep5Title" class="text-lg font-bold text-white mt-4">Format Data</h3>
-          <p data-i18n="flashStep5Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Lalu lakukan Format Data
-            (ketik yes).</p>
+          <h3 data-i18n="flashStep5Title" data-id="Format Data" data-en="Format Data"
+            class="text-lg font-bold text-white mt-4">Format Data</h3>
+          <p data-i18n="flashStep5Desc"
+            data-id="Lalu lakukan Format Data (ketik yes)."
+            data-en="Then perform Format Data (type yes)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Lalu lakukan Format Data (ketik yes).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
@@ -545,8 +570,12 @@
               class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[10px] font-mono text-cyan-300">STEP
               06</span>
           </div>
-          <h3 data-i18n="flashStep6Title" class="text-lg font-bold text-white mt-4">Reboot System</h3>
-          <p data-i18n="flashStep6Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Reboot system.</p>
+          <h3 data-i18n="flashStep6Title" data-id="Reboot System" data-en="Reboot System"
+            class="text-lg font-bold text-white mt-4">Reboot System</h3>
+          <p data-i18n="flashStep6Desc"
+            data-id="Reboot system."
+            data-en="Reboot system."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Reboot system.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card fade-up">
@@ -556,25 +585,34 @@
               class="px-2.5 py-0.5 rounded-full bg-rose-500/10 border border-rose-400/20 text-[10px] font-mono text-rose-300">STEP
               07</span>
           </div>
-          <h3 data-i18n="flashStep7Title" class="text-lg font-bold text-white mt-4">Wipe Internal Storage</h3>
-          <p data-i18n="flashStep7Desc" class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk lagi ke OrangeFox, dan
-            lakukan Wipe Data (centang Internal Storage, lalu swipe).</p>
+          <h3 data-i18n="flashStep7Title" data-id="Wipe Internal Storage" data-en="Wipe Internal Storage"
+            class="text-lg font-bold text-white mt-4">Wipe Internal Storage</h3>
+          <p data-i18n="flashStep7Desc"
+            data-id="Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe)."
+            data-en="Boot back into OrangeFox, and perform Wipe Data (check Internal Storage, then swipe)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe).</p>
         </div>
 
-<a href="http://www.youtube.com/watch?v=Ept2a1LPzTY" target="_blank" rel="noopener noreferrer"
+        <a href="http://www.youtube.com/watch?v=Ept2a1LPzTY" target="_blank" rel="noopener noreferrer"
           class="stacked-step-card block p-6 rounded-2xl glass-card border border-white/10 hover:border-red-400/50 hover:shadow-[0_0_28px_rgba(239,68,68,0.22)] transition-all duration-300 fade-up group">
           <div class="flex items-center justify-between">
             <span
               class="step-lamp-num step-lamp-rose text-4xl font-black text-red-400/75 group-hover:text-red-400 group-hover:scale-105 group-hover:drop-shadow-[0_0_14px_rgba(248,113,113,0.9)] transition-all duration-300 inline-flex items-center">
               <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
               </svg>
             </span>
             <span
               class="px-2.5 py-0.5 rounded-full bg-red-500/10 group-hover:bg-red-500/20 border border-red-400/20 group-hover:border-red-400/50 text-[10px] font-mono text-red-300 transition-all duration-300">YOUTUBE</span>
           </div>
-          <h3 class="text-lg font-bold text-white group-hover:text-red-300 transition-colors mt-4" data-id="Tutorial YouTube" data-en="YouTube Tutorial">Tutorial YouTube</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed" data-id="Tonton panduan lengkap instalasi di YouTube (Cyro)." data-en="Watch the full installation guide on YouTube (Cyro).">Tonton panduan lengkap instalasi di YouTube (Cyro).</p>
+          <h3 data-i18n="flashStep8Title"
+            class="text-lg font-bold text-white group-hover:text-red-300 transition-colors mt-4"
+            data-id="Tutorial YouTube" data-en="YouTube Tutorial">Tutorial YouTube</h3>
+          <p data-i18n="flashStep8Desc"
+            class="text-slate-400 text-sm mt-2 leading-relaxed"
+            data-id="Tonton panduan lengkap instalasi di YouTube (Cyro)."
+            data-en="Watch the full installation guide on YouTube (Cyro).">Tonton panduan lengkap instalasi di YouTube (Cyro).</p>
         </a>
       </div>
 
@@ -587,8 +625,10 @@
               class="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/20 text-[10px] font-mono text-amber-300">FIX
               01</span>
           </div>
-          <p data-i18n="foxStep1" class="text-slate-200 text-sm mt-4 leading-relaxed">Matikan PIN/kata sandi di
-            perangkatmu terlebih dahulu.</p>
+          <p data-i18n="foxStep1"
+            data-id="Matikan PIN/kata sandi di perangkatmu terlebih dahulu."
+            data-en="Turn off your device PIN/password first."
+            class="text-slate-200 text-sm mt-4 leading-relaxed">Matikan PIN/kata sandi di perangkatmu terlebih dahulu.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -598,8 +638,10 @@
               class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-400/20 text-[10px] font-mono text-indigo-300">FIX
               02</span>
           </div>
-          <p data-i18n="foxStep2" class="text-slate-200 text-sm mt-4 leading-relaxed">Masuk ke OrangeFox, lalu ketuk
-            tombol Home.</p>
+          <p data-i18n="foxStep2"
+            data-id="Masuk ke OrangeFox, lalu ketuk tombol Home."
+            data-en="Go into OrangeFox, then tap the Home button."
+            class="text-slate-200 text-sm mt-4 leading-relaxed">Masuk ke OrangeFox, lalu ketuk tombol Home.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -609,8 +651,10 @@
               class="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] font-mono text-purple-300">FIX
               03</span>
           </div>
-          <p data-i18n="foxStep3" class="text-slate-200 text-sm mt-4 leading-relaxed">Buka menu, lalu pilih Terminal.
-          </p>
+          <p data-i18n="foxStep3"
+            data-id="Buka menu, lalu pilih Terminal."
+            data-en="Open the menu, then select Terminal."
+            class="text-slate-200 text-sm mt-4 leading-relaxed">Buka menu, lalu pilih Terminal.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -620,8 +664,10 @@
               class="px-2.5 py-0.5 rounded-full bg-pink-500/10 border border-pink-400/20 text-[10px] font-mono text-pink-300">FIX
               04</span>
           </div>
-          <p data-i18n="foxStep4Prefix" class="text-slate-200 text-sm mt-4 leading-relaxed">Masukkan perintah berikut
-            agar internal storage terbaca:</p>
+          <p data-i18n="foxStep4Prefix"
+            data-id="Masukkan perintah berikut agar internal storage terbaca:"
+            data-en="Enter the following command so internal storage is detected:"
+            class="text-slate-200 text-sm mt-4 leading-relaxed">Masukkan perintah berikut agar internal storage terbaca:</p>
           <code
             class="block mt-2.5 px-3 py-2 rounded-lg bg-dark-950/90 border border-white/10 text-xs font-mono text-emerald-300 select-all">
           mount --bind /data/media/0 /sdcard
@@ -635,8 +681,10 @@
               class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-400/20 text-[10px] font-mono text-emerald-300">FIX
               05</span>
           </div>
-          <p data-i18n="foxStep5" class="text-slate-200 text-sm mt-4 leading-relaxed">Keluar dari terminal, lalu cek
-            kembali pada tab Files.</p>
+          <p data-i18n="foxStep5"
+            data-id="Keluar dari terminal, lalu cek kembali pada tab Files."
+            data-en="Exit the terminal, then check the Files tab again."
+            class="text-slate-200 text-sm mt-4 leading-relaxed">Keluar dari terminal, lalu cek kembali pada tab Files.</p>
         </div>
       </div>
 
@@ -645,11 +693,17 @@
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
           <div class="flex items-center justify-between">
             <span class="step-lamp-num step-lamp-cyan text-4xl font-black text-cyan-400/40">NOTES</span>
-            <span
+            <span data-i18n="downNoteBadge" data-id="Catatan" data-en="Note"
               class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[10px] font-mono text-cyan-300">Catatan</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4">Fix OrangeFOX (Failed to Decrypt 0)</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed">Apabila internal storage tidak terbaca, pakai cara panduan berikut</p>
+          <h3 data-i18n="downNoteTitle"
+            data-id="Fix OrangeFOX (Failed to Decrypt 0)"
+            data-en="Fix OrangeFOX (Failed to Decrypt 0)"
+            class="text-lg font-bold text-white mt-4">Fix OrangeFOX (Failed to Decrypt 0)</h3>
+          <p data-i18n="downNoteDesc"
+            data-id="Apabila internal storage tidak terbaca, pakai cara panduan berikut."
+            data-en="If internal storage is not detected, use the guide steps below."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Apabila internal storage tidak terbaca, pakai cara panduan berikut.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -659,9 +713,12 @@
               class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-400/20 text-[10px] font-mono text-indigo-300">STEP
               01</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4">Ekstrak File .ZIP</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed">Ekstrak file .ZIP-nya
-            terlebih dahulu.</p>
+          <h3 data-i18n="downStep1Title" data-id="Ekstrak File .ZIP" data-en="Extract .ZIP File"
+            class="text-lg font-bold text-white mt-4">Ekstrak File .ZIP</h3>
+          <p data-i18n="downStep1Desc"
+            data-id="Ekstrak file .ZIP-nya terlebih dahulu."
+            data-en="Extract the .ZIP file first."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Ekstrak file .ZIP-nya terlebih dahulu.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -671,8 +728,12 @@
               class="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/20 text-[10px] font-mono text-amber-300">STEP
               02</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4">Flash super.img</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super).</p>
+          <h3 data-i18n="downStep2Title" data-id="Flash super.img" data-en="Flash super.img"
+            class="text-lg font-bold text-white mt-4">Flash super.img</h3>
+          <p data-i18n="downStep2Desc"
+            data-id="Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super)."
+            data-en="Boot into OrangeFox, then flash the super.img file | (check the super partition)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Masuk ke OrangeFox, lalu flash file super.img | (centang bagian super).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -682,8 +743,12 @@
               class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-400/20 text-[10px] font-mono text-emerald-300">STEP
               03</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4">Flash Kernel Permissive KSU</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed">Flash Kernel Permissive KSU (tersedia di Tab Kernel).</p>
+          <h3 data-i18n="downStep3Title" data-id="Flash Kernel Permissive KSU" data-en="Flash Permissive KSU Kernel"
+            class="text-lg font-bold text-white mt-4">Flash Kernel Permissive KSU</h3>
+          <p data-i18n="downStep3Desc"
+            data-id="Flash Kernel Permissive KSU (tersedia di Tab Kernel)."
+            data-en="Flash the Permissive KSU Kernel (available in the Kernel Tab)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Flash Kernel Permissive KSU (tersedia di Tab Kernel).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -693,39 +758,52 @@
               class="px-2.5 py-0.5 rounded-full bg-red-500/10 border border-red-400/20 text-[10px] font-mono text-red-300">STEP
               04</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4">Format Data</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed">Lalu lakukan Format Data (ketik yes).</p>
+          <h3 data-i18n="downStep4Title" data-id="Format Data" data-en="Format Data"
+            class="text-lg font-bold text-white mt-4">Format Data</h3>
+          <p data-i18n="downStep4Desc"
+            data-id="Lalu lakukan Format Data (ketik yes)."
+            data-en="Then perform Format Data (type yes)."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Lalu lakukan Format Data (ketik yes).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
           <div class="flex items-center justify-between">
             <span class="step-lamp-num step-lamp-purple text-4xl font-black text-purple-400/40">PANIC</span>
-            <span
+            <span data-i18n="downPanicBadge" data-id="PANIK" data-en="PANIC"
               class="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] font-mono text-purple-300">PANIK</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4">Reboot Recovery</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed">Kalau format data & wipe gagal, bisa di atasi dengan REBOOT RECOVERY, lalu lakukan hal serupa seperti sebelumnya</p>
+          <h3 data-i18n="downPanicTitle" data-id="Reboot Recovery" data-en="Reboot Recovery"
+            class="text-lg font-bold text-white mt-4">Reboot Recovery</h3>
+          <p data-i18n="downPanicDesc"
+            data-id="Kalau format data &amp; wipe gagal, bisa di atasi dengan REBOOT RECOVERY, lalu lakukan hal serupa seperti sebelumnya."
+            data-en="If format data &amp; wipe fail, fix it with REBOOT RECOVERY, then repeat the steps as before."
+            class="text-slate-400 text-sm mt-2 leading-relaxed">Kalau format data &amp; wipe gagal, bisa di atasi dengan REBOOT RECOVERY, lalu lakukan hal serupa seperti sebelumnya.</p>
         </div>
       </div>
 
-<!-- DESKTOP PANEL 4 (4/4): Cara Instalasi Tanpa Mengalami Hasil Bug -->
+      <!-- DESKTOP PANEL 4 (4/4): Cara Instalasi Tanpa Mengalami Hasil Bug -->
       <div data-process-panel="3" class="process-panel hidden lg:grid lg:grid-cols-4 gap-8 pb-6 pr-5">
-<a href="https://pixeldrain.com/u/CTyfYfzS" target="_blank" rel="noopener noreferrer"
+        <a href="https://pixeldrain.com/u/CTyfYfzS" target="_blank" rel="noopener noreferrer"
           class="stacked-step-card block p-6 rounded-2xl glass-card border border-white/10 hover:border-emerald-400/40 hover:shadow-[0_0_24px_rgba(16,185,129,0.2)] transition-all duration-300 group">
           <div class="flex items-center justify-between">
             <span
               class="step-lamp-num step-lamp-emerald text-emerald-400/75 group-hover:text-emerald-400 group-hover:scale-105 group-hover:drop-shadow-[0_0_12px_rgba(52,211,153,0.85)] transition-all duration-300 inline-flex items-center">
-              <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
               </svg>
             </span>
             <span
               class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-400/20 text-[10px] font-mono text-emerald-300">Download</span>
           </div>
-          <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition-colors mt-4" data-id="Pindah ke ColorOS 16.0.7 CN" data-en="Switch to ColorOS 16.0.7 CN">Pindah ke ColorOS 16.0.7 CN</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed"
-            data-id="Pindah ROM ke ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS)."
-            data-en="Switch ROM to ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS).">Download dan pindah ROM ke ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS).</p>
+          <h3 data-i18n="bugfreeStep1Title"
+            class="text-lg font-bold text-white group-hover:text-emerald-300 transition-colors mt-4"
+            data-id="Pindah ke ColorOS 16.0.7 CN" data-en="Switch to ColorOS 16.0.7 CN">Pindah ke ColorOS 16.0.7 CN</h3>
+          <p data-i18n="bugfreeStep1Desc"
+            class="text-slate-400 text-sm mt-2 leading-relaxed"
+            data-id="Download dan pindah ROM ke ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS)."
+            data-en="Download and switch ROM to ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS).">Download dan pindah ROM ke ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS).</p>
         </a>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -735,10 +813,12 @@
               class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-400/20 text-[10px] font-mono text-indigo-300">STEP
               02</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4" data-id="Instal ROM ColorOS 16.0.7" data-en="Install ColorOS 16.0.7 ROM">Instal ROM ColorOS 16.0.7</h3>
+          <h3 class="text-lg font-bold text-white mt-4" data-id="Instal ROM ColorOS 16.0.7"
+            data-en="Install ColorOS 16.0.7 ROM">Instal ROM ColorOS 16.0.7</h3>
           <p class="text-slate-400 text-sm mt-2 leading-relaxed"
             data-id="Lakukan instalasi ROM ColorOS 16.0.7 pakai cara ini (Downgrade ColorOS 17 ke ColorOS 16)."
-            data-en="Install the ColorOS 16.0.7 ROM using this method (Downgrade ColorOS 17 to ColorOS 16).">Lakukan instalasi ROM ColorOS 16.0.7 pakai cara ini (Downgrade ColorOS 17 ke ColorOS 16).</p>
+            data-en="Install the ColorOS 16.0.7 ROM using this method (Downgrade ColorOS 17 to ColorOS 16).">Lakukan
+            instalasi ROM ColorOS 16.0.7 pakai cara ini (Downgrade ColorOS 17 ke ColorOS 16).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -748,9 +828,9 @@
               class="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] font-mono text-purple-300">STEP
               03</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4" data-id="Ekstrak File .ZIP" data-en="Extract .ZIP File">Ekstrak File .ZIP</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed"
-            data-id="Ekstrak file .ZIP ColorOS 17 terlebih dahulu."
+          <h3 class="text-lg font-bold text-white mt-4" data-id="Ekstrak File .ZIP" data-en="Extract .ZIP File">Ekstrak
+            File .ZIP</h3>
+          <p class="text-slate-400 text-sm mt-2 leading-relaxed" data-id="Ekstrak file .ZIP ColorOS 17 terlebih dahulu."
             data-en="Extract the ColorOS 17 .ZIP file first.">Ekstrak file .ZIP ColorOS 17 terlebih dahulu.</p>
         </div>
 
@@ -761,10 +841,12 @@
               class="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/20 text-[10px] font-mono text-amber-300">STEP
               04</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4" data-id="Flash super.img" data-en="Flash super.img">Flash super.img</h3>
+          <h3 class="text-lg font-bold text-white mt-4" data-id="Flash super.img" data-en="Flash super.img">Flash
+            super.img</h3>
           <p class="text-slate-400 text-sm mt-2 leading-relaxed"
             data-id="Masuk ke OrangeFox, lalu flash file super.img (centang bagian super)."
-            data-en="Boot into OrangeFox, then flash the super.img file (check the super partition).">Masuk ke OrangeFox, lalu flash file super.img (centang bagian super).</p>
+            data-en="Boot into OrangeFox, then flash the super.img file (check the super partition).">Masuk ke
+            OrangeFox, lalu flash file super.img (centang bagian super).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -774,10 +856,12 @@
               class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[10px] font-mono text-cyan-300">STEP
               05</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4" data-id="Kernel Permissive KSU" data-en="Kernel Permissive KSU">Flash Kernel Permissive KSU</h3>
+          <h3 class="text-lg font-bold text-white mt-4" data-id="Kernel Permissive KSU" data-en="Kernel Permissive KSU">
+            Flash Kernel Permissive KSU</h3>
           <p class="text-slate-400 text-sm mt-2 leading-relaxed"
             data-id="Flash Kernel Permissive KSU (tersedia di Tab Kernel)."
-            data-en="Flash Kernel Permissive KSU (available in the Kernel Tab).">Flash Kernel Permissive KSU (tersedia di Tab Kernel).</p>
+            data-en="Flash Kernel Permissive KSU (available in the Kernel Tab).">Flash Kernel Permissive KSU (tersedia
+            di Tab Kernel).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -787,10 +871,12 @@
               class="px-2.5 py-0.5 rounded-full bg-rose-500/10 border border-rose-400/20 text-[10px] font-mono text-rose-300">STEP
               06</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4" data-id="Wipe & Format Data" data-en="Wipe & Format Data">Wipe & Format Data</h3>
+          <h3 class="text-lg font-bold text-white mt-4" data-id="Wipe & Format Data" data-en="Wipe & Format Data">Wipe &
+            Format Data</h3>
           <p class="text-slate-400 text-sm mt-2 leading-relaxed"
             data-id="Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe), kemudian Format Data (ketik yes)."
-            data-en="Perform Wipe Data (check Dalvik, Cache, Data, then swipe), then Format Data (type yes).">Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe), kemudian Format Data (ketik yes).</p>
+            data-en="Perform Wipe Data (check Dalvik, Cache, Data, then swipe), then Format Data (type yes).">Lakukan
+            Wipe Data (centang Dalvik, Cache, Data, lalu swipe), kemudian Format Data (ketik yes).</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -800,10 +886,10 @@
               class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-400/20 text-[10px] font-mono text-indigo-300">STEP
               07</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4" data-id="Reboot System" data-en="Reboot System">Reboot System</h3>
-          <p class="text-slate-400 text-sm mt-2 leading-relaxed"
-            data-id="Reboot system."
-            data-en="Reboot system.">Reboot system.</p>
+          <h3 class="text-lg font-bold text-white mt-4" data-id="Reboot System" data-en="Reboot System">Reboot System
+          </h3>
+          <p class="text-slate-400 text-sm mt-2 leading-relaxed" data-id="Reboot system." data-en="Reboot system.">
+            Reboot system.</p>
         </div>
 
         <div class="stacked-step-card p-6 rounded-2xl glass-card">
@@ -812,658 +898,789 @@
             <span
               class="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] font-mono text-purple-300">OPTIONAL</span>
           </div>
-          <h3 class="text-lg font-bold text-white mt-4" data-id="Wipe Internal Storage" data-en="Wipe Internal Storage">Wipe Internal Storage</h3>
+          <h3 class="text-lg font-bold text-white mt-4" data-id="Wipe Internal Storage" data-en="Wipe Internal Storage">
+            Wipe Internal Storage</h3>
           <p class="text-slate-400 text-sm mt-2 leading-relaxed"
             data-id="Opsional: Masuk Recovery, lakukan Wipe Data (centang Internal Storage, lalu Swipe)."
-            data-en="Optional: Boot into Recovery, perform Wipe Data (check Internal Storage, then Swipe).">Opsional: Masuk Recovery, lakukan Wipe Data (centang Internal Storage, lalu Swipe).</p>
+            data-en="Optional: Boot into Recovery, perform Wipe Data (check Internal Storage, then Swipe).">Opsional:
+            Masuk Recovery, lakukan Wipe Data (centang Internal Storage, lalu Swipe).</p>
         </div>
       </div>
+    </div>
   </section>
 
   <!-- SCREENSHOT & VIDEO SHOWCASE SECTION -->
 <section id="screenshots" class="py-24 border-t border-white/5 bg-dark-950/60">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center max-w-2xl mx-auto mb-12 fade-up">
-      <span data-i18n="ssTag" class="text-indigo-400 text-sm font-bold uppercase tracking-wider">UI & System Capture</span>
-      <h2 data-i18n="ssTitle" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Screenshot & Video Clip ColorOS 17 X6880</h2>
-      <p data-i18n="ssDesc" class="text-slate-400 mt-3 text-sm sm:text-base">
-        Tangkapan layar dan klip video tampilan Lockscreen, Control Center, Pengaturan Sistem, serta fitur harian pada Infinix HOT 50 Pro Plus (X6880).
-      </p>
-    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 fade-up">
+        <span data-i18n="ssTag"
+          data-id="UI &amp; System Capture"
+          data-en="UI &amp; System Capture"
+          class="text-indigo-400 text-sm font-bold uppercase tracking-wider">UI &amp; System Capture</span>
+        <h2 data-i18n="ssTitle"
+          data-id="Screenshot &amp; Video Clip ColorOS 17 X6880"
+          data-en="ColorOS 17 X6880 Screenshots &amp; Video Clips"
+          class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Screenshot &amp; Video Clip ColorOS 17 X6880</h2>
+        <p data-i18n="ssDesc"
+          data-id="Tangkapan layar dan klip video tampilan Lockscreen, Control Center, Pengaturan Sistem, serta fitur harian pada Infinix HOT 50 Pro Plus (X6880)."
+          data-en="Screenshots and video clips showcasing the Lockscreen, Control Center, System Settings, and daily features on Infinix HOT 50 Pro Plus (X6880)."
+          class="text-slate-400 mt-3 text-sm sm:text-base">
+          Tangkapan layar dan klip video tampilan Lockscreen, Control Center, Pengaturan Sistem, serta fitur harian pada
+          Infinix HOT 50 Pro Plus (X6880).
+        </p>
+      </div>
 
-    <!-- Desktop: 5 kartu portrait sejajar | Mobile: 1 kartu portrait terpusat -->
-    <div id="screenshot-grid"
-      class="grid grid-cols-1 lg:grid-cols-5 gap-4 sm:gap-5 max-w-[235px] sm:max-w-[250px] lg:max-w-5xl mx-auto">
+      <!-- Desktop: 5 kartu portrait sejajar | Mobile: 1 kartu portrait terpusat -->
+      <div id="screenshot-grid"
+        class="grid grid-cols-1 lg:grid-cols-5 gap-4 sm:gap-5 max-w-[235px] sm:max-w-[250px] lg:max-w-5xl mx-auto">
 
-     <!-- 1 -->
-      <div role="button" tabindex="0" data-ss-index="0" data-ss-type="image" data-ss-src="SS1.jpg"
-        data-ss-title="01 • Tentang Perangkat" data-ss-title-id="01 • Tentang Perangkat" data-ss-title-en="01 • About Device"
-        data-ss-tag="Launcher • ColorOS 17" data-ss-tag-id="Launcher • ColorOS 17" data-ss-tag-en="Launcher • ColorOS 17"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="0.jpg" alt="Home Screen ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Tentang Perangkat" data-en="About Device">Info Device</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
+        <!-- 1 -->
+        <div role="button" tabindex="0" data-ss-index="0" data-ss-type="image" data-ss-src="SS1.jpg"
+          data-ss-title="01 • Tentang Perangkat" data-ss-title-id="01 • Tentang Perangkat"
+          data-ss-title-en="01 • About Device" data-ss-tag="Launcher • ColorOS 17"
+          data-ss-tag-id="Launcher • ColorOS 17" data-ss-tag-en="Launcher • ColorOS 17"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="0.jpg" alt="Home Screen ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Tentang Perangkat" data-en="About Device">
+                Info Device</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div role="button" tabindex="0" data-ss-index="1" data-ss-type="image" data-ss-src="SS2.jpg"
+          data-ss-title="02 • Control Center" data-ss-title-id="02 • Control Center"
+          data-ss-title-en="02 • Control Center" data-ss-tag="SystemUI • Blur" data-ss-tag-id="SystemUI • Blur"
+          data-ss-tag-en="SystemUI • Blur"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="1.jpg" alt="Control Center ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Control Center" data-en="Control Center">
+                Home Screen</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div role="button" tabindex="0" data-ss-index="2" data-ss-type="image" data-ss-src="SS3.jpg"
+          data-ss-title="03 • Peringatan Langsung" data-ss-title-id="03 • Peringatan Langsung"
+          data-ss-title-en="03 • Live Alerts" data-ss-tag="17.0.0.100 CN01" data-ss-tag-id="17.0.0.100 CN01"
+          data-ss-tag-en="17.0.0.100 CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="2.jpg" alt="About Device ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Peringatan Langsung" data-en="Live Alerts">
+                Live Alert</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div role="button" tabindex="0" data-ss-index="3" data-ss-type="image" data-ss-src="SS4.jpg"
+          data-ss-title="04 • Kunci Layar" data-ss-title-id="04 • Kunci Layar" data-ss-title-en="04 • Flux Lockscreen"
+          data-ss-tag="Flux Themes • AOD" data-ss-tag-id="Flux Themes • AOD" data-ss-tag-en="Flux Themes • AOD"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="3.jpg" alt="Lockscreen ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Kunci Layar" data-en="Lockscreen">LockScreen
+              </p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div role="button" tabindex="0" data-ss-index="4" data-ss-type="image" data-ss-src="SS5.jpg"
+          data-ss-title="05 • Kunci Layar & Notifikasi" data-ss-title-id="05 • Kunci Layar & Notifikasi"
+          data-ss-title-en="05 • Lockscreen & Notifications" data-ss-tag="Settings • X6880"
+          data-ss-tag-id="Pengaturan • X6880" data-ss-tag-en="Settings • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="4.jpg" alt="Settings ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Kunci Layar & Notifikasi"
+                data-en="Lockscreen & Notifications">LockScreen & Notifications</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div role="button" tabindex="0" data-ss-index="5" data-ss-type="image" data-ss-src="SS6.jpg"
+          data-ss-title="06 • Always-On Display" data-ss-title-id="06 • Always-On Display"
+          data-ss-title-en="06 • Always-On Display" data-ss-tag="AOD • X6880" data-ss-tag-id="AOD • X6880"
+          data-ss-tag-en="AOD • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="5.jpg" alt="AOD ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Always-On Display"
+                data-en="Always-On Display">Full-Screen Album Art Immersion</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div role="button" tabindex="0" data-ss-index="6" data-ss-type="image" data-ss-src="SS7.jpg"
+          data-ss-title="07 • Aplikasi Terbaru" data-ss-title-id="07 • Aplikasi Terbaru"
+          data-ss-title-en="07 • Recent Apps" data-ss-tag="Recents • Smooth UI" data-ss-tag-id="Recents • Smooth UI"
+          data-ss-tag-en="Recents • Smooth UI"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="6.jpg" alt="Recents ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Aplikasi Terbaru" data-en="Recent Apps">
+                Full-Screen Countdown Timer</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div role="button" tabindex="0" data-ss-index="7" data-ss-type="image" data-ss-src="SS8.jpg"
+          data-ss-title="08 • Slider Volume" data-ss-title-id="08 • Slider Volume" data-ss-title-en="08 • Volume Slider"
+          data-ss-tag="Audio • X6880" data-ss-tag-id="Audio • X6880" data-ss-tag-en="Audio • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="7.jpg" alt="Volume Panel ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Slider Volume" data-en="Volume Slider">
+                Recent App & Dolby Atmos</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div role="button" tabindex="0" data-ss-index="8" data-ss-type="image" data-ss-src="SS9.jpg"
+          data-ss-title="09 • Statistik Baterai" data-ss-title-id="09 • Statistik Baterai"
+          data-ss-title-en="09 • Battery Stats" data-ss-tag="Battery • CN01" data-ss-tag-id="Baterai • CN01"
+          data-ss-tag-en="Battery • CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="8.jpg" alt="Battery ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Statistik Baterai" data-en="Battery Stats">
+                Control Center</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div role="button" tabindex="0" data-ss-index="9" data-ss-type="image" data-ss-src="SS10.jpg"
+          data-ss-title="10 • Sistem & Modul" data-ss-title-id="10 • Sistem & Modul"
+          data-ss-title-en="10 • System & Modules" data-ss-tag="KSU / Module • X6880"
+          data-ss-tag-id="KSU / Modul • X6880" data-ss-tag-en="KSU / Module • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="9.jpg" alt="Module ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Sistem & Modul" data-en="System & Modules">
+                Media Player Detail Panel</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div role="button" tabindex="0" data-ss-index="10" data-ss-type="image" data-ss-src="SS11.jpg"
+          data-ss-title="11 • Live Capsule" data-ss-title-id="11 • Live Capsule" data-ss-title-en="11 • Live Capsule"
+          data-ss-tag="Island • SystemUI" data-ss-tag-id="Island • SystemUI" data-ss-tag-en="Island • SystemUI"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="10.jpg" alt="Live Island ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Live Capsule" data-en="Live Capsule">Wifi
+                Detail Panel</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div role="button" tabindex="0" data-ss-index="11" data-ss-type="image" data-ss-src="SS12.jpg"
+          data-ss-title="12 • Panel Notifikasi" data-ss-title-id="12 • Panel Notifikasi"
+          data-ss-title-en="12 • Notification Panel" data-ss-tag="Notifications • CN01"
+          data-ss-tag-id="Notifikasi • CN01" data-ss-tag-en="Notifications • CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="11.jpg" alt="Notification Shade ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Panel Notifikasi"
+                data-en="Notification Panel">Notification Center</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13 -->
+        <div role="button" tabindex="0" data-ss-index="12" data-ss-type="image" data-ss-src="SS13.jpg"
+          data-ss-title="13 • Wallpaper & Gaya" data-ss-title-id="13 • Wallpaper & Gaya"
+          data-ss-title-en="13 • Wallpaper & Style" data-ss-tag="Themes • Monet" data-ss-tag-id="Tema • Monet"
+          data-ss-tag-en="Themes • Monet"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="12.jpg" alt="Wallpaper Style ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Wallpaper & Gaya"
+                data-en="Wallpaper & Style">Clock & Navigation Position</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14 -->
+        <div role="button" tabindex="0" data-ss-index="13" data-ss-type="image" data-ss-src="SS14.jpg"
+          data-ss-title="14 • Bentuk Ikon & Grid" data-ss-title-id="14 • Bentuk Ikon & Grid"
+          data-ss-title-en="14 • Icon Shape & Grid" data-ss-tag="Icons • Launcher" data-ss-tag-id="Ikon • Launcher"
+          data-ss-tag-en="Icons • Launcher"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="13.jpg" alt="Icon Pack ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Bentuk Ikon & Grid"
+                data-en="Icon Shape & Grid">OPPO AI</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15 -->
+        <div role="button" tabindex="0" data-ss-index="14" data-ss-type="image" data-ss-src="SS15.jpg"
+          data-ss-title="15 • Layar & Kecerahan" data-ss-title-id="15 • Layar & Kecerahan"
+          data-ss-title-en="15 • Screen & Brightness" data-ss-tag="AMOLED • 120Hz" data-ss-tag-id="AMOLED • 120Hz"
+          data-ss-tag-en="AMOLED • 120Hz"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="14.jpg" alt="Display Refresh Rate X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Layar & Kecerahan"
+                data-en="Screen & Brightness">Calculator</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16 -->
+        <div role="button" tabindex="0" data-ss-index="15" data-ss-type="image" data-ss-src="SS16.jpg"
+          data-ss-title="16 • Suara & Haptik" data-ss-title-id="16 • Suara & Haptik"
+          data-ss-title-en="16 • Sound & Haptics" data-ss-tag="Audio • Haptics" data-ss-tag-id="Audio • Haptik"
+          data-ss-tag-en="Audio • Haptics"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="15.jpg" alt="Sound Vibration X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Suara & Haptik" data-en="Sound & Haptics">
+                Sound & Haptics</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 17 -->
+        <div role="button" tabindex="0" data-ss-index="16" data-ss-type="image" data-ss-src="SS17.jpg"
+          data-ss-title="17 • Laci Aplikasi" data-ss-title-id="17 • Laci Aplikasi" data-ss-title-en="17 • App Drawer"
+          data-ss-tag="Launcher • Drawer" data-ss-tag-id="Launcher • Drawer" data-ss-tag-en="Launcher • Drawer"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="16.jpg" alt="App Drawer X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Laci Aplikasi" data-en="App Drawer">OSee
+                Global</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18 -->
+        <div role="button" tabindex="0" data-ss-index="17" data-ss-type="image" data-ss-src="SS18.jpg"
+          data-ss-title="18 • Jendela Fleksibel" data-ss-title-id="18 • Jendela Fleksibel"
+          data-ss-title-en="18 • Flexible Windows" data-ss-tag="Multitask • CN01" data-ss-tag-id="Multitask • CN01"
+          data-ss-tag-en="Multitask • CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="17.jpg" alt="Split Screen X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Jendela Fleksibel"
+                data-en="Flexible Windows">Live Photos</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 19 -->
+        <div role="button" tabindex="0" data-ss-index="18" data-ss-type="image" data-ss-src="SS19.jpg"
+          data-ss-title="19 • Smart Sidebar" data-ss-title-id="19 • Smart Sidebar" data-ss-title-en="19 • Smart Sidebar"
+          data-ss-tag="Sidebar • Tools" data-ss-tag-id="Sidebar • Alat" data-ss-tag-en="Sidebar • Tools"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="18.jpg" alt="Smart Sidebar X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Smart Sidebar" data-en="Smart Sidebar">Smart
+                Sidebar</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 20 -->
+        <div role="button" tabindex="0" data-ss-index="19" data-ss-type="image" data-ss-src="SS20.jpg"
+          data-ss-title="20 • Kunci & Biometrik" data-ss-title-id="20 • Kunci & Biometrik"
+          data-ss-title-en="20 • Lock & Biometrics" data-ss-tag="Security • Biometrics"
+          data-ss-tag-id="Keamanan • Biometrik" data-ss-tag-en="Security • Biometrics"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="19.jpg" alt="Security Lock X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Kunci & Biometrik"
+                data-en="Lock & Biometrics">Launcher Customization</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 21 -->
+        <div role="button" tabindex="0" data-ss-index="20" data-ss-type="image" data-ss-src="SS21.jpg"
+          data-ss-title="21 • RAM & Penyimpanan" data-ss-title-id="21 • RAM & Penyimpanan"
+          data-ss-title-en="21 • RAM & Storage" data-ss-tag="Helio G100 • 8GB" data-ss-tag-id="Helio G100 • 8GB"
+          data-ss-tag-en="Helio G100 • 8GB"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="20.jpg" alt="RAM Storage X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="RAM & Penyimpanan" data-en="RAM & Storage">
+                App Drawer</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 22 -->
+        <div role="button" tabindex="0" data-ss-index="21" data-ss-type="image" data-ss-src="SS22.jpg"
+          data-ss-title="22 • Profil Termal" data-ss-title-id="22 • Profil Termal"
+          data-ss-title-en="22 • Thermal Profile" data-ss-tag="Thermal • X6880" data-ss-tag-id="Termal • X6880"
+          data-ss-tag-en="Thermal • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="21.jpg" alt="Thermal Cooling X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Profil Termal" data-en="Thermal Profile">RAM
+                Usage</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 23 -->
+        <div role="button" tabindex="0" data-ss-index="22" data-ss-type="image" data-ss-src="SS23.jpg"
+          data-ss-title="23 • Asisten Game" data-ss-title-id="23 • Asisten Game" data-ss-title-en="23 • Game Assistant"
+          data-ss-tag="Gaming • Helio G100" data-ss-tag-id="Gaming • Helio G100" data-ss-tag-en="Gaming • Helio G100"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="22.jpg" alt="Game Mode X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Asisten Game" data-en="Game Assistant">Games
+                Assistant</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 24 -->
+        <div role="button" tabindex="0" data-ss-index="23" data-ss-type="image" data-ss-src="SS24.jpg"
+          data-ss-title="24 • Status Bar & Cutout" data-ss-title-id="24 • Status Bar & Cutout"
+          data-ss-title-en="24 • Status Bar & Cutout" data-ss-tag="Cutout • X6880" data-ss-tag-id="Cutout • X6880"
+          data-ss-tag-en="Cutout • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="23.jpg" alt="Camera Cutout X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Status Bar & Cutout"
+                data-en="Status Bar & Cutout">Always On Display</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 25 -->
+        <div role="button" tabindex="0" data-ss-index="24" data-ss-type="image" data-ss-src="SS25.jpg"
+          data-ss-title="25 • Bilah Navigasi" data-ss-title-id="25 • Bilah Navigasi"
+          data-ss-title-en="25 • Navigation Handle" data-ss-tag="Gesture • SystemUI" data-ss-tag-id="Gestur • SystemUI"
+          data-ss-tag-en="Gesture • SystemUI"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="24.jpg" alt="Navigation Gesture X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Bilah Navigasi" data-en="Navigation Handle">
+                Depth Wallpaper</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 26 -->
+        <div role="button" tabindex="0" data-ss-index="25" data-ss-type="image" data-ss-src="SS26.jpg"
+          data-ss-title="26 • Widget Beranda" data-ss-title-id="26 • Widget Beranda"
+          data-ss-title-en="26 • Home Widgets" data-ss-tag="Widgets • Launcher" data-ss-tag-id="Widget • Launcher"
+          data-ss-tag-en="Widgets • Launcher"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="25.jpg" alt="Widgets Clock X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Widget Beranda" data-en="Home Widgets">
+                Wallapaper 3D</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 27 -->
+        <div role="button" tabindex="0" data-ss-index="26" data-ss-type="image" data-ss-src="SS27.jpg"
+          data-ss-title="27 • Folder Frosted" data-ss-title-id="27 • Folder Frosted"
+          data-ss-title-en="27 • Frosted Folders" data-ss-tag="Folders • Blur" data-ss-tag-id="Folder • Blur"
+          data-ss-tag-en="Folders • Blur"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="26.jpg" alt="Folder Blur X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Folder Frosted" data-en="Frosted Folders">
+                Password & biometrics</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 28 -->
+        <div role="button" tabindex="0" data-ss-index="27" data-ss-type="image" data-ss-src="SS28.jpg"
+          data-ss-title="28 • Wi-Fi & Bluetooth" data-ss-title-id="28 • Wi-Fi & Bluetooth"
+          data-ss-title-en="28 • Wi-Fi & Bluetooth" data-ss-tag="Network • CN01" data-ss-tag-id="Jaringan • CN01"
+          data-ss-tag-en="Network • CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="27.jpg" alt="Connectivity Wi-Fi X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Wi-Fi & Bluetooth"
+                data-en="Wi-Fi & Bluetooth">Privacy password</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 29 -->
+        <div role="button" tabindex="0" data-ss-index="28" data-ss-type="image" data-ss-src="SS29.jpg"
+          data-ss-title="29 • Manajemen Aplikasi" data-ss-title-id="29 • Manajemen Aplikasi"
+          data-ss-title-en="29 • App Management" data-ss-tag="Apps • Settings" data-ss-tag-id="Aplikasi • Pengaturan"
+          data-ss-tag-en="Apps • Settings"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="28.jpg" alt="App Info X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Manajemen Aplikasi"
+                data-en="App Management">App lock</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 30 -->
+        <div role="button" tabindex="0" data-ss-index="29" data-ss-type="image" data-ss-src="SS30.jpg"
+          data-ss-title="30 • Animasi Spring" data-ss-title-id="30 • Animasi Spring"
+          data-ss-title-en="30 • Spring Animations" data-ss-tag="Scale • Animation" data-ss-tag-id="Skala • Animasi"
+          data-ss-tag-en="Scale • Animation"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="29.jpg" alt="Accessibility Motion X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Animasi Spring" data-en="Spring Animations">
+                Hide apps</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 31 -->
+        <div role="button" tabindex="0" data-ss-index="30" data-ss-type="image" data-ss-src="30.jpg"
+          data-ss-title="31 • Detail UI Sistem" data-ss-title-id="31 • Detail UI Sistem"
+          data-ss-title-en="31 • System UI Detail" data-ss-tag="SystemUI • CN01" data-ss-tag-id="SystemUI • CN01"
+          data-ss-tag-en="SystemUI • CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="30.jpg" alt="System UI Detail X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Detail UI Sistem"
+                data-en="System UI Detail">Browser</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 32 -->
+        <div role="button" tabindex="0" data-ss-index="31" data-ss-type="image" data-ss-src="31.jpg"
+          data-ss-title="32 • Pratinjau Build" data-ss-title-id="32 • Pratinjau Build"
+          data-ss-title-en="32 • Build Showcase" data-ss-tag="Preview • X6880" data-ss-tag-id="Pratinjau • X6880"
+          data-ss-tag-en="Preview • X6880"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <img src="31.jpg" alt="Build Showcase X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">
+                Installer</p>
+              <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO CLIP 1 (Index 32) -->
+        <div role="button" tabindex="0" data-ss-index="32" data-ss-type="video" data-ss-src="VID1.mp4"
+          data-ss-title="Clip 01 • Launcher & Transisi" data-ss-title-id="Clip 01 • Launcher & Transisi"
+          data-ss-title-en="Clip 01 • Launcher & Transition" data-ss-tag="Video Clip • 60/120Hz"
+          data-ss-tag-id="Klip Video • 60/120Hz" data-ss-tag-en="Video Clip • 60/120Hz"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <video src="VID1.mp4" poster="0.jpg" playsinline preload="none"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none">
+            </div>
+            <button type="button" aria-label="Putar Clip 01"
+              class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
+              <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+            <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">
+                Fast Charging Sound</p>
+              <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO CLIP 2 (Index 33) -->
+        <div role="button" tabindex="0" data-ss-index="33" data-ss-type="video" data-ss-src="VID2.mp4"
+          data-ss-title="Clip 02 • Control Center & Blur" data-ss-title-id="Clip 02 • Control Center & Blur"
+          data-ss-title-en="Clip 02 • Control Center & Blur" data-ss-tag="Video Clip • SystemUI"
+          data-ss-tag-id="Klip Video • SystemUI" data-ss-tag-en="Video Clip • SystemUI"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <video src="VID2.mp4" poster="1.jpg" playsinline preload="none"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none">
+            </div>
+            <button type="button" aria-label="Putar Clip 02"
+              class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
+              <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+            <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">
+                Charging Animation</p>
+              <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO CLIP 3 (Index 34) -->
+        <div role="button" tabindex="0" data-ss-index="34" data-ss-type="video" data-ss-src="VID3.mp4"
+          data-ss-title="Clip 03 • Lockscreen & AOD" data-ss-title-id="Clip 03 • Lockscreen & AOD"
+          data-ss-title-en="Clip 03 • Lockscreen & AOD" data-ss-tag="Video Clip • Flux"
+          data-ss-tag-id="Klip Video • Flux" data-ss-tag-en="Video Clip • Flux"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <video src="VID3.mp4" poster="3.jpg" playsinline preload="none"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none">
+            </div>
+            <button type="button" aria-label="Putar Clip 03"
+              class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
+              <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+            <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">
+                Unlock Animation</p>
+              <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO CLIP 4 (Index 35) -->
+        <div role="button" tabindex="0" data-ss-index="35" data-ss-type="video" data-ss-src="VID4.mp4"
+          data-ss-title="Clip 04 • Multitask & Gaming" data-ss-title-id="Clip 04 • Multitask & Gaming"
+          data-ss-title-en="Clip 04 • Multitask & Gaming" data-ss-tag="Video Clip • CN01"
+          data-ss-tag-id="Klip Video • CN01" data-ss-tag-en="Video Clip • CN01"
+          class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
+          <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
+            <video src="VID4.mp4" poster="6.jpg" playsinline preload="none"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none">
+            </div>
+            <button type="button" aria-label="Putar Clip 04"
+              class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
+              <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </button>
+            <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
+              <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">
+                Opening & Closing Apps Animation</p>
+              <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">
+                @KayokoProject</p>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- 2 -->
-      <div role="button" tabindex="0" data-ss-index="1" data-ss-type="image" data-ss-src="SS2.jpg"
-        data-ss-title="02 • Control Center" data-ss-title-id="02 • Control Center" data-ss-title-en="02 • Control Center"
-        data-ss-tag="SystemUI • Blur" data-ss-tag-id="SystemUI • Blur" data-ss-tag-en="SystemUI • Blur"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="1.jpg" alt="Control Center ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Control Center" data-en="Control Center">Home Screen</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3 -->
-      <div role="button" tabindex="0" data-ss-index="2" data-ss-type="image" data-ss-src="SS3.jpg"
-        data-ss-title="03 • Peringatan Langsung" data-ss-title-id="03 • Peringatan Langsung" data-ss-title-en="03 • Live Alerts"
-        data-ss-tag="17.0.0.100 CN01" data-ss-tag-id="17.0.0.100 CN01" data-ss-tag-en="17.0.0.100 CN01"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="2.jpg" alt="About Device ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Peringatan Langsung" data-en="Live Alerts">Live Alert</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 4 -->
-      <div role="button" tabindex="0" data-ss-index="3" data-ss-type="image" data-ss-src="SS4.jpg"
-        data-ss-title="04 • Kunci Layar" data-ss-title-id="04 • Kunci Layar" data-ss-title-en="04 • Flux Lockscreen"
-        data-ss-tag="Flux Themes • AOD" data-ss-tag-id="Flux Themes • AOD" data-ss-tag-en="Flux Themes • AOD"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="3.jpg" alt="Lockscreen ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Kunci Layar" data-en="Lockscreen">LockScreen</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 5 -->
-      <div role="button" tabindex="0" data-ss-index="4" data-ss-type="image" data-ss-src="SS5.jpg"
-        data-ss-title="05 • Kunci Layar & Notifikasi" data-ss-title-id="05 • Kunci Layar & Notifikasi" data-ss-title-en="05 • Lockscreen & Notifications"
-        data-ss-tag="Settings • X6880" data-ss-tag-id="Pengaturan • X6880" data-ss-tag-en="Settings • X6880"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="4.jpg" alt="Settings ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Kunci Layar & Notifikasi" data-en="Lockscreen & Notifications">LockScreen & Notifications</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 6 -->
-      <div role="button" tabindex="0" data-ss-index="5" data-ss-type="image" data-ss-src="SS6.jpg"
-        data-ss-title="06 • Always-On Display" data-ss-title-id="06 • Always-On Display" data-ss-title-en="06 • Always-On Display"
-        data-ss-tag="AOD • X6880" data-ss-tag-id="AOD • X6880" data-ss-tag-en="AOD • X6880"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="5.jpg" alt="AOD ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Always-On Display" data-en="Always-On Display">Full-Screen Album Art Immersion</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 7 -->
-      <div role="button" tabindex="0" data-ss-index="6" data-ss-type="image" data-ss-src="SS7.jpg"
-        data-ss-title="07 • Aplikasi Terbaru" data-ss-title-id="07 • Aplikasi Terbaru" data-ss-title-en="07 • Recent Apps"
-        data-ss-tag="Recents • Smooth UI" data-ss-tag-id="Recents • Smooth UI" data-ss-tag-en="Recents • Smooth UI"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="6.jpg" alt="Recents ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Aplikasi Terbaru" data-en="Recent Apps">Full-Screen Countdown Timer</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 8 -->
-      <div role="button" tabindex="0" data-ss-index="7" data-ss-type="image" data-ss-src="SS8.jpg"
-        data-ss-title="08 • Slider Volume" data-ss-title-id="08 • Slider Volume" data-ss-title-en="08 • Volume Slider"
-        data-ss-tag="Audio • X6880" data-ss-tag-id="Audio • X6880" data-ss-tag-en="Audio • X6880"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="7.jpg" alt="Volume Panel ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Slider Volume" data-en="Volume Slider">Recent App & Dolby Atmos</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 9 -->
-      <div role="button" tabindex="0" data-ss-index="8" data-ss-type="image" data-ss-src="SS9.jpg"
-        data-ss-title="09 • Statistik Baterai" data-ss-title-id="09 • Statistik Baterai" data-ss-title-en="09 • Battery Stats"
-        data-ss-tag="Battery • CN01" data-ss-tag-id="Baterai • CN01" data-ss-tag-en="Battery • CN01"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="8.jpg" alt="Battery ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Statistik Baterai" data-en="Battery Stats">Control Center</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 10 -->
-      <div role="button" tabindex="0" data-ss-index="9" data-ss-type="image" data-ss-src="SS10.jpg"
-        data-ss-title="10 • Sistem & Modul" data-ss-title-id="10 • Sistem & Modul" data-ss-title-en="10 • System & Modules"
-        data-ss-tag="KSU / Module • X6880" data-ss-tag-id="KSU / Modul • X6880" data-ss-tag-en="KSU / Module • X6880"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="9.jpg" alt="Module ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Sistem & Modul" data-en="System & Modules">Media Player Detail Panel</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 11 -->
-      <div role="button" tabindex="0" data-ss-index="10" data-ss-type="image" data-ss-src="SS11.jpg"
-        data-ss-title="11 • Live Capsule" data-ss-title-id="11 • Live Capsule" data-ss-title-en="11 • Live Capsule"
-        data-ss-tag="Island • SystemUI" data-ss-tag-id="Island • SystemUI" data-ss-tag-en="Island • SystemUI"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="10.jpg" alt="Live Island ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Live Capsule" data-en="Live Capsule">Wifi Detail Panel</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 12 -->
-      <div role="button" tabindex="0" data-ss-index="11" data-ss-type="image" data-ss-src="SS12.jpg"
-        data-ss-title="12 • Panel Notifikasi" data-ss-title-id="12 • Panel Notifikasi" data-ss-title-en="12 • Notification Panel"
-        data-ss-tag="Notifications • CN01" data-ss-tag-id="Notifikasi • CN01" data-ss-tag-en="Notifications • CN01"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="11.jpg" alt="Notification Shade ColorOS 17 X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Panel Notifikasi" data-en="Notification Panel">Notification Center</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 13 -->
-      <div role="button" tabindex="0" data-ss-index="12" data-ss-type="image" data-ss-src="SS13.jpg"
-        data-ss-title="13 • Wallpaper & Gaya" data-ss-title-id="13 • Wallpaper & Gaya" data-ss-title-en="13 • Wallpaper & Style"
-        data-ss-tag="Themes • Monet" data-ss-tag-id="Tema • Monet" data-ss-tag-en="Themes • Monet"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="12.jpg" alt="Wallpaper Style ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Wallpaper & Gaya" data-en="Wallpaper & Style">Clock & Navigation Position</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 14 -->
-      <div role="button" tabindex="0" data-ss-index="13" data-ss-type="image" data-ss-src="SS14.jpg"
-        data-ss-title="14 • Bentuk Ikon & Grid" data-ss-title-id="14 • Bentuk Ikon & Grid" data-ss-title-en="14 • Icon Shape & Grid"
-        data-ss-tag="Icons • Launcher" data-ss-tag-id="Ikon • Launcher" data-ss-tag-en="Icons • Launcher"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="13.jpg" alt="Icon Pack ColorOS 17 X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Bentuk Ikon & Grid" data-en="Icon Shape & Grid">OPPO AI</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 15 -->
-      <div role="button" tabindex="0" data-ss-index="14" data-ss-type="image" data-ss-src="SS15.jpg"
-        data-ss-title="15 • Layar & Kecerahan" data-ss-title-id="15 • Layar & Kecerahan" data-ss-title-en="15 • Screen & Brightness"
-        data-ss-tag="AMOLED • 120Hz" data-ss-tag-id="AMOLED • 120Hz" data-ss-tag-en="AMOLED • 120Hz"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="14.jpg" alt="Display Refresh Rate X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Layar & Kecerahan" data-en="Screen & Brightness">Calculator</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 16 -->
-      <div role="button" tabindex="0" data-ss-index="15" data-ss-type="image" data-ss-src="SS16.jpg"
-        data-ss-title="16 • Suara & Haptik" data-ss-title-id="16 • Suara & Haptik" data-ss-title-en="16 • Sound & Haptics"
-        data-ss-tag="Audio • Haptics" data-ss-tag-id="Audio • Haptik" data-ss-tag-en="Audio • Haptics"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="15.jpg" alt="Sound Vibration X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Suara & Haptik" data-en="Sound & Haptics">Sound & Haptics</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 17 -->
-      <div role="button" tabindex="0" data-ss-index="16" data-ss-type="image" data-ss-src="SS17.jpg"
-        data-ss-title="17 • Laci Aplikasi" data-ss-title-id="17 • Laci Aplikasi" data-ss-title-en="17 • App Drawer"
-        data-ss-tag="Launcher • Drawer" data-ss-tag-id="Launcher • Drawer" data-ss-tag-en="Launcher • Drawer"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="16.jpg" alt="App Drawer X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Laci Aplikasi" data-en="App Drawer">OSee Global</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 18 -->
-      <div role="button" tabindex="0" data-ss-index="17" data-ss-type="image" data-ss-src="SS18.jpg"
-        data-ss-title="18 • Jendela Fleksibel" data-ss-title-id="18 • Jendela Fleksibel" data-ss-title-en="18 • Flexible Windows"
-        data-ss-tag="Multitask • CN01" data-ss-tag-id="Multitask • CN01" data-ss-tag-en="Multitask • CN01"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="17.jpg" alt="Split Screen X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Jendela Fleksibel" data-en="Flexible Windows">Live Photos</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 19 -->
-      <div role="button" tabindex="0" data-ss-index="18" data-ss-type="image" data-ss-src="SS19.jpg"
-        data-ss-title="19 • Smart Sidebar" data-ss-title-id="19 • Smart Sidebar" data-ss-title-en="19 • Smart Sidebar"
-        data-ss-tag="Sidebar • Tools" data-ss-tag-id="Sidebar • Alat" data-ss-tag-en="Sidebar • Tools"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="18.jpg" alt="Smart Sidebar X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Smart Sidebar" data-en="Smart Sidebar">Smart Sidebar</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 20 -->
-      <div role="button" tabindex="0" data-ss-index="19" data-ss-type="image" data-ss-src="SS20.jpg"
-        data-ss-title="20 • Kunci & Biometrik" data-ss-title-id="20 • Kunci & Biometrik" data-ss-title-en="20 • Lock & Biometrics"
-        data-ss-tag="Security • Biometrics" data-ss-tag-id="Keamanan • Biometrik" data-ss-tag-en="Security • Biometrics"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="19.jpg" alt="Security Lock X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Kunci & Biometrik" data-en="Lock & Biometrics">Launcher Customization</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 21 -->
-      <div role="button" tabindex="0" data-ss-index="20" data-ss-type="image" data-ss-src="SS21.jpg"
-        data-ss-title="21 • RAM & Penyimpanan" data-ss-title-id="21 • RAM & Penyimpanan" data-ss-title-en="21 • RAM & Storage"
-        data-ss-tag="Helio G100 • 8GB" data-ss-tag-id="Helio G100 • 8GB" data-ss-tag-en="Helio G100 • 8GB"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="20.jpg" alt="RAM Storage X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="RAM & Penyimpanan" data-en="RAM & Storage">App Drawer</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 22 -->
-      <div role="button" tabindex="0" data-ss-index="21" data-ss-type="image" data-ss-src="SS22.jpg"
-        data-ss-title="22 • Profil Termal" data-ss-title-id="22 • Profil Termal" data-ss-title-en="22 • Thermal Profile"
-        data-ss-tag="Thermal • X6880" data-ss-tag-id="Termal • X6880" data-ss-tag-en="Thermal • X6880"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="21.jpg" alt="Thermal Cooling X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Profil Termal" data-en="Thermal Profile">RAM Usage</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 23 -->
-      <div role="button" tabindex="0" data-ss-index="22" data-ss-type="image" data-ss-src="SS23.jpg"
-        data-ss-title="23 • Asisten Game" data-ss-title-id="23 • Asisten Game" data-ss-title-en="23 • Game Assistant"
-        data-ss-tag="Gaming • Helio G100" data-ss-tag-id="Gaming • Helio G100" data-ss-tag-en="Gaming • Helio G100"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="22.jpg" alt="Game Mode X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Asisten Game" data-en="Game Assistant">Games Assistant</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 24 -->
-      <div role="button" tabindex="0" data-ss-index="23" data-ss-type="image" data-ss-src="SS24.jpg"
-        data-ss-title="24 • Status Bar & Cutout" data-ss-title-id="24 • Status Bar & Cutout" data-ss-title-en="24 • Status Bar & Cutout"
-        data-ss-tag="Cutout • X6880" data-ss-tag-id="Cutout • X6880" data-ss-tag-en="Cutout • X6880"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="23.jpg" alt="Camera Cutout X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Status Bar & Cutout" data-en="Status Bar & Cutout">Always On Display</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 25 -->
-      <div role="button" tabindex="0" data-ss-index="24" data-ss-type="image" data-ss-src="SS25.jpg"
-        data-ss-title="25 • Bilah Navigasi" data-ss-title-id="25 • Bilah Navigasi" data-ss-title-en="25 • Navigation Handle"
-        data-ss-tag="Gesture • SystemUI" data-ss-tag-id="Gestur • SystemUI" data-ss-tag-en="Gesture • SystemUI"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="24.jpg" alt="Navigation Gesture X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Bilah Navigasi" data-en="Navigation Handle">Depth Wallpaper</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 26 -->
-      <div role="button" tabindex="0" data-ss-index="25" data-ss-type="image" data-ss-src="SS26.jpg"
-        data-ss-title="26 • Widget Beranda" data-ss-title-id="26 • Widget Beranda" data-ss-title-en="26 • Home Widgets"
-        data-ss-tag="Widgets • Launcher" data-ss-tag-id="Widget • Launcher" data-ss-tag-en="Widgets • Launcher"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="25.jpg" alt="Widgets Clock X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Widget Beranda" data-en="Home Widgets">Wallapaper 3D</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 27 -->
-      <div role="button" tabindex="0" data-ss-index="26" data-ss-type="image" data-ss-src="SS27.jpg"
-        data-ss-title="27 • Folder Frosted" data-ss-title-id="27 • Folder Frosted" data-ss-title-en="27 • Frosted Folders"
-        data-ss-tag="Folders • Blur" data-ss-tag-id="Folder • Blur" data-ss-tag-en="Folders • Blur"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="26.jpg" alt="Folder Blur X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Folder Frosted" data-en="Frosted Folders">Password & biometrics</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 28 -->
-      <div role="button" tabindex="0" data-ss-index="27" data-ss-type="image" data-ss-src="SS28.jpg"
-        data-ss-title="28 • Wi-Fi & Bluetooth" data-ss-title-id="28 • Wi-Fi & Bluetooth" data-ss-title-en="28 • Wi-Fi & Bluetooth"
-        data-ss-tag="Network • CN01" data-ss-tag-id="Jaringan • CN01" data-ss-tag-en="Network • CN01"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="27.jpg" alt="Connectivity Wi-Fi X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Wi-Fi & Bluetooth" data-en="Wi-Fi & Bluetooth">Privacy password</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 29 -->
-      <div role="button" tabindex="0" data-ss-index="28" data-ss-type="image" data-ss-src="SS29.jpg"
-        data-ss-title="29 • Manajemen Aplikasi" data-ss-title-id="29 • Manajemen Aplikasi" data-ss-title-en="29 • App Management"
-        data-ss-tag="Apps • Settings" data-ss-tag-id="Aplikasi • Pengaturan" data-ss-tag-en="Apps • Settings"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="28.jpg" alt="App Info X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Manajemen Aplikasi" data-en="App Management">App lock</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 30 -->
-      <div role="button" tabindex="0" data-ss-index="29" data-ss-type="image" data-ss-src="SS30.jpg"
-        data-ss-title="30 • Animasi Spring" data-ss-title-id="30 • Animasi Spring" data-ss-title-en="30 • Spring Animations"
-        data-ss-tag="Scale • Animation" data-ss-tag-id="Skala • Animasi" data-ss-tag-en="Scale • Animation"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="29.jpg" alt="Accessibility Motion X6880" onerror="this.onerror=null;this.src='PIC.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Animasi Spring" data-en="Spring Animations">Hide apps</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 31 -->
-      <div role="button" tabindex="0" data-ss-index="30" data-ss-type="image" data-ss-src="30.jpg"
-        data-ss-title="31 • Detail UI Sistem" data-ss-title-id="31 • Detail UI Sistem" data-ss-title-en="31 • System UI Detail"
-        data-ss-tag="SystemUI • CN01" data-ss-tag-id="SystemUI • CN01" data-ss-tag-en="SystemUI • CN01"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="30.jpg" alt="System UI Detail X6880" onerror="this.onerror=null;this.src='COS1.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Detail UI Sistem" data-en="System UI Detail">Browser</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 32 -->
-      <div role="button" tabindex="0" data-ss-index="31" data-ss-type="image" data-ss-src="31.jpg"
-        data-ss-title="32 • Pratinjau Build" data-ss-title-id="32 • Pratinjau Build" data-ss-title-en="32 • Build Showcase"
-        data-ss-tag="Preview • X6880" data-ss-tag-id="Pratinjau • X6880" data-ss-tag-en="Preview • X6880"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-white/10 hover:border-indigo-400/40 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <img src="31.jpg" alt="Build Showcase X6880" onerror="this.onerror=null;this.src='COS2.jpg';"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent"></div>
-          <div class="absolute bottom-3 left-3 right-3">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">Installer</p>
-            <p class="text-[11px] text-slate-400 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- VIDEO CLIP 1 (Index 32) -->
-      <div role="button" tabindex="0" data-ss-index="32" data-ss-type="video" data-ss-src="VID1.mp4"
-        data-ss-title="Clip 01 • Launcher & Transisi" data-ss-title-id="Clip 01 • Launcher & Transisi" data-ss-title-en="Clip 01 • Launcher & Transition"
-        data-ss-tag="Video Clip • 60/120Hz" data-ss-tag-id="Klip Video • 60/120Hz" data-ss-tag-en="Video Clip • 60/120Hz"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <video src="VID1.mp4" poster="0.jpg" playsinline preload="none"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none"></div>
-          <button type="button" aria-label="Putar Clip 01"
-            class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
-            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
-          </button>
-          <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">Fast Charging Sound</p>
-            <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- VIDEO CLIP 2 (Index 33) -->
-      <div role="button" tabindex="0" data-ss-index="33" data-ss-type="video" data-ss-src="VID2.mp4"
-        data-ss-title="Clip 02 • Control Center & Blur" data-ss-title-id="Clip 02 • Control Center & Blur" data-ss-title-en="Clip 02 • Control Center & Blur"
-        data-ss-tag="Video Clip • SystemUI" data-ss-tag-id="Klip Video • SystemUI" data-ss-tag-en="Video Clip • SystemUI"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <video src="VID2.mp4" poster="1.jpg" playsinline preload="none"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none"></div>
-          <button type="button" aria-label="Putar Clip 02"
-            class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
-            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
-          </button>
-          <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">Charging Animation</p>
-            <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- VIDEO CLIP 3 (Index 34) -->
-      <div role="button" tabindex="0" data-ss-index="34" data-ss-type="video" data-ss-src="VID3.mp4"
-        data-ss-title="Clip 03 • Lockscreen & AOD" data-ss-title-id="Clip 03 • Lockscreen & AOD" data-ss-title-en="Clip 03 • Lockscreen & AOD"
-        data-ss-tag="Video Clip • Flux" data-ss-tag-id="Klip Video • Flux" data-ss-tag-en="Video Clip • Flux"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <video src="VID3.mp4" poster="3.jpg" playsinline preload="none"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none"></div>
-          <button type="button" aria-label="Putar Clip 03"
-            class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
-            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
-          </button>
-          <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">Unlock Animation</p>
-            <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- VIDEO CLIP 4 (Index 35) -->
-      <div role="button" tabindex="0" data-ss-index="35" data-ss-type="video" data-ss-src="VID4.mp4"
-        data-ss-title="Clip 04 • Multitask & Gaming" data-ss-title-id="Clip 04 • Multitask & Gaming" data-ss-title-en="Clip 04 • Multitask & Gaming"
-        data-ss-tag="Video Clip • CN01" data-ss-tag-id="Klip Video • CN01" data-ss-tag-en="Video Clip • CN01"
-        class="ss-card-btn ss-slide-card group text-left rounded-2xl glass-card overflow-hidden border border-indigo-400/20 hover:border-indigo-400/50 transition-all cursor-pointer">
-        <div class="relative aspect-[9/19] w-full bg-dark-900 overflow-hidden">
-          <video src="VID4.mp4" poster="6.jpg" playsinline preload="none"
-            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"></video>
-          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent pointer-events-none"></div>
-          <button type="button" aria-label="Putar Clip 04"
-            class="vid-play-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-indigo-600/90 hover:bg-indigo-500 border border-white/20 flex items-center justify-center text-white transition-all cursor-pointer">
-            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
-          </button>
-          <div class="absolute bottom-3 left-3 right-3 pointer-events-none">
-            <p class="text-xs font-bold text-white leading-snug" data-id="Pratinjau Build" data-en="Build Showcase">Opening & Closing Apps Animation</p>
-            <p class="text-[11px] text-indigo-300 mt-0.5" data-id="@KayokoProject" data-en="@KayokoProject">@KayokoProject</p>
-          </div>
-        </div>
-      </div>
-      </div>
-
-    <!-- Kontrol Kiri-Kanan PC (geser jendela 5 item ke kanan/kiri) -->
-    <div class="mt-6 hidden lg:flex items-center justify-center gap-3 max-w-5xl mx-auto">
-      <button type="button" id="ss-desktop-prev" data-i18n="prevBtn"
-        class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-indigo-400/40 transition-all cursor-pointer">
-        Prev
-      </button>
-      <span id="ss-desktop-counter" class="px-4 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
-        1 - 5 / 36
-      </span>
-      <button type="button" id="ss-desktop-next" data-i18n="nextBtn"
-        class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-indigo-400/40 transition-all cursor-pointer">
-        Next
-      </button>
-    </div>
-
-    <!-- Paginasi Mobile Screenshot & Video (1 / 36) -->
-    <div id="screenshots-mobile-pagination"
-      class="mt-6 flex lg:hidden items-center justify-between gap-3 max-w-[250px] mx-auto">
-      <span id="screenshots-mobile-counter"
-        class="px-3.5 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
-        1 / 36
-      </span>
-
-      <div class="flex items-center gap-2">
-        <button type="button" id="screenshots-prev" data-i18n="prevBtn"
-          class="px-3 py-1.5 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">
+      <!-- Kontrol Kiri-Kanan PC (geser jendela 5 item ke kanan/kiri) -->
+      <div class="mt-6 hidden lg:flex items-center justify-center gap-3 max-w-5xl mx-auto">
+        <button type="button" id="ss-desktop-prev" data-i18n="prevBtn"
+          class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-indigo-400/40 transition-all cursor-pointer">
           Prev
         </button>
-        <button type="button" id="screenshots-next" data-i18n="nextBtn"
-          class="px-3 py-1.5 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">
+        <span id="ss-desktop-counter" class="px-4 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
+          1 - 5 / 36
+        </span>
+        <button type="button" id="ss-desktop-next" data-i18n="nextBtn"
+          class="px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-indigo-400/40 transition-all cursor-pointer">
           Next
         </button>
       </div>
+
+      <!-- Paginasi Mobile Screenshot & Video (1 / 36) -->
+      <div id="screenshots-mobile-pagination"
+        class="mt-6 flex lg:hidden items-center justify-between gap-3 max-w-[250px] mx-auto">
+        <span id="screenshots-mobile-counter"
+          class="px-3.5 py-1.5 rounded-full glass-card text-xs font-mono text-slate-300">
+          1 / 36
+        </span>
+
+        <div class="flex items-center gap-2">
+          <button type="button" id="screenshots-prev" data-i18n="prevBtn"
+            class="px-3 py-1.5 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">
+            Prev
+          </button>
+          <button type="button" id="screenshots-next" data-i18n="nextBtn"
+            class="px-3 py-1.5 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">
+            Next
+          </button>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
   <!-- KERNEL DOWNLOAD SECTION -->
   <section id="work" class="py-24">
@@ -1701,16 +1918,13 @@
           class="rom-slide-card group kernel-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between fade-up">
           <div>
             <div class="relative h-44 bg-dark-950 overflow-hidden border-b border-white/10">
-              <img src="COS1.jpg" alt="ColorOS 17 CN Beta Port X6880" onerror="this.onerror=null;this.src='round.png';"
+              <img src="COS1.png" alt="ColorOS 17 CN Beta Port X6880" onerror="this.onerror=null;this.src='round.png';"
                 class="w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/30 to-transparent"></div>
               <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
                 <span
                   class="px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-slate-200">Beta
-                  Build</span>
-                <span
-                  class="px-2.5 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-indigo-300">17.0.0.100
-                  CN01 V1</span>
+                  Build - V1</span>
               </div>
             </div>
 
@@ -1723,7 +1937,7 @@
 
               <div class="my-6 p-4 rounded-xl bg-dark-950/70 border border-white/5 space-y-2 text-xs font-mono">
                 <div class="flex justify-between">
-                  <span class="text-slate-500">Device</span>
+                  <span class="text-slate-500">Target</span>
                   <span class="text-slate-200">Infinix HOT 50 Pro+</span>
                 </div>
                 <div class="flex justify-between">
@@ -1731,8 +1945,8 @@
                   <span class="text-slate-200">17.0.0.100 CN01 V1</span>
                 </div>
                 <div class="flex justify-between">
-                  <span class="text-slate-500">SHA-256</span>
-                  <span class="text-indigo-300">9f84c2...a71e</span>
+                  <span class="text-slate-500">Size</span>
+                  <span class="text-indigo-300">8.03 GB</span>
                 </div>
               </div>
 
@@ -1772,40 +1986,37 @@
           class="rom-slide-card group kernel-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between fade-up">
           <div>
             <div class="relative h-44 bg-dark-950 overflow-hidden border-b border-white/10">
-              <img src="COS2.jpg" alt="ColorOS 17.0.0.100 CN01 Port X6880"
+              <img src="COS2.png" alt="ColorOS 17.0.0.100 CN01 Port X6880"
                 onerror="this.onerror=null;this.src='round.png';"
                 class="w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/30 to-transparent"></div>
               <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
                 <span
                   class="px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-slate-200">Main
-                  Build</span>
-                <span
-                  class="px-2.5 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-indigo-300">17.0.0.100
-                  CN01 V2</span>
+                  Build - V2</span>
               </div>
             </div>
 
             <div class="p-8">
               <h3 data-i18n="dl2Title"
-                class="text-xl font-bold text-white group-hover:text-indigo-200 transition-colors">ColorOS 17 Release
+                class="text-xl font-bold text-white group-hover:text-indigo-200 transition-colors">ColorOS 17 CN Release
                 Port
               </h3>
               <p data-i18n="dl2Desc" class="text-slate-400 text-sm mt-1">Build Port ROM utama ColorOS 17 (17.0.0.100
-                CN01) untuk Infinix HOT 50 Pro Plus.</p>
+                CN02) untuk Infinix HOT 50 Pro Plus.</p>
 
               <div class="my-6 p-4 rounded-xl bg-dark-950/70 border border-white/5 space-y-2 text-xs font-mono">
                 <div class="flex justify-between">
-                  <span class="text-slate-500">Codename</span>
+                  <span class="text-slate-500">Target</span>
                   <span class="text-slate-200">Infinix HOT 50 Pro+</span>
                 </div>
                 <div class="flex justify-between">
                   <span class="text-slate-500">Build</span>
-                  <span class="text-slate-200">17.0.0.100 CN01 V2</span>
+                  <span class="text-slate-200">17.0.0.100 CN02</span>
                 </div>
                 <div class="flex justify-between">
-                  <span class="text-slate-500">SHA-256</span>
-                  <span class="text-indigo-300">4c19b8...e03d</span>
+                  <span class="text-slate-500">Size</span>
+                  <span class="text-indigo-300">8.01 GB</span>
                 </div>
               </div>
 
@@ -1847,38 +2058,51 @@
           class="rom-slide-card group kernel-card glass-card rounded-2xl overflow-hidden flex flex-col justify-between fade-up">
           <div>
             <div class="relative h-44 bg-dark-950 overflow-hidden border-b border-white/10">
-              <img src="PIC.jpg" alt="ColorOS 17 Port Lite & Patch X6880"
+              <img src="COS3.png" alt="ColorOS 17.0.0.100 CN03 Last Port"
                 onerror="this.onerror=null;this.src='round.png';"
                 class="w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-dark-900/30 to-transparent"></div>
               <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
                 <span
-                  class="px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-slate-200">ROM
-                  Patch</span>
-                <span
-                  class="px-2.5 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-indigo-300">X6880</span>
+                  class="px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 text-xs font-mono text-slate-200">Last
+                  Build - V3</span>
               </div>
             </div>
 
             <div class="p-8">
               <h3 data-i18n="dl3Title"
-                class="text-xl font-bold text-white group-hover:text-indigo-200 transition-colors">Coming Soon</h3>
-              <p data-i18n="dl3Desc" class="text-slate-400 text-sm mt-1">Rom Belum Tersedia</p>
+                class="text-xl font-bold text-white group-hover:text-indigo-200 transition-colors">ColorOS 17 CN Last
+                Port
+              </h3>
+              <p data-i18n="dl3Desc" data-id="Rilis penutup seri ColorOS 17 China Port."
+                data-en="Final release of the ColorOS 17 China Port series." class="text-slate-400 text-sm mt-1">Build
+                Port ROM Terakhir ColorOS 17 (17.0.0.100 CN) untuk Infinix HOT 50 Pro Plus.</p>
 
               <div class="my-6 p-4 rounded-xl bg-dark-950/70 border border-white/5 space-y-2 text-xs font-mono">
                 <div class="flex justify-between">
                   <span class="text-slate-500">Target</span>
-                  <span class="text-slate-200">Infinix Hot 50 Pro+</span>
+                  <span class="text-slate-200">Infinix HOT 50 Pro+</span>
                 </div>
                 <div class="flex justify-between">
                   <span class="text-slate-500">Build</span>
-                  <span class="text-slate-200">-</span>
+                  <span class="text-slate-200">17.0.0.100 CN03</span>
                 </div>
                 <div class="flex justify-between">
-                  <span class="text-slate-500">SHA-256</span>
-                  <span class="text-indigo-300">7a20f1...9b4c</span>
+                  <span class="text-slate-500">Size</span>
+                  <span class="text-indigo-300">7.69 GB</span>
                 </div>
               </div>
+
+              <ul class="space-y-2.5 text-sm text-slate-300 mb-6">
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl3Feat1">Menambahkan beberapa tampilan dari dari PUI Theme</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl3Feat2">Menambahkan Dolby Atmos</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl3Feat3">Menambahkan Animasi Fingerprint baru</span></li>
+                <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span><span
+                    data-i18n="dl3Feat4">Menghapus beberapa AI agar ringan</span></li>
+              </ul>
             </div>
           </div>
 
@@ -1891,13 +2115,13 @@
               </svg>
               <span data-i18n="romNoteBtn">Catatan</span>
             </button>
-            <a href="#" data-link-disabled="true" data-i18n="dl3Btn"
+            <a href="https://sfl.gl/ALv4Bn" target="_blank" rel="noopener noreferrer" data-i18n="dl3Btn1"
               class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl glass-card hover:bg-white/10 text-white font-semibold text-sm transition-all">
-              Server Offline
+              MediaFire
             </a>
-            <a href="#" data-link-disabled="true" data-i18n="dl3MirrorBtn"
+            <a href="https://sfl.gl/psBWe5" target="_blank" rel="noopener noreferrer" data-i18n="dl3Btn2"
               class="block text-center py-2 px-4 rounded-xl glass-card hover:bg-white/10 text-slate-300 hover:text-white font-medium text-xs transition-all">
-              Mirror Server (Offline)
+              Pixeldrain (Mirror)
             </a>
           </div>
         </div>
@@ -2017,26 +2241,31 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 fade-up">
         <div>
-          <span data-i18n="creditsTag" class="text-indigo-400 text-sm font-bold uppercase tracking-wider">Special
-            Thanks</span>
-          <h2 data-i18n="creditsTitle" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Kontributor &
-            Dukungan Komunitas</h2>
-          <p data-i18n="creditsDesc" class="text-slate-400 mt-3 text-sm sm:text-base max-w-2xl">
+          <span data-i18n="creditsTag" data-id="Special Thanks" data-en="Special Thanks"
+            class="text-indigo-400 text-sm font-bold uppercase tracking-wider">Special Thanks</span>
+          <h2 data-i18n="creditsTitle" data-id="Kontributor &amp; Dukungan Komunitas"
+            data-en="Contributors &amp; Community Support" class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            Kontributor &amp; Dukungan Komunitas</h2>
+          <p data-i18n="creditsDesc"
+            data-id="Terima kasih kepada seluruh pengembang, porter, dan tester yang membantu mewujudkan proyek ColorOS 17 dan kernel untuk X6880."
+            data-en="Thanks to all developers, porters, and testers who helped bring the ColorOS 17 and kernel project for X6880 to life."
+            class="text-slate-400 mt-3 text-sm sm:text-base max-w-2xl">
             Terima kasih kepada seluruh pengembang, porter, dan tester yang membantu mewujudkan proyek ColorOS 17 dan
             kernel untuk X6880.
           </p>
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <div class="flex flex-wrap gap-2" id="credits-filters" role="group" aria-label="Filter kontributor">
-            <button type="button" data-filter="all" data-i18n="filterAll"
+          <div class="flex flex-wrap gap-2" id="credits-filters" role="group" data-id="Filter kontributor"
+            data-en="Contributor filters" aria-label="Filter kontributor">
+            <button type="button" data-filter="all" data-i18n="filterAll" data-id="Semua" data-en="All"
               class="c-filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-indigo-600 text-white transition-all cursor-pointer">Semua</button>
-            <button type="button" data-filter="bugfix" data-i18n="filterBugfix"
+            <button type="button" data-filter="bugfix" data-i18n="filterBugfix" data-id="Bug Fixer" data-en="Bug Fixer"
               class="c-filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">Bug
               Fixer</button>
-            <button type="button" data-filter="sharing" data-i18n="filterSharing"
+            <button type="button" data-filter="sharing" data-i18n="filterSharing" data-id="Sharing" data-en="Sharing"
               class="c-filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">Sharing</button>
-            <button type="button" data-filter="module" data-i18n="filterModule"
+            <button type="button" data-filter="module" data-i18n="filterModule" data-id="Module" data-en="Module"
               class="c-filter-btn px-4 py-2 rounded-full text-xs font-semibold glass-card text-slate-300 hover:text-white transition-all cursor-pointer">Module</button>
           </div>
         </div>
