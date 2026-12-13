@@ -3332,7 +3332,6 @@ function getCardLocaleText(card, lang = "id", dict = {}) {
           enTitle: "Install ColorOS 16.0.7 ROM",
           desc: "Lakukan instalasi ROM ColorOS 16.0.7 pakai cara ini (Downgrade ColorOS 17 ke ColorOS 16).",
           enDesc: "Install the ColorOS 16.0.7 ROM using this method (Downgrade ColorOS 17 to ColorOS 16).",
-          jumpTo: 2
         },
         {
           accent: "purple",
@@ -3379,8 +3378,8 @@ function getCardLocaleText(card, lang = "id", dict = {}) {
           badge: "OPTIONAL",
           title: "Wipe Internal Storage",
           enTitle: "Wipe Internal Storage",
-          desc: "Opsional: Masuk Recovery, lakukan Wipe Data (centang Internal Storage, lalu Swipe).",
-          enDesc: "Optional: Boot into Recovery, perform Wipe Data (check Internal Storage, then Swipe)."
+          desc: "Masuk Recovery, lakukan Wipe Data (centang Internal Storage, lalu Swipe).",
+          enDesc: "Boot into Recovery, perform Wipe Data (check Internal Storage, then Swipe)."
         }
       ]
     }
