@@ -20,7 +20,7 @@ const translations = {
     statContribLabel: 'Total Contributors',
     statContribSub: '↑ Aktif di project Infinix X6880',
     statBuildLabel: 'Stabilitas Build',
-    statBuildSub: '17.0.0.100 CN01 • Daily Ready',
+    statBuildSub: '17.0.0.100 CN • Daily Ready',
     statActivityLabel: 'Status Aktivitas',
     trustedBy: 'Apresiasi Spesial untuk Para Fixer & Developer',
     servicesTag: 'Sorotan Rilis',
@@ -71,7 +71,7 @@ const translations = {
     dl1Feat3: 'Sensasi UI Flagship Paling Dicari',
     dl2Desc:
       'Build Port ROM utama ColorOS 17 (17.0.0.100 CN) untuk Infinix HOT 50 Pro Plus.',
-    dl2Feat1: 'ColorOS 17.0.0.100 CN01 Main Build',
+    dl2Feat1: 'ColorOS 17.0.0.100 CN Main Build',
     dl2Feat2: 'Fix Brightness, Face Unlock & AI',
     dl2Feat3: 'Dukungan Modul, OTG & SD Card',
     dl2Feat4: 'Tersedia di Server Utama & Mirror',
@@ -100,7 +100,7 @@ const translations = {
     kernel2Support: 'Mendukung KernelSU & MamboSU',
     kernel2Tag: 'Beta',
     case1Desc:
-      'Kernel pencocokan vendor dasar untuk <strong class="text-white">Infinix HOT 50 Pro Plus (X6880)</strong> pada ColorOS 17 (<strong class="text-white">17.0.0.100 CN01</strong>) demi kelengkapan fitur bawaan, tanpa pengaruh signifikan ke performa atau penggunaan harian.',
+      'Kernel pencocokan vendor dasar untuk <strong class="text-white">Infinix HOT 50 Pro Plus (X6880)</strong> pada ColorOS 17 (<strong class="text-white">17.0.0.100 CN</strong>) demi kelengkapan fitur bawaan, tanpa pengaruh signifikan ke performa atau penggunaan harian.',
     case2Desc:
       'Kernel harian yang sudah mendukung root manager <strong class="text-white">MamboSU</strong> serta memperbaiki bug di Pengaturan untuk menampilkan proses <strong class="text-white">CPU &amp; GPU</strong>.',
     filterAll: 'Semua',
@@ -187,7 +187,7 @@ const translations = {
     navCta: 'Download',
     heroTitleTop: 'Welcome to',
     heroSubtitle:
-      'Flagship interface experience for Infinix Hot 50 Pro+! Built for stability and exclusive ColorOS 17 (17.0.0.100 CN01) features.',
+      'Flagship interface experience for Infinix Hot 50 Pro+! Built for stability and exclusive ColorOS 17 (17.0.0.100 CN) features.',
     ctaPrimary: 'Download Port ROM',
     ctaSecondary: 'Download Kernel',
     videoBadge: 'Infinix HOT 50 Pro Plus | X6880',
@@ -199,7 +199,7 @@ const translations = {
     statContribLabel: 'Total Contributors',
     statContribSub: '↑ Active on Infinix X6880 project',
     statBuildLabel: 'Build Stability',
-    statBuildSub: '17.0.0.100 CN01 • Daily Ready',
+    statBuildSub: '17.0.0.100 CN • Daily Ready',
     statActivityLabel: 'Activity Status',
     trustedBy: 'Special Appreciation for Fixers & Developers',
     servicesTag: 'Our Services',
@@ -228,7 +228,7 @@ const translations = {
 
     step1Title: 'Check Build & SHA-256',
     step1Desc:
-      'Verify your device codename (X6880), ColorOS 17 build (17.0.0.100 CN01), and file checksums.',
+      'Verify your device codename (X6880), ColorOS 17 build (17.0.0.100 CN), and file checksums.',
     step2Title: 'Download Package',
     step2Desc:
       'Choose the ROM build, addon, or kernel APK and module from the primary or mirror links.',
@@ -249,8 +249,8 @@ const translations = {
     dl1Feat2: 'Early Access to New Features & Tweaks',
     dl1Feat3: 'Most-Hyped Flagship UI Experience',
     dl2Desc:
-      'Main ColorOS 17 (17.0.0.100 CN01) Port ROM build for Infinix HOT 50 Pro Plus.',
-    dl2Feat1: 'ColorOS 17.0.0.100 CN01 Main Build',
+      'Main ColorOS 17 (17.0.0.100 CN) Port ROM build for Infinix HOT 50 Pro Plus.',
+    dl2Feat1: 'ColorOS 17.0.0.100 CN Main Build',
     dl2Feat2: 'Brightness, Face Unlock & AI Fixes',
     dl2Feat3: 'Module, OTG & SD Card Support',
     dl2Feat4: 'Available on Primary & Mirror Servers',
@@ -283,7 +283,7 @@ const translations = {
     kernel2Support: 'Supports KernelSU & MamboSU',
     kernel2Tag: 'Beta',
     case1Desc:
-      'Basic vendor-matching kernel for <strong class="text-white">Infinix HOT 50 Pro Plus (X6880)</strong> on ColorOS 17 (<strong class="text-white">17.0.0.100 CN01</strong>) to align vendor features, with no noticeable impact on daily behavior.',
+      'Basic vendor-matching kernel for <strong class="text-white">Infinix HOT 50 Pro Plus (X6880)</strong> on ColorOS 17 (<strong class="text-white">17.0.0.100 CN</strong>) to align vendor features, with no noticeable impact on daily behavior.',
     case2Desc:
       'Daily kernel featuring <strong class="text-white">MamboSU</strong> root manager support and a Settings bug fix to display <strong class="text-white">CPU &amp; GPU</strong> processes.',
     filterBugfix: 'Bug Fixer',
@@ -1521,7 +1521,7 @@ if (document.readyState === "loading") {
 (function initRomNotesAndDisabledLinks() {
   const romNotesData = {
     rom1: {
-      badge: "17.0.0.100 CN01 V1 • Beta Build",
+      badge: "17.0.0.100 CN V1 • Beta Build",
       title: {
         id: "Catatan Rilis — ColorOS 17 CN Beta Port",
         en: "Release Notes — ColorOS 17 CN Beta Port"
@@ -1574,14 +1574,14 @@ if (document.readyState === "loading") {
       }
     },
     rom2: {
-      badge: "17.0.0.100 CN01 V2 • Release Build",
+      badge: "17.0.0.100 CN V2 • Release Build",
       title: {
         id: "Catatan Rilis — ColorOS 17 CN Release Port",
         en: "Release Notes — ColorOS 17 CN Release Port"
       },
       features: {
         id: [
-          "Build utama ColorOS 17 (17.0.0.100 CN01) untuk Infinix HOT 50 Pro Plus (X6880).",
+          "Build utama ColorOS 17 (17.0.0.100 CN) untuk Infinix HOT 50 Pro Plus (X6880).",
           "Perbaikan skala brightness, cutout kamera, audio, dan stabilitas sistem harian.",
           "Kompatibel dengan modul dan root manager yang didukung.",
           "AI sepenuhnya berfungsi dengan baik.",
@@ -1598,7 +1598,7 @@ if (document.readyState === "loading") {
           "Flashdisk (OTG) dan SD card terbaca."
         ],
         en: [
-          "Main ColorOS 17 (17.0.0.100 CN01) build for Infinix HOT 50 Pro Plus (X6880).",
+          "Main ColorOS 17 (17.0.0.100 CN) build for Infinix HOT 50 Pro Plus (X6880).",
           "Brightness scale, camera cutout, audio, and daily stability improvements.",
           "Compatible with supported root managers and modules.",
           "AI works properly.",
@@ -1627,7 +1627,7 @@ if (document.readyState === "loading") {
       }
     },
     rom3: {
-      badge: "ROM Patch • X6880",
+      badge: "17.0.0.100 CN V2 • Last Build",
       title: {
         id: "Catatan Rilis — ColorOS 17 CN Last Port",
         en: "Release Notes — ColorOS 17 CN Last Port"
