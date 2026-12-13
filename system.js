@@ -6,6 +6,7 @@ const translations = {
     navCredits: 'Special Thanks',
     navFaq: 'Upload',
     navCta: 'Download',
+    navExtension: 'Ekstensi',
     heroTitleTop: 'Selamat Datang di',
     heroSubtitle:
       'Merasakan pengalaman antarmuka kelas flagship kini hadir di Infinix Hot 50 Pro+ Anda! Port ROM ini dirancang khusus untuk menghadirkan kestabilan tingkat tinggi, dipadukan dengan berbagai fitur eksklusif dari ColorOS 17.',
@@ -138,7 +139,7 @@ const translations = {
     ssTag: "UI & System Capture",
     ssTitle: "Screenshot & Video Clip ColorOS 17 X6880",
     ssDesc: "Tangkapan layar dan klip video tampilan Lockscreen, Control Center, Pengaturan Sistem, serta fitur harian pada Infinix HOT 50 Pro Plus (X6880).",
-  mobileStackHint: "Ketuk kartu terdepan untuk memindah ke belakang",
+    mobileStackHint: "Ketuk kartu terdepan untuk memindah ke belakang",
     flashStep1Title: "Ekstrak File .ZIP",
     flashStep1Desc: "Ekstrak file .ZIP-nya terlebih dahulu.",
     flashStep2Title: "Flash super.img",
@@ -175,8 +176,12 @@ const translations = {
     downPanicTitle: "Reboot Recovery",
     downPanicDesc: "Kalau format data & wipe gagal, bisa di atasi dengan REBOOT RECOVERY, lalu lakukan hal serupa seperti sebelumnya.",
     bugfreeStep1Title: "Pindah ke ColorOS 16.0.7 CN",
-    bugfreeStep1Desc: "Download dan pindah ROM ke ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS)."
-  
+    bugfreeStep1Desc: "Download dan pindah ROM ke ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS).",
+    extTag: "Extension Downloader",
+    extTitle: "Module & Aplikasi Tambahan",
+    extFilterAll: "Semua",
+    extFilterModule: "Module",
+    extFilterApp: "Aplikasi"
   },
   en: {
     pageTitle: 'Kayoko Project',
@@ -185,6 +190,7 @@ const translations = {
     navCredits: 'Special Thanks',
     navFaq: 'Upload',
     navCta: 'Download',
+    navExtension: 'Extension',
     heroTitleTop: 'Welcome to',
     heroSubtitle:
       'Flagship interface experience for Infinix Hot 50 Pro+! Built for stability and exclusive ColorOS 17 (17.0.0.100 CN) features.',
@@ -353,7 +359,12 @@ const translations = {
     downPanicTitle: "Reboot Recovery",
     downPanicDesc: "If format data & wipe fail, fix it with REBOOT RECOVERY, then repeat the steps as before.",
     bugfreeStep1Title: "Switch to ColorOS 16.0.7 CN",
-    bugfreeStep1Desc: "Download and switch ROM to ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS)."
+    bugfreeStep1Desc: "Download and switch ROM to ColorOS 16.0.7 CN by DIANfiit (pixeldrain.com/u/CTyfYfzS).",
+    extTag: "Extension Downloader",
+    extTitle: "Extra Modules & Apps",
+    extFilterAll: "All",
+    extFilterModule: "Modules",
+    extFilterApp: "Apps"
 
   },
 };
@@ -2886,131 +2897,131 @@ if (document.readyState === "loading") {
   const openFixBtn = document.getElementById("mobile-open-fix-btn");
   if (!modalBody) return;
 
-const flashCards = [
-  {
-    num: "01",
-    badge: "STEP 01",
-    titleKey: "flashStep1Title",
-    descKey: "flashStep1Desc",
-    fallbackTitle: "Ekstrak File .ZIP",
-    fallbackDesc: "Ekstrak file .ZIP-nya terlebih dahulu.",
-    enTitle: "Extract .ZIP File",
-    enDesc: "Extract the .ZIP file first."
-  },
-  {
-    num: "02",
-    badge: "STEP 02",
-    titleKey: "flashStep2Title",
-    descKey: "flashStep2Desc",
-    fallbackTitle: "Flash system.img",
-    fallbackDesc: "Masuk ke OrangeFox, lalu flash file system.img.",
-    enTitle: "Flash system.img",
-    enDesc: "Boot into OrangeFox, then flash the system.img file."
-  },
-  {
-    num: "03",
-    badge: "STEP 03",
-    titleKey: "flashStep3Title",
-    descKey: "flashStep3Desc",
-    fallbackTitle: "Kernel Permissive KSU",
-    fallbackDesc: "Flash Kernel Permissive KSU (tersedia di Extension Module).",
-    enTitle: "Permissive KSU Kernel",
-    enDesc: "Flash the Permissive KSU Kernel (available in Extension Module)."
-  },
-  {
-    num: "04",
-    badge: "STEP 04",
-    titleKey: "flashStep4Title",
-    descKey: "flashStep4Desc",
-    fallbackTitle: "Wipe Data",
-    fallbackDesc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe).",
-    enTitle: "Wipe Data",
-    enDesc: "Perform Wipe Data (check Dalvik, Cache, Data, then swipe)."
-  },
-  {
-    num: "05",
-    badge: "STEP 05",
-    titleKey: "flashStep5Title",
-    descKey: "flashStep5Desc",
-    fallbackTitle: "Format Data",
-    fallbackDesc: "Lalu lakukan Format Data (ketik yes).",
-    enTitle: "Format Data",
-    enDesc: "Then perform Format Data (type yes)."
-  },
-  {
-    num: "06",
-    badge: "STEP 06",
-    titleKey: "flashStep6Title",
-    descKey: "flashStep6Desc",
-    fallbackTitle: "Reboot System",
-    fallbackDesc: "Reboot system.",
-    enTitle: "Reboot System",
-    enDesc: "Reboot system."
-  },
-  {
-    num: "07",
-    badge: "STEP 07",
-    titleKey: "flashStep7Title",
-    descKey: "flashStep7Desc",
-    fallbackTitle: "Wipe Internal Storage",
-    fallbackDesc: "Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe).",
-    enTitle: "Wipe Internal Storage",
-    enDesc: "Boot back into OrangeFox, and perform Wipe Data (check Internal Storage, then swipe)."
+  const flashCards = [
+    {
+      num: "01",
+      badge: "STEP 01",
+      titleKey: "flashStep1Title",
+      descKey: "flashStep1Desc",
+      fallbackTitle: "Ekstrak File .ZIP",
+      fallbackDesc: "Ekstrak file .ZIP-nya terlebih dahulu.",
+      enTitle: "Extract .ZIP File",
+      enDesc: "Extract the .ZIP file first."
+    },
+    {
+      num: "02",
+      badge: "STEP 02",
+      titleKey: "flashStep2Title",
+      descKey: "flashStep2Desc",
+      fallbackTitle: "Flash system.img",
+      fallbackDesc: "Masuk ke OrangeFox, lalu flash file system.img.",
+      enTitle: "Flash system.img",
+      enDesc: "Boot into OrangeFox, then flash the system.img file."
+    },
+    {
+      num: "03",
+      badge: "STEP 03",
+      titleKey: "flashStep3Title",
+      descKey: "flashStep3Desc",
+      fallbackTitle: "Kernel Permissive KSU",
+      fallbackDesc: "Flash Kernel Permissive KSU (tersedia di Extension Module).",
+      enTitle: "Permissive KSU Kernel",
+      enDesc: "Flash the Permissive KSU Kernel (available in Extension Module)."
+    },
+    {
+      num: "04",
+      badge: "STEP 04",
+      titleKey: "flashStep4Title",
+      descKey: "flashStep4Desc",
+      fallbackTitle: "Wipe Data",
+      fallbackDesc: "Lakukan Wipe Data (centang Dalvik, Cache, Data, lalu swipe).",
+      enTitle: "Wipe Data",
+      enDesc: "Perform Wipe Data (check Dalvik, Cache, Data, then swipe)."
+    },
+    {
+      num: "05",
+      badge: "STEP 05",
+      titleKey: "flashStep5Title",
+      descKey: "flashStep5Desc",
+      fallbackTitle: "Format Data",
+      fallbackDesc: "Lalu lakukan Format Data (ketik yes).",
+      enTitle: "Format Data",
+      enDesc: "Then perform Format Data (type yes)."
+    },
+    {
+      num: "06",
+      badge: "STEP 06",
+      titleKey: "flashStep6Title",
+      descKey: "flashStep6Desc",
+      fallbackTitle: "Reboot System",
+      fallbackDesc: "Reboot system.",
+      enTitle: "Reboot System",
+      enDesc: "Reboot system."
+    },
+    {
+      num: "07",
+      badge: "STEP 07",
+      titleKey: "flashStep7Title",
+      descKey: "flashStep7Desc",
+      fallbackTitle: "Wipe Internal Storage",
+      fallbackDesc: "Masuk lagi ke OrangeFox, dan lakukan Wipe Data (centang Internal Storage, lalu swipe).",
+      enTitle: "Wipe Internal Storage",
+      enDesc: "Boot back into OrangeFox, and perform Wipe Data (check Internal Storage, then swipe)."
+    }
+  ];
+
+  const fixCards = [
+    {
+      num: "01",
+      badge: "FIX 01",
+      titleKey: "foxStep1",
+      fallbackDesc: "Matikan PIN/kata sandi di perangkatmu terlebih dahulu.",
+      enDesc: "Turn off your device PIN/password first."
+    },
+    {
+      num: "02",
+      badge: "FIX 02",
+      titleKey: "foxStep2",
+      fallbackDesc: "Masuk ke OrangeFox, lalu ketuk tombol Home.",
+      enDesc: "Go into OrangeFox, then tap the Home button."
+    },
+    {
+      num: "03",
+      badge: "FIX 03",
+      titleKey: "foxStep3",
+      fallbackDesc: "Buka menu, lalu pilih Terminal.",
+      enDesc: "Open the menu, then select Terminal."
+    },
+    {
+      num: "04",
+      badge: "FIX 04",
+      titleKey: "foxStep4Prefix",
+      fallbackDesc: "Masukkan perintah berikut agar internal storage terbaca:",
+      enDesc: "Enter the following command so internal storage is detected:",
+      code: "mount --bind /data/media/0 /sdcard"
+    },
+    {
+      num: "05",
+      badge: "FIX 05",
+      titleKey: "foxStep5",
+      fallbackDesc: "Keluar dari terminal, lalu cek kembali pada tab Files.",
+      enDesc: "Exit the terminal, then check the Files tab again."
+    }
+  ];
+
+  function getCardLocaleText(card, lang = "id", dict = {}) {
+    const isEn = lang === "en";
+
+    const title = isEn
+      ? (dict[card.titleKey] ?? card.enTitle ?? card.fallbackTitle ?? "")
+      : (dict[card.titleKey] ?? card.idTitle ?? card.fallbackTitle ?? "");
+
+    const desc = isEn
+      ? (dict[card.descKey] ?? card.enDesc ?? card.fallbackDesc ?? "")
+      : (dict[card.descKey] ?? card.idDesc ?? card.fallbackDesc ?? "");
+
+    return { title, desc };
   }
-];
-
-const fixCards = [
-  {
-    num: "01",
-    badge: "FIX 01",
-    titleKey: "foxStep1",
-    fallbackDesc: "Matikan PIN/kata sandi di perangkatmu terlebih dahulu.",
-    enDesc: "Turn off your device PIN/password first."
-  },
-  {
-    num: "02",
-    badge: "FIX 02",
-    titleKey: "foxStep2",
-    fallbackDesc: "Masuk ke OrangeFox, lalu ketuk tombol Home.",
-    enDesc: "Go into OrangeFox, then tap the Home button."
-  },
-  {
-    num: "03",
-    badge: "FIX 03",
-    titleKey: "foxStep3",
-    fallbackDesc: "Buka menu, lalu pilih Terminal.",
-    enDesc: "Open the menu, then select Terminal."
-  },
-  {
-    num: "04",
-    badge: "FIX 04",
-    titleKey: "foxStep4Prefix",
-    fallbackDesc: "Masukkan perintah berikut agar internal storage terbaca:",
-    enDesc: "Enter the following command so internal storage is detected:",
-    code: "mount --bind /data/media/0 /sdcard"
-  },
-  {
-    num: "05",
-    badge: "FIX 05",
-    titleKey: "foxStep5",
-    fallbackDesc: "Keluar dari terminal, lalu cek kembali pada tab Files.",
-    enDesc: "Exit the terminal, then check the Files tab again."
-  }
-];
-
-function getCardLocaleText(card, lang = "id", dict = {}) {
-  const isEn = lang === "en";
-
-  const title = isEn
-    ? (dict[card.titleKey] ?? card.enTitle ?? card.fallbackTitle ?? "")
-    : (dict[card.titleKey] ?? card.idTitle ?? card.fallbackTitle ?? "");
-
-  const desc = isEn
-    ? (dict[card.descKey] ?? card.enDesc ?? card.fallbackDesc ?? "")
-    : (dict[card.descKey] ?? card.idDesc ?? card.fallbackDesc ?? "");
-
-  return { title, desc };
-}
   function getI18nText(key, fallback) {
     const ref = document.querySelector(`[data-i18n="${key}"]`);
     return ref && ref.textContent.trim() ? ref.textContent.trim() : fallback;
@@ -3579,4 +3590,250 @@ function getCardLocaleText(card, lang = "id", dict = {}) {
   } else {
     initProcess();
   }
+})();
+
+
+(() => {
+  const grid = document.getElementById("extensions-grid");
+  const filterBtns = document.querySelectorAll(".ext-filter-btn");
+  const prevBtn = document.getElementById("ext-prev-btn");
+  const nextBtn = document.getElementById("ext-next-btn");
+  const counter = document.getElementById("ext-page-counter");
+  if (!grid || !prevBtn || !nextBtn || !counter) return;
+
+  const TELEGRAM_UPDATE_URL = "https://t.me/kayokoprojectall";
+
+  const getLang = () => {
+    const saved = (localStorage.getItem("lang") || document.documentElement.lang || "id").toLowerCase();
+    return saved.startsWith("en") ? "en" : "id";
+  };
+
+  const extensionItems = [
+    {
+      id: 1,
+      type: "module",
+      badge: "Tipe Module",
+      badgeEn: "Module Type",
+      tag: "Module",
+      tagEn: "Module",
+      img: "posed.jpg",
+      fallbackImg: "KSU.jpg",
+      title: "LSPosed v2.2.2 (7954)",
+      desc: "Framework modul Xposed untuk ColorOS 17 pada Infinix HOT 50 Pro Plus (X6880).",
+      descEn: "Xposed module framework for ColorOS 17 on Infinix HOT 50 Pro Plus (X6880).",
+      support: "KernelSU Next / ReZygisk ZIP",
+      url: "https://www.mediafire.com/file/zec52dwcuf0dwrk/LSPosed-v2.2.2-7954-release.zip/file",
+      updateUrl: "https://github.com/lsposed/lsposed",
+      disabled: false
+    },
+    {
+      id: 2,
+      type: "module",
+      badge: "Tipe Module",
+      badgeEn: "Module Type",
+      tag: "Module",
+      tagEn: "Module",
+      img: "zygisk.png",
+      fallbackImg: "KSU.jpg",
+      title: "ReZygisk v1.0.0 (556)",
+      desc: "Implementasi Zygisk ringan untuk modul root dan LSPosed.",
+      descEn: "Lightweight Zygisk implementation for root modules and LSPosed.",
+      support: "KernelSU Next / Magisk ZIP",
+      url: "https://www.mediafire.com/file/44o9uztrk4ebbeb/ReZygisk-v1.0.0-556-15564ff-release.zip/file",
+      updateUrl: "https://github.com/PerformanC/ReZygisk",
+      disabled: false
+    },
+    {
+      id: 3,
+      type: "module",
+      badge: "Tipe Module",
+      badgeEn: "Module Type",
+      tag: "Module",
+      tagEn: "Module",
+      img: "fingeranim.jpg",
+      fallbackImg: "KSU.jpg",
+      title: "FingerAnim Module",
+      desc: "Modul animasi sidik jari / fingerprint untuk ColorOS 17 pada Infinix HOT 50 Pro Plus (X6880).",
+      descEn: "Fingerprint animation module for ColorOS 17 on Infinix HOT 50 Pro Plus (X6880).",
+      support: "KernelSU Next / Magisk ZIP",
+      url: "https://www.mediafire.com/file/axtsho21cnito90/FingerAnim.zip/file?action=check",
+      updateUrl: "https://t.me/PUINewsroom",
+      disabled: false
+    },
+    {
+      id: 6,
+      type: "aplikasi",
+      badge: "Tipe Aplikasi",
+      badgeEn: "App Type",
+      tag: "Aplikasi",
+      tagEn: "App",
+      img: "playstore.png",
+      fallbackImg: "MAMBO.jpg",
+      title: "Google Play Store APK",
+      desc: "Paket aplikasi Google Play Store untuk kebutuhan instalasi dan pembaruan layanan Google.",
+      descEn: "Google Play Store app package for installing and updating Google services.",
+      support: "Android APK",
+      url: "https://www.mediafire.com/file/kb9pwtankgeuiu2/GooglePlayStore.apk/file",
+      updateUrl: TELEGRAM_UPDATE_URL,
+      disabled: false
+    }
+  ];
+
+
+
+  let activeFilter = "all";
+  let currentPage = 1;
+
+  const getPerPage = () => (window.matchMedia("(min-width: 768px)").matches ? 3 : 1);
+
+  const renderCard = (item) => {
+    const lang = getLang();
+    const isModule = item.type === "module";
+    const badgeText = lang === "en" ? (item.badgeEn || item.badge) : item.badge;
+    const tagText = lang === "en" ? (item.tagEn || item.tag) : item.tag;
+    const descText = lang === "en" ? (item.descEn || item.desc) : item.desc;
+    const downloadLabel = lang === "en" ? "Download" : "Download";
+    const updateLabel = lang === "en" ? "Get Update" : "Dapatkan Update";
+
+    const badgeColor = isModule ? "text-indigo-300" : "text-emerald-300";
+    const tagColor = isModule ? "text-indigo-400" : "text-emerald-400";
+    const fallbackSrc = item.fallbackImg || (isModule ? "KSU.jpg" : "MAMBO.jpg");
+
+    const hrefVal = item.url || "#repacking-build";
+    const isDisabled = Boolean(item.disabled) || hrefVal.startsWith("#");
+    const linkAttrs = isDisabled
+      ? `href="${hrefVal}" data-link-disabled="true"`
+      : `href="${hrefVal}" target="_blank" rel="noopener noreferrer"`;
+
+    const updateHref = item.updateUrl || TELEGRAM_UPDATE_URL;
+
+    return `
+      <div class="portfolio-item glass-card rounded-2xl overflow-hidden group flex flex-col justify-between">
+        <div>
+          <div class="relative h-44 bg-dark-900 p-6 flex flex-col justify-between overflow-hidden">
+            <img src="${item.img}" alt="${item.title}"
+              onerror="if(this.dataset.fb!=='1'){this.dataset.fb='1';this.src='${fallbackSrc}';}else{this.onerror=null;this.src='round.png';}"
+              class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" />
+            <span class="relative z-10 self-start px-3 py-1 rounded-full bg-dark-950/75 backdrop-blur-md border border-white/10 ${badgeColor} text-xs font-semibold">
+              ${badgeText}
+            </span>
+            <div class="relative z-10 text-xl font-extrabold text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)] group-hover:translate-x-1 transition-transform">
+              ${item.title}
+            </div>
+          </div>
+          <div class="p-6">
+            <p class="text-sm text-slate-400 leading-relaxed">${descText}</p>
+            <div class="mt-4 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-slate-400 font-mono">
+              <span>${item.support}</span>
+              <span class="${tagColor} font-semibold">${tagText}</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-6 space-y-2">
+          <a ${linkAttrs}
+            class="ext-download-btn w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-all">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            <span>${downloadLabel}</span>
+          </a>
+          <a href="${updateHref}" target="_blank" rel="noopener noreferrer"
+            class="ext-update-btn w-full inline-flex items-center justify-center gap-2 py-2 px-4 rounded-xl glass-card hover:bg-white/10 text-indigo-300 hover:text-white text-xs font-semibold transition-all">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V4a2 2 0 10-4 0v1.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+            </svg>
+            <span>${updateLabel}</span>
+          </a>
+        </div>
+      </div>
+    `;
+  };
+
+  document.addEventListener("click", (e) => {
+    if (e.target.closest("[data-lang], #lang-toggle, .lang-btn")) {
+      setTimeout(renderExtensions, 50);
+    }
+  });
+
+  // Tangkap klik tombol download aktif dan tombol dapatkan update di fase capture
+  document.addEventListener("click", (e) => {
+    const dlBtn = e.target.closest(".ext-download-btn");
+    if (dlBtn) {
+      const href = dlBtn.getAttribute("href") || "";
+      const isDisabled = dlBtn.hasAttribute("data-link-disabled") || href.startsWith("#");
+      if (!isDisabled && /^https?:\/\//i.test(href)) {
+        e.stopImmediatePropagation();
+        e.preventDefault();
+        window.open(href, "_blank", "noopener,noreferrer");
+      }
+      return;
+    }
+
+    const updBtn = e.target.closest(".ext-update-btn");
+    if (updBtn) {
+      const href = updBtn.getAttribute("href") || TELEGRAM_UPDATE_URL;
+      e.stopImmediatePropagation();
+      e.preventDefault();
+      window.open(href, "_blank", "noopener,noreferrer");
+    }
+  }, true);
+
+  const updateFilterStyles = () => {
+    filterBtns.forEach((btn) => {
+      const isSelected = btn.getAttribute("data-ext-filter") === activeFilter;
+      btn.className = isSelected
+        ? "ext-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-indigo-600 text-white shadow-lg shadow-indigo-600/25 transition-all cursor-pointer"
+        : "ext-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-slate-300 hover:text-white transition-all cursor-pointer";
+    });
+  };
+
+  const renderExtensions = () => {
+    const filtered = activeFilter === "all"
+      ? extensionItems
+      : extensionItems.filter((item) => item.type === activeFilter);
+
+    const perPage = getPerPage();
+    const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+    if (currentPage > totalPages) currentPage = totalPages;
+
+    const start = (currentPage - 1) * perPage;
+    const pageItems = filtered.slice(start, start + perPage);
+
+    grid.innerHTML = pageItems.map(renderCard).join("");
+    counter.textContent = `${currentPage} / ${totalPages}`;
+    prevBtn.disabled = currentPage <= 1;
+    nextBtn.disabled = currentPage >= totalPages;
+    updateFilterStyles();
+  };
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeFilter = btn.getAttribute("data-ext-filter") || "all";
+      currentPage = 1;
+      renderExtensions();
+    });
+  });
+
+  prevBtn.addEventListener("click", () => {
+    if (currentPage > 1) {
+      currentPage -= 1;
+      renderExtensions();
+    }
+  });
+
+  nextBtn.addEventListener("click", () => {
+    const filteredCount = activeFilter === "all"
+      ? extensionItems.length
+      : extensionItems.filter((item) => item.type === activeFilter).length;
+    const totalPages = Math.max(1, Math.ceil(filteredCount / getPerPage()));
+    if (currentPage < totalPages) {
+      currentPage += 1;
+      renderExtensions();
+    }
+  });
+
+  window.addEventListener("resize", renderExtensions);
+  renderExtensions();
 })();
